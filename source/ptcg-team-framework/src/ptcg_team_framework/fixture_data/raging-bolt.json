@@ -1,0 +1,60 @@
+{
+  "schema": "deck-contract-fixture-v1",
+  "deck_slug": "raging-bolt",
+  "cases": [
+    {
+      "name": "Bellowing Thunder requires attack energy",
+      "kind": "attack",
+      "attack": "Bellowing Thunder",
+      "inputs": {"attached_energy": 1, "discarded_basic_energy": 4},
+      "expected": {
+        "legal": false,
+        "active_damage": 0,
+        "distributed_damage_counters": 0,
+        "discarded_basic_energy": 0,
+        "effects": []
+      }
+    },
+    {
+      "name": "Bellowing Thunder damage follows discarded energy",
+      "kind": "attack",
+      "attack": "Bellowing Thunder",
+      "inputs": {"attached_energy": 2, "discarded_basic_energy": 4, "available_basic_energy": 4},
+      "expected": {
+        "legal": true,
+        "active_damage": 280,
+        "distributed_damage_counters": 0,
+        "discarded_basic_energy": 4,
+        "effects": []
+      }
+    },
+    {
+      "name": "Bellowing Thunder cannot discard energy that is not in play",
+      "kind": "attack",
+      "attack": "Bellowing Thunder",
+      "inputs": {"attached_energy": 2, "discarded_basic_energy": 5, "available_basic_energy": 4},
+      "expected": {
+        "legal": false,
+        "active_damage": 0,
+        "distributed_damage_counters": 0,
+        "discarded_basic_energy": 0,
+        "effects": []
+      }
+    },
+    {
+      "name": "Two ex knockouts transfer four prizes",
+      "kind": "prize_transfer",
+      "knockouts": [63, 96],
+      "expected": 4
+    },
+    {
+      "name": "Opponent chooses bench liability counterline",
+      "kind": "opponent_best_response",
+      "responses": [
+        {"name": "race-active", "our_future_prize_margin": 1, "our_attack_licensed": 1, "our_boss_liability": 0},
+        {"name": "boss-ogerpon", "our_future_prize_margin": -1, "our_attack_licensed": 0, "our_boss_liability": 2}
+      ],
+      "expected": "boss-ogerpon"
+    }
+  ]
+}

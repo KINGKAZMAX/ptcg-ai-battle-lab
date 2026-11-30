@@ -1,0 +1,63 @@
+{
+  "schema": "deck-contract-fixture-v1",
+  "deck_slug": "dragapult",
+  "cases": [
+    {
+      "name": "Dreepy cannot evolve on arrival",
+      "kind": "evolution",
+      "source": 119,
+      "target": 120,
+      "appeared_this_turn": true,
+      "expected": false
+    },
+    {
+      "name": "Dragapult stage chain advances one stage",
+      "kind": "evolution",
+      "source": 120,
+      "target": 121,
+      "appeared_this_turn": false,
+      "expected": true
+    },
+    {
+      "name": "Phantom Dive active and distributed damage",
+      "kind": "attack",
+      "attack": "Phantom Dive",
+      "inputs": {"attached_energy": 2, "target_is_weak": false},
+      "expected": {
+        "legal": true,
+        "active_damage": 200,
+        "distributed_damage_counters": 6,
+        "discarded_basic_energy": 0,
+        "effects": []
+      }
+    },
+    {
+      "name": "Weakness doubles active damage but not counter count",
+      "kind": "attack",
+      "attack": "Phantom Dive",
+      "inputs": {"attached_energy": 2, "target_is_weak": true},
+      "expected": {
+        "legal": true,
+        "active_damage": 400,
+        "distributed_damage_counters": 6,
+        "discarded_basic_energy": 0,
+        "effects": []
+      }
+    },
+    {
+      "name": "Distributed counters can collect two single prizes",
+      "kind": "prize_transfer",
+      "knockouts": [119, 112],
+      "expected": 2
+    },
+    {
+      "name": "Opponent best promotion and gust response",
+      "kind": "opponent_best_response",
+      "responses": [
+        {"name": "promote-one-prize", "our_future_prize_margin": 2, "our_attack_licensed": 1, "our_boss_liability": 0},
+        {"name": "gust-dragapult", "our_future_prize_margin": 0, "our_attack_licensed": 0, "our_boss_liability": 2}
+      ],
+      "expected": "gust-dragapult"
+    }
+  ]
+}

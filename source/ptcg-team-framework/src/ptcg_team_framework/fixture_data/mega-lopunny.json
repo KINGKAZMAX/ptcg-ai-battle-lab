@@ -1,0 +1,55 @@
+{
+  "schema": "deck-contract-fixture-v1",
+  "deck_slug": "mega-lopunny",
+  "cases": [
+    {
+      "name": "Buneary cannot manually evolve on arrival",
+      "kind": "evolution",
+      "source": 848,
+      "target": 849,
+      "appeared_this_turn": true,
+      "expected": false
+    },
+    {
+      "name": "Gale Thrust without pivot",
+      "kind": "attack",
+      "attack": "Gale Thrust",
+      "inputs": {"attached_energy": 1, "moved_to_active": false},
+      "expected": {
+        "legal": true,
+        "active_damage": 60,
+        "distributed_damage_counters": 0,
+        "discarded_basic_energy": 0,
+        "effects": []
+      }
+    },
+    {
+      "name": "Gale Thrust after bench pivot",
+      "kind": "attack",
+      "attack": "Gale Thrust",
+      "inputs": {"attached_energy": 1, "moved_to_active": true},
+      "expected": {
+        "legal": true,
+        "active_damage": 230,
+        "distributed_damage_counters": 0,
+        "discarded_basic_energy": 0,
+        "effects": []
+      }
+    },
+    {
+      "name": "Mega knockout transfers three prizes",
+      "kind": "prize_transfer",
+      "knockouts": [849],
+      "expected": 3
+    },
+    {
+      "name": "Opponent promotes the line that suppresses our attack",
+      "kind": "opponent_best_response",
+      "responses": [
+        {"name": "free-pivot", "our_future_prize_margin": 2, "our_attack_licensed": 1, "our_boss_liability": 1},
+        {"name": "high-retreat-wall", "our_future_prize_margin": 1, "our_attack_licensed": 0, "our_boss_liability": 0}
+      ],
+      "expected": "high-retreat-wall"
+    }
+  ]
+}

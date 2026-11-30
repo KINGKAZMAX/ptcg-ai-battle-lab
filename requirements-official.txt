@@ -1,0 +1,7 @@
+# Official assets still require a Kaggle account and acceptance of the rules.
+kaggle>=1.7.4
+kagglehub>=1.0
+numpy>=1.26
+pandas>=2.2
+tqdm>=4.66
+pyyaml>=6.0

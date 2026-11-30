@@ -1,0 +1,6 @@
+# Minimal official-data and evaluation dependencies; resolved relative to this file.
+-r ../../requirements-official.txt
+
+# Offline prior training is optional. From the repository root run:
+# python -m pip install -r requirements-training.txt
+# Retired PPO/SB3 dependencies are intentionally excluded.

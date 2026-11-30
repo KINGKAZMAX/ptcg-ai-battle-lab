@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PTCG AI Battle Research Kit</title><style>
+:root{font-family:Inter,system-ui,"Microsoft YaHei",sans-serif;color:#e7edf6;background:#101725;line-height:1.7}*{box-sizing:border-box}body{max-width:1040px;margin:auto;padding:56px 24px}a{color:#7ce2c0;text-decoration:none}a:hover{text-decoration:underline}.tag{letter-spacing:.16em;font-size:12px;color:#7ce2c0}h1{font-size:clamp(32px,6vw,58px);line-height:1.12;max-width:900px;margin:20px 0}p{color:#b6c1d2;max-width:780px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;margin-top:32px}.card{background:#182233;border:1px solid #2a3b52;border-radius:14px;padding:25px}.card h2{font-size:20px;margin:0 0 10px}code{display:block;background:#0c121d;border:1px solid #2a3b52;border-radius:10px;padding:20px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}.nav{display:flex;gap:22px;flex-wrap:wrap;margin:28px 0}.foot{border-top:1px solid #2a3b52;margin-top:42px;padding-top:22px;font-size:13px}.number{color:#e7edf6;font-size:25px;font-weight:700}.small{font-size:13px}</style></head>
+<body><div class="tag">RESEARCH · REPRODUCIBILITY · ACTOR-PUBLIC</div><h1>PTCG AI Battle<br>Research Kit</h1><p>把可复用的策略、训练管线、迭代证据和官方资料放在一起。去除重复回放、失败权重和过时工厂日志，保留继续实验所需的入口。</p><div class="nav"><a href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab">GitHub 仓库 ↗</a><a href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/releases/latest">下载精简包 ↗</a><a href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/docs/history/TRAINING_GUIDE.md">训练复现指南 ↗</a></div>
+<code>git clone https://github.com/KINGKAZMAX/ptcg-ai-battle-lab.git
+cd ptcg-ai-battle-lab
+python -m pip install ./source/ptcg-team-framework
+ptcg-team decks
+ptcg-team doctor</code>
+<div class="grid"><div class="card"><h2>01 · 可运行框架</h2><p>四个参考卡组 adapter、可见信息边界、规划器和 portable tests。无需官方 SDK 即可运行配置检查。</p><a href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/tree/main/source/ptcg-team-framework">源码与测试 →</a></div>
+<div class="card"><h2>02 · 数据与训练</h2><p>从官方下载到本地回放、curriculum 和离线 prior。结果标签隔离，按对局分组验证。</p><a href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/docs/history/TRAINING_GUIDE.md">完整步骤 →</a></div>
+<div class="card"><h2>03 · 官方 Top 10</h2><div class="number">1398.2 / 1195.3</div><p>榜首 / 第十名。2026-11-30 官方 Simulation 导出；与本地历史快照分开标注。</p><a href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/docs/research/TOP10.md">前十方案与来源 →</a></div>
+<div class="card"><h2>04 · 迭代证据</h2><p>模型与卡组目录、时间线、脱敏提示词和代表性结论。旧准确率不当作当前实力证明。</p><a href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/tree/main/docs/history">研究记录 →</a></div>
+<div class="card"><h2>05 · 过程与图</h2><p>精选实际技术交流和已有研究流程图。原始历史终端截图未找到，未制作替代画面。</p><a href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/tree/main/docs/evidence">查看证据 →</a></div>
+<div class="card"><h2>06 · 授权与隐私</h2><p>官方比赛资产通过官方渠道获取。凭据、原始私人会话、训练数据和权重不放进公共仓库。</p><a href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/THIRD_PARTY_NOTICES.md">来源和授权 →</a></div></div>
+<div class="foot">整理日期 2026-11-30 · 独立研究归档，非官方 Pokémon 产品。框架 MIT；社区 delegate Apache 2.0；其他材料遵循各自授权。安装、CI 和网页部署不自动提交 Kaggle。</div></body></html>

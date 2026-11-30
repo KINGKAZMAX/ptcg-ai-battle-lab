@@ -1,0 +1,31 @@
+recorded_at,name,ref,status,mu_reading_1,mu_reading_2,deck,agent,git_commit,local_gate_overall_pct,notes
+2026-06-26,dragapult_ex_sample_v3,53989933,COMPLETE,880.9,880.9,dragapult_ex_sample.csv,dragapult_crispin+bench_guard_R7,,,"Ladder #1. Only mu>800. Source: Kaggle UI + kaggle_submissions_session45.csv"
+2026-06-22,dragapult_ex_sample_v2,53950779,COMPLETE,833.0,833.0,dragapult_ex_sample.csv,dragapult_crispin+wrapper,,,"Superseded by v3"
+2026-06-20,track_a_lucario_ex_search,53869254,COMPLETE,660.5,660.5,real_mega_lucario_ex.csv,SearchScorer,,29/30 local,"Best home-grown brain. Catalog rank #3"
+2026-06-21,ryotasueyoshi_alakazam_best5,53913404,COMPLETE,659.0,659.0,ryotasueyoshi_alakazam_best5.csv,imported_rules_best5,,57.3 public gate,"External notebook. Catalog rank #4. Repo port S50 — do not re-upload (R12)"
+2026-06-22,track_d_lucarioex_rl_mcts_model4,53946742,COMPLETE,651.3,651.3,real_mega_lucario_ex.csv,lucario_mcts_basic_model4,,80 eval WR claimed,"Beats v5 field MCTS on same deck"
+2026-06-19,a2_kyogre,53854707,COMPLETE,633.0,633.0,a2_kyogre_33_energy.csv,HeuristicScorer,,,"Peaked 672.7 early"
+2026-06-19,track_a_probe_1,53856711,COMPLETE,626.0,626.0,track_a_probes/probe_1_kyogre_e+2.csv,SearchScorer,,,
+2026-06-21,track_a_trevenant_leader_search,53916377,COMPLETE,615.6,615.6,top_mined_trevenant.csv,SearchScorer,,15.3 L1 local,
+2026-06-22,track_a_gen19_fast_basic_search,53930652,COMPLETE,600.7,600.7,gen19_GA_deck.csv,SearchScorer,,8.3 public gate,
+2026-06-20,track_b_learned_rl_deck,53868798,COMPLETE,585.1,585.1,rl_deck/best_deck.csv,LearnedScorer_TrackB,,87.5,RETIRED
+2026-06-24,lucarioex_v5_field_mcts,53995982,COMPLETE,580.6,580.6,real_mega_lucario_ex.csv,lucario_mcts_field_v5_25cyc,,46.1 field gate,"Below Search+model4. RETIRED for more cycles"
+2026-06-19,track_a_probe_2,53856676,COMPLETE,548.6,548.6,track_a_probes/probe_2_abomasnow_e+4.csv,SearchScorer,,,
+2026-06-20,track_a_alakazam_leader_search,53890064,COMPLETE,545.6,545.6,top_mined_alakazam.csv,SearchScorer,,,"-113 mu vs imported best5"
+2026-06-20,track_c_lucario_rulecore_smartbench,53886522,COMPLETE,535.6,535.6,real_mega_lucario_ex.csv,LucarioScorer+smart_bench,,9.0,Only 2 episodes
+2026-06-22,track_a_lucario_search,53930648,COMPLETE,500.1,500.1,lucario_v2_leader_deck.csv,LucarioSearchScorer,,69.6 L1 local,"Local lied: 500 mu"
+2026-06-19,track_b_learned_alakazam,53856584,COMPLETE,490.4,490.4,pool_alakazam_dudunsparce.csv,LearnedScorer_TrackB,,,RETIRED pool proxy
+2026-06-19,track_b_learned_dragapult,53856590,COMPLETE,468.9,468.9,pool_dragapult.csv,LearnedScorer_TrackB,,,RETIRED
+2026-06-23,lucarioex_v5_field_mcts_early,53978119,COMPLETE,464.7,464.7,real_mega_lucario_ex.csv,lucario_mcts_field_v5_c13,,43.5 field gate,Superseded by 53995982
+2026-06-23,lucarioex_v2_field_mcts,53962060,COMPLETE,460.8,460.8,real_mega_lucario_ex.csv,lucario_mcts_field_v2_20cyc,,,RETIRED
+2026-06-20,track_d_lucario_rl_mcts,53885445,COMPLETE,368.5,368.5,real_mega_lucario_ex.csv,lucario_mcts_basic_iter0,,97.5 vs random,RETIRED wrong opponents
+2026-06-22,track_d_alakazam_rl_mcts_model4,53946148,COMPLETE,185.4,185.4,top_mined_alakazam.csv,lucario_mcts_basic_Snorlax_train,,,RETIRED pilot-not-deck demo
+2026-06-26,archaludon_r7_bench,54083197,COMPLETE,1196.1,1224.2,archaludon_ex_cinderace.csv,archaludon_rules+R7,046b430,72.7 full n=30,"LEADER — 50ep 70% WR; R12 do not re-upload ref"
+2026-06-26,archaludon_r8,54088877,COMPLETE,983.8,983.8,archaludon_ex_cinderace.csv,archaludon_rules+R8a+R8b,,75.3 full n=30,"Probe −212 vs leader; no_active 17.9% ladder"
+2026-06-27,archaludon_r8a,54109878,COMPLETE,967.3,,archaludon_ex_cinderace.csv,archaludon_rules+R7+R8a,046b430,62.7 full n=30,"Probe −229 vs leader"
+2026-06-27,archaludon_r10,54109826,COMPLETE,854.0,849.6,archaludon_ex_cinderace.csv,archaludon_rules+R7+R10,046b430,62.0 full n=30,"Probe −342 vs leader"
+2026-06-27,archaludon_r9,54089078,COMPLETE,841.0,,archaludon_ex_cinderace.csv,archaludon_rules+R8a+R8b+R9,,68.0 full n=30,"Probe −355 vs leader"
+2026-06-28,archaludon_r12,54139502,PENDING,,,archaludon_ex_cinderace.csv,archaludon_rules+R7+R12,,70.7 full n=30,"Probe — dead-active tempo energize bench attacker; vs 54083197"
+2026-06-28,archaludon_r11,54138853,COMPLETE,535.6,632.9,archaludon_ex_cinderace.csv,archaludon_rules+R7+R11,,58.7 full n=30,"Probe −563 vs leader; attach cap when lethal behind"
+2026-06-22,dragapult_ex_sample_v1,53950246,ERROR,,,dragapult_ex_sample.csv,dragapult_crispin,,,__file__ NameError
+2026-06-19,a2_kyogre_v0,53854588,ERROR,,,a2_kyogre_33_energy.csv,HeuristicScorer,,,__file__ NameError

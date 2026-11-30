@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-11-30",
+  "source": "Official Kaggle dataset downloads; raw bytes kept only in local cache, not mirrored.",
+  "rights": "Unknown dataset license in Kaggle CLI; competition-use conditions apply. Download through official access after accepting applicable rules.",
+  "entries": [
+    {
+      "dataset": "kiyotah/iono-deck",
+      "source_url": "https://www.kaggle.com/datasets/kiyotah/iono-deck",
+      "archive_member": "deck.csv",
+      "target": "source/project/agent_decks/real_iono.csv",
+      "sha256": "e36d46c5bcafdef8a5d0e6caeb34dd8db09119c62d8fb67c99e89e7eed39f974",
+      "size_bytes": 279,
+      "cards": 60,
+      "restore_policy": "create_if_absent_verify_hash_never_overwrite",
+      "original_copy_match": "byte_exact"
+    },
+    {
+      "dataset": "kiyotah/dragapult-ex-deck",
+      "source_url": "https://www.kaggle.com/datasets/kiyotah/dragapult-ex-deck",
+      "archive_member": "deck.csv",
+      "target": "source/project/agent_decks/dragapult_ex_sample.csv",
+      "sha256": "30c8c7365c75f38fd6e7e1d8543c42ce7055ed6fd1c6e9eb244e44484b78e724",
+      "size_bytes": 321,
+      "cards": 60,
+      "restore_policy": "create_if_absent_verify_hash_never_overwrite",
+      "original_copy_match": "same_card_multiset_reordered"
+    },
+    {
+      "dataset": "kiyotah/mega-lucario-ex-deck",
+      "source_url": "https://www.kaggle.com/datasets/kiyotah/mega-lucario-ex-deck",
+      "archive_member": "deck.csv",
+      "target": "source/project/agent_decks/official_lucario_original.csv",
+      "sha256": "406e2e9bd6ae82b8008b16ee64ffcbb58e4a50cd6bc36e33ae655456c6b9afee",
+      "size_bytes": 305,
+      "cards": 60,
+      "restore_policy": "create_if_absent_verify_hash_never_overwrite",
+      "original_copy_match": "separate_official_original"
+    },
+    {
+      "dataset": "kiyotah/mega-abomasnow-ex-deck",
+      "source_url": "https://www.kaggle.com/datasets/kiyotah/mega-abomasnow-ex-deck",
+      "archive_member": "deck.csv",
+      "target": "source/project/agent_decks/official_abomasnow_original.csv",
+      "sha256": "7af2d7e111c084da535b89758730b3fd6cbb7c0543a9444499c5b61efdc8aecd",
+      "size_bytes": 248,
+      "cards": 60,
+      "restore_policy": "create_if_absent_verify_hash_never_overwrite",
+      "original_copy_match": "separate_official_original"
+    }
+  ],
+  "removed_public_copies": [
+    {
+      "path": "source/project/agent_decks/real_iono.csv",
+      "removed_sha256": "e36d46c5bcafdef8a5d0e6caeb34dd8db09119c62d8fb67c99e89e7eed39f974",
+      "comparison": "byte_exact"
+    },
+    {
+      "path": "source/project/agent_decks/dragapult_ex_sample.csv",
+      "removed_sha256": "c39c8fb6079f315e3b2129a68cfbffa6f7fca4be0b3fe8fb7931c325e67e6aff",
+      "comparison": "same_card_multiset_reordered"
+    }
+  ],
+  "retained_local_variants": [
+    {
+      "path": "source/project/agent_decks/real_dragapult_ex.csv",
+      "status": "local_variant_not_current_official_original",
+      "sha256": "711ca78a178f64e22e1efbd38bf6f12afa10ff2bbf98bbe39fed71839e87a402",
+      "official_reference": "kiyotah/dragapult-ex-deck",
+      "card_copies_added_vs_current_official": 15,
+      "card_copies_removed_vs_current_official": 15,
+      "keep_policy": "retain_existing_research_configuration_do_not_overwrite"
+    },
+    {
+      "path": "source/project/agent_decks/real_mega_lucario_ex.csv",
+      "status": "local_variant_not_current_official_original",
+      "sha256": "2cb58236ef7ba8e19bc2a3cbdadb5e244122edec7b1046753cbd72d2f4a1dbc7",
+      "official_reference": "kiyotah/mega-lucario-ex-deck",
+      "card_copies_added_vs_current_official": 3,
+      "card_copies_removed_vs_current_official": 3,
+      "keep_policy": "retain_existing_research_configuration_do_not_overwrite"
+    },
+    {
+      "path": "source/project/agent_decks/real_mega_abomasnow_ex.csv",
+      "status": "local_variant_not_current_official_original",
+      "sha256": "f8533badf8fc924b70858de4aa75c7eac50b19345082df9713e86d4605226a14",
+      "official_reference": "kiyotah/mega-abomasnow-ex-deck",
+      "card_copies_added_vs_current_official": 12,
+      "card_copies_removed_vs_current_official": 12,
+      "keep_policy": "retain_existing_research_configuration_do_not_overwrite"
+    }
+  ]
+}

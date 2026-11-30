@@ -1,0 +1,54 @@
+{
+  "schema": "ptcg-curated-timeline-v1",
+  "events": [
+    {
+      "date": "2026-06-22",
+      "event": "Session 44 reset; rules/search before complex ML",
+      "evidence": "RULINGS.md",
+      "status": "historical"
+    },
+    {
+      "date": "2026-06-26",
+      "event": "Agent catalog consolidates brain x deck; field RL+MCTS regresses",
+      "evidence": "eval/AGENT_CATALOG_FULL.md",
+      "status": "historical"
+    },
+    {
+      "date": "2026-06-28",
+      "event": "Archaludon R7 historical pin 1196.1; reported peak 1224.2",
+      "evidence": "report/LADDER_BEST_SO_FAR.md",
+      "status": "historical checkpoint, not current score"
+    },
+    {
+      "date": "2026-07-31",
+      "event": "Pooled estimator and pilot-strength problems documented",
+      "evidence": "STATUS_BOARD.md; scripts/director_gate.py",
+      "status": "measurement lessons"
+    },
+    {
+      "date": "2026-08-09",
+      "event": "CUDA option and route priors support curriculum/mining only",
+      "evidence": "report/CODEX_ARCH_ROUTE_AVAILABILITY_PRIOR_20260809.md",
+      "status": "research only"
+    },
+    {
+      "date": "2026-08-14",
+      "event": "Route-not-ready weakness confirmed; exact replacement A/B still absent",
+      "evidence": "DAILY_LOG.md",
+      "status": "HOLD"
+    },
+    {
+      "date": "2026-08-16",
+      "event": "Board records instrument drift and stale ladder values",
+      "evidence": "STATUS_BOARD.md",
+      "status": "HOLD / archival snapshot"
+    },
+    {
+      "date": "2026-11-30",
+      "event": "Curated source and documentation preparation",
+      "evidence": "publication manifest",
+      "status": "export date; no new training claimed"
+    }
+  ],
+  "date_basis": "explicit dates in source records, not file modification times"
+}

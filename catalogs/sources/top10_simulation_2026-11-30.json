@@ -1,0 +1,64 @@
+{
+  "competition": "pokemon-tcg-ai-battle",
+  "track": "Simulation",
+  "snapshot_kind": "official_public_leaderboard_download_after_competition",
+  "retrieved_date": "2026-11-30",
+  "export_filename": "pokemon-tcg-ai-battle-publicleaderboard-2026-11-30T12:17:23.csv",
+  "source_url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+  "retrieval_command": "kaggle competitions leaderboard -c pokemon-tcg-ai-battle --download -p <local-cache>",
+  "source_csv_sha256": "e8d011306a60a4dd8d25bdf23d10ceacbed6b32f10deb52886f92522c71a0390",
+  "source_row_count": 6807,
+  "privacy_note": "Only top-ten public team labels, ranks and scores retained; member usernames, Team IDs and whole leaderboard omitted.",
+  "rows": [
+    {
+      "rank": 1,
+      "team": "Luca",
+      "score": 1398.2
+    },
+    {
+      "rank": 2,
+      "team": "palsystem",
+      "score": 1297.8
+    },
+    {
+      "rank": 3,
+      "team": "Unown Gradiant",
+      "score": 1280.5
+    },
+    {
+      "rank": 4,
+      "team": "flg",
+      "score": 1266.1
+    },
+    {
+      "rank": 5,
+      "team": "Petit Canard",
+      "score": 1257.3
+    },
+    {
+      "rank": 6,
+      "team": "KawattaTaido",
+      "score": 1229.5
+    },
+    {
+      "rank": 7,
+      "team": "LumenLiquidity",
+      "score": 1226.6
+    },
+    {
+      "rank": 8,
+      "team": "やる気元気ミワハルキ",
+      "score": 1214.2
+    },
+    {
+      "rank": 9,
+      "team": "Rmy",
+      "score": 1200.0
+    },
+    {
+      "rank": 10,
+      "team": "Azat Akhtyamov",
+      "score": 1195.3
+    }
+  ]
+}

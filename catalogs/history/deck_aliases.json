@@ -1,0 +1,14 @@
+[
+  {
+    "path": "source/project/agent_decks/from_notebooks/sample_archaludon_75wr_out_deck.csv",
+    "canonical": "source/project/agent/deck.csv"
+  },
+  {
+    "path": "source/project/agent_decks/real_iono.csv",
+    "canonical": "source/project/agent_decks/from_notebooks/official_iono_submission_deck.csv"
+  },
+  {
+    "path": "source/project/agent_decks/top_lb_02_Dries_Tufa_Labs.csv",
+    "canonical": "source/project/agent_decks/mined_top/top02_Dries_Tufa_Labs.csv"
+  }
+]

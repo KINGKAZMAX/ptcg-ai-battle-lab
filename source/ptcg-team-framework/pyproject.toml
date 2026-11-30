@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ptcg-team-framework"
+version = "0.1.0"
+description = "Actor-public planning and team workflow starter kit for PTCG AI agents"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "PTCG AI Team Framework contributors"}]
+dependencies = []
+
+[project.scripts]
+ptcg-team = "ptcg_team_framework.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ptcg_team_framework = ["py.typed", "fixture_data/*.json"]

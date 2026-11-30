@@ -1,0 +1,1004 @@
+{
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 31,
+      "sha256": "7846b37551c23529eb00c68fbb5a435390e922d9db2625cb88681c31746b289e"
+    },
+    {
+      "path": ".github/workflows/verify.yml",
+      "bytes": 1061,
+      "sha256": "f990398c3381c9e723229fe9bd5f57292aa79b1e0e759ceb6bca1c84b885c7bb"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 805,
+      "sha256": "d81bb7787515d809c80dc9fc78ac885d8cde5cc4817167239045b4f6c2818924"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 938,
+      "sha256": "8252ef9acb3e690e955210399ff71af9dc13b45d7788635ac34f8c3cd395e671"
+    },
+    {
+      "path": "archive/evidence/AGENT_CATALOG_FULL.md",
+      "bytes": 15935,
+      "sha256": "5e5d2709c55b48efa56970249c0b1942e9d550e009258295ad9596fc28f7035e"
+    },
+    {
+      "path": "archive/evidence/CODEX_ARCH_REPLAY_CURRICULUM_SAMPLE_PRIOR_20260809.md",
+      "bytes": 5131,
+      "sha256": "f27767632f72c29c816d2638877adf28a19e44471dbdf0c6abfc6b23f4a5ccc5"
+    },
+    {
+      "path": "archive/evidence/CODEX_ARCH_ROUTE_AVAILABILITY_PRIOR_20260809.md",
+      "bytes": 5898,
+      "sha256": "e984c6bbfaad2c6416d991fb41e0ff8f7529f9f8bbf036f8dad80c9917563589"
+    },
+    {
+      "path": "archive/evidence/CODEX_ARCH_WEAK4_END_ULTRABALL_TOP10SHADOW_REJECT_20260814.md",
+      "bytes": 1879,
+      "sha256": "2ad77dc018d031d0e737323b948ed43d856c4555d6dddd8bbba0c7e3919e77e3"
+    },
+    {
+      "path": "archive/evidence/CODEX_CURRENT_BUILD_LOCKED_ARCH_META_HOLD_20260813_0923.md",
+      "bytes": 1834,
+      "sha256": "63c4671f5faddea7959ad0c286019a38b794002524fd2db856eb461b9a7b8c2b"
+    },
+    {
+      "path": "archive/evidence/LADDER_BEST_SO_FAR.md",
+      "bytes": 2143,
+      "sha256": "a69c572056df107e9a78124ac4b56c192b3a8097006b091f9284197318923f5e"
+    },
+    {
+      "path": "archive/evidence/ladder_log.csv",
+      "bytes": 4574,
+      "sha256": "524aff8dfdf328c6180e6514e2ac621228697fbf6181cfdb87b5eb0d7820327c"
+    },
+    {
+      "path": "catalogs/evidence/prompt-extraction.json",
+      "bytes": 8942,
+      "sha256": "e42ff1f2c47e85bdedd96549ddc54da16bf600b815d14a971d56a80fb18cb081"
+    },
+    {
+      "path": "catalogs/evidence/screenshot-inventory.json",
+      "bytes": 25770,
+      "sha256": "046d9d7796db4bd9c881cb51934a53bc8a326f4d892a069d9fad07a94620f847"
+    },
+    {
+      "path": "catalogs/history/curated-decks.json",
+      "bytes": 4065,
+      "sha256": "95fd57847119b6e2dd2a51324c64bc4d0cfd4820f07f071630114cad523b289a"
+    },
+    {
+      "path": "catalogs/history/deck_aliases.json",
+      "bytes": 477,
+      "sha256": "862094ba9deeb54916fb276eb55b7b0fe4b57096b7ad175eea2608fd97f159ec"
+    },
+    {
+      "path": "catalogs/history/missing-sources.json",
+      "bytes": 849,
+      "sha256": "925d5704bc2a2902eac9744e41940cdd531377db66cb026dc940a824a1858a8a"
+    },
+    {
+      "path": "catalogs/history/timeline.json",
+      "bytes": 1763,
+      "sha256": "b209e5a4b3695993fc3aa9c820962c63ac62c0eaf9a796077b021e194ef072a4"
+    },
+    {
+      "path": "catalogs/sources/official-deck-restore.json",
+      "bytes": 4238,
+      "sha256": "83e0a921f74bcf016dacede88eff736f322ff1fd8e72d744db99cbf05ae0d6e4"
+    },
+    {
+      "path": "catalogs/sources/registry.json",
+      "bytes": 9706,
+      "sha256": "f6373b793b1600b996b52f4b5c06d7b83002557ca20682fe91a8d68c29c9d977"
+    },
+    {
+      "path": "catalogs/sources/top10_simulation_2026-11-30.csv",
+      "bytes": 232,
+      "sha256": "4438a735f9259fbbdc10e697f9bbca8230b86e5dd95ca5f0f941daf1dd6745f9"
+    },
+    {
+      "path": "catalogs/sources/top10_simulation_2026-11-30.json",
+      "bytes": 1559,
+      "sha256": "8dae1c1983f4c77a28425b39844354a4d04011cae73b35314b4faf2e1b6cdd22"
+    },
+    {
+      "path": "docs/.nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/evidence/images/01_policy_architecture.png",
+      "bytes": 70244,
+      "sha256": "998cdb4a6b65aad4f023059a52238fa5ef520a792434d170a5de0f522cde9d4f"
+    },
+    {
+      "path": "docs/evidence/images/03_contextual_mechanism_map.png",
+      "bytes": 99287,
+      "sha256": "98e3c0f981afe4a8fea0fdca86518c34766f50b6d10f7badbefdd05867b278de"
+    },
+    {
+      "path": "docs/evidence/images/10_evidence_ladder.png",
+      "bytes": 71684,
+      "sha256": "eaf1167b277a56db1d7497ba49819c83b01bb5a9e567b8088d571fcabbd5121a"
+    },
+    {
+      "path": "docs/evidence/PROJECT_PROMPTS.md",
+      "bytes": 9585,
+      "sha256": "2feea53c2e3f251e6286c461eedf2c0f23b3b3de29d6daceed4a2412b92c2dca"
+    },
+    {
+      "path": "docs/evidence/SCREENSHOT_INVENTORY.md",
+      "bytes": 2683,
+      "sha256": "83351bba4935d97452bdbd0cbeeac669e54cf2f577fd89f3df980026d36681c4"
+    },
+    {
+      "path": "docs/evidence/verification.txt",
+      "bytes": 7234,
+      "sha256": "d0858e95ec0e345f076f5d837833f88c721af55a68de2a7564853d740bb1a26a"
+    },
+    {
+      "path": "docs/history/MODELS_DECKS.md",
+      "bytes": 4645,
+      "sha256": "84e936324c1916220b72c21ccd19813bc00671d3147e5cee43b60049f8e5d179"
+    },
+    {
+      "path": "docs/history/PROMPTS_AND_SKILLS.md",
+      "bytes": 2350,
+      "sha256": "94425c07f0435f84f52f31933aca989dbff696ced15d6ee109f18d3144a734e4"
+    },
+    {
+      "path": "docs/history/TIMELINE.md",
+      "bytes": 2564,
+      "sha256": "ba7354a7241d7130c7457e43b5231f093be519f8125bee0acfec1b2476f06803"
+    },
+    {
+      "path": "docs/history/TRAINING_GUIDE.md",
+      "bytes": 8113,
+      "sha256": "d9aeffe8e04567b9782892fb415601e916b1218f4995944e9baa34147eaf3bec"
+    },
+    {
+      "path": "docs/index.html",
+      "bytes": 4038,
+      "sha256": "05b9fd70095b33470f7e6676279dbb38b651c7b0e12e67e04673a3f8e243c789"
+    },
+    {
+      "path": "docs/PUBLICATION.md",
+      "bytes": 1490,
+      "sha256": "af4473a47aafddfb2809f9ef9125a0334925d8d7475434ec5079842b0eb14787"
+    },
+    {
+      "path": "docs/research/DATA_ACCESS.md",
+      "bytes": 4962,
+      "sha256": "0af73a0009e44551337743c8e612c61ffafd5e31714c5b8a6381398bd117e7f4"
+    },
+    {
+      "path": "docs/research/PILOTS_AND_DECKS.md",
+      "bytes": 3950,
+      "sha256": "0a7ccfdc4ceab44816ba7bff6a48e8949da09e055883d837b992a8c3d48bafaa"
+    },
+    {
+      "path": "docs/research/README.md",
+      "bytes": 1244,
+      "sha256": "c1c698de5686622da74a63549cb58cce506dfefc2220347db17120c24b26bb26"
+    },
+    {
+      "path": "docs/research/TOP10.md",
+      "bytes": 5380,
+      "sha256": "37af4463930ec700dac4ce7f71df12375b6e95d112c29032653f7c5a2fe2bd84"
+    },
+    {
+      "path": "LICENSES/Apache-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5752,
+      "sha256": "d02797616e1dec2d235fe7cfd8d6834acf49ae5520b90d507031ad3629645508"
+    },
+    {
+      "path": "requirements-official.txt",
+      "bytes": 154,
+      "sha256": "594174a93669ed6c732a3a3e4615d636875f546291df2d3a8a15016de5df1f5a"
+    },
+    {
+      "path": "requirements-training.txt",
+      "bytes": 96,
+      "sha256": "579d5785b1794e9c4af3b977cd18a8a01fe96f69a7b88ea654e930d0c5023abc"
+    },
+    {
+      "path": "source/project/agent/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "source/project/agent/agent.py",
+      "bytes": 31605,
+      "sha256": "225ca6615206845b890024be96eaff420843318261ef918f8c19f55281fbbee6"
+    },
+    {
+      "path": "source/project/agent/alakazam_agent.py",
+      "bytes": 35177,
+      "sha256": "d17460728426ff9e95dc81e7911fb37b92d1cbd104a7f1dbe0025c744ef01719"
+    },
+    {
+      "path": "source/project/agent/alakazam_bench_guard.py",
+      "bytes": 634,
+      "sha256": "807fb30fdd274018ae732614816e36bd02c45b08c202aeeed6432618d52f03e4"
+    },
+    {
+      "path": "source/project/agent/archaludon_agent.py",
+      "bytes": 202130,
+      "sha256": "2775085996d13ba59f47325438f8d4ed5dd499bb45c1afbedfefde6333d3cf76"
+    },
+    {
+      "path": "source/project/agent/archaludon_bench_guard.py",
+      "bytes": 2659,
+      "sha256": "882042e577b67b5100368a47ffe857b9f4d54ab44403ea50317a1380b0f76165"
+    },
+    {
+      "path": "source/project/agent/bench_guard.py",
+      "bytes": 1796,
+      "sha256": "9dc50a92f8c7d50b0b7e674a5ae3c07ad921736e692615fa320f2fac7e59f44b"
+    },
+    {
+      "path": "source/project/agent/cg_bootstrap.py",
+      "bytes": 1254,
+      "sha256": "c62b5c55d3c4814b8e120f3e5c23434e2e62dbb4173a60fb14567be97d0f7b4a"
+    },
+    {
+      "path": "source/project/agent/crustle_levers.py",
+      "bytes": 19913,
+      "sha256": "51f6be5076580335445bdb4747429ed083caa96693c96316b03b093b59794555"
+    },
+    {
+      "path": "source/project/agent/deck.csv",
+      "bytes": 253,
+      "sha256": "42165967b565dd42ec426ecccfe79bfa7d72aa8306590e149dface0ee8bd530e"
+    },
+    {
+      "path": "source/project/agent/deck_scope.py",
+      "bytes": 3355,
+      "sha256": "0a0a24cb880f1554d3e40d79c8da7d0a2fdc393dd7f5ef81329356690bf0572b"
+    },
+    {
+      "path": "source/project/agent/deck_tech.py",
+      "bytes": 3700,
+      "sha256": "fec93ef69b9482a82ed9c8409938d4a7aae22f3dd3405bf9f7623c8cb7d3ca0e"
+    },
+    {
+      "path": "source/project/agent/dragapult_bench_guard.py",
+      "bytes": 874,
+      "sha256": "b5fda371cd7fda766456dede1da78058436113c6e843ee3f7a1fb1328727b559"
+    },
+    {
+      "path": "source/project/agent/dragapult_levers.py",
+      "bytes": 1892,
+      "sha256": "cfb90593a24d7d233baeb1a03f59cb4f4e0a8bbb2639940b81ea42b27bcf7c95"
+    },
+    {
+      "path": "source/project/agent/empty_bench_guard.py",
+      "bytes": 5703,
+      "sha256": "94de17e1e6f40357a71823c93d57702b8f1ea676bf2cbc48fa2a8f8d7a766571"
+    },
+    {
+      "path": "source/project/agent/evalfn.py",
+      "bytes": 2615,
+      "sha256": "07903a41b0e3524e2846176a7671e21ed18a20e87ed49ee7be87bbae7dea3e69"
+    },
+    {
+      "path": "source/project/agent/finish_search.py",
+      "bytes": 2392,
+      "sha256": "dbe144c5113658e5f3880f549648c1cc2e67798a709f4ae09d88ba3ced84f93d"
+    },
+    {
+      "path": "source/project/agent/kernel_loader.py",
+      "bytes": 1818,
+      "sha256": "65fd9f4cf49ef83d54271742c816b96d7e840bc89c8139cb465d3ae2301db2f8"
+    },
+    {
+      "path": "source/project/agent/lucario_policy.py",
+      "bytes": 37343,
+      "sha256": "2d2021c0f2284caf3e3563738320a3e76e52a54262ca3fcb9ac11275ed914a94"
+    },
+    {
+      "path": "source/project/agent/matchup_levers.py",
+      "bytes": 6132,
+      "sha256": "ed5161622499a2cf7bbc00d1f081af6f953ac9be8db0c2eaa4504ec4c86982a3"
+    },
+    {
+      "path": "source/project/agent/native_opponent.py",
+      "bytes": 1933,
+      "sha256": "2152f138c2f7c381a732efee8e3d56cd34d9345545b51b5cbf1e101649d25ac3"
+    },
+    {
+      "path": "source/project/agent/official_registry.py",
+      "bytes": 7298,
+      "sha256": "6f0b490fd2b2533cb93f55801695fe5b3c70a6f508f0668430a6f2251833995c"
+    },
+    {
+      "path": "source/project/agent/prize_tracker.py",
+      "bytes": 4970,
+      "sha256": "a9c4a17e37e0e119f316abe7365704d4f85a11fe804d2b58edf9e8654c1a227f"
+    },
+    {
+      "path": "source/project/agent/random_baseline.py",
+      "bytes": 862,
+      "sha256": "80ccc6edbeb844678204b83b7a65f00068d1139fa98b33cf33dc363b249e92af"
+    },
+    {
+      "path": "source/project/agent/rule_core.py",
+      "bytes": 36077,
+      "sha256": "a584896d1522ba3f32ff59da1a6d9cb241f13250c18cf575174b521f1c5b0e6c"
+    },
+    {
+      "path": "source/project/agent/sample_archaludon_75wr_main.py",
+      "bytes": 41018,
+      "sha256": "a4c53101be301c181bd477204a72c0e5cba65fddd34d8cd0ec4d36e4b41c9518"
+    },
+    {
+      "path": "source/project/agent/search_policy.py",
+      "bytes": 24159,
+      "sha256": "2512f8926b43d9d5187fb56e51ab53ad96db90fc15269149bc0752cb42abdb82"
+    },
+    {
+      "path": "source/project/agent/smart_bench.py",
+      "bytes": 4928,
+      "sha256": "aa53bcd1ecdee96b11fb101f4850ab94136db9fe05f03abdc3652151dd25a058"
+    },
+    {
+      "path": "source/project/agent/starmie_agent.py",
+      "bytes": 31680,
+      "sha256": "70e7c7cb525b571bca8015d76da302010df14d8fda9524ad83c261be9702c639"
+    },
+    {
+      "path": "source/project/agent/starmie_bench_guard.py",
+      "bytes": 480,
+      "sha256": "3382e7f7de0201b40aadb817e17019a72abcdd442dd329b9ff4aa987ba7bb2ac"
+    },
+    {
+      "path": "source/project/agent_decks/archaludon_ex_cinderace.csv",
+      "bytes": 250,
+      "sha256": "ab3ec8abdd79d50cea19d6558104fd84ef48bd6e41e4c3ed9efaacaafe39b24a"
+    },
+    {
+      "path": "source/project/agent_decks/from_notebooks/advanced_heuristic_alakazam_rising_tide_deck.csv",
+      "bytes": 261,
+      "sha256": "8eccc69c3bf7d499f38c6116c33c5fac837050bf0ec71a5a1883f0f20f41ddbc"
+    },
+    {
+      "path": "source/project/agent_decks/from_notebooks/dragapult_ucb1_out_deck.csv",
+      "bytes": 185,
+      "sha256": "e92d5717fd04865b0b528307df7a9d9aecc2c7b917bfbd5042fe58e3d1f26997"
+    },
+    {
+      "path": "source/project/agent_decks/from_notebooks/official_abomasnow_submission_deck.csv",
+      "bytes": 188,
+      "sha256": "90f308029355e7156470175f27ba6355c831116647bc8c5c3f206d585d6aca90"
+    },
+    {
+      "path": "source/project/agent_decks/from_notebooks/official_dragapult_submission_deck.csv",
+      "bytes": 261,
+      "sha256": "008816603a8ac836007f2cfc1c5b238177d7c1853eb3bbbbb931eec24cf717a7"
+    },
+    {
+      "path": "source/project/agent_decks/from_notebooks/official_iono_submission_deck.csv",
+      "bytes": 219,
+      "sha256": "bb264cca591df66a505b825c819557580606308dca2cee687c027164026bea55"
+    },
+    {
+      "path": "source/project/agent_decks/from_notebooks/official_lucario_submission_deck.csv",
+      "bytes": 245,
+      "sha256": "b4464eb525a25e6598a972d00efc5e5b5156372e77f51853f4076d8ebb34fd7d"
+    },
+    {
+      "path": "source/project/agent_decks/from_notebooks/sample_archaludon_75wr_out_deck.csv",
+      "bytes": 253,
+      "sha256": "42165967b565dd42ec426ecccfe79bfa7d72aa8306590e149dface0ee8bd530e"
+    },
+    {
+      "path": "source/project/agent_decks/mined_top/top01_flg.csv",
+      "bytes": 256,
+      "sha256": "0b1d08a8803bf05f58a9c2041c4c2f53f956b0122a0269fa49376b57d1a5c98a"
+    },
+    {
+      "path": "source/project/agent_decks/mined_top/top02_Dries_Tufa_Labs.csv",
+      "bytes": 252,
+      "sha256": "26cae19abf04477757035110c34dd38e5f2e6396484a1c5ddef1c2c815209f89"
+    },
+    {
+      "path": "source/project/agent_decks/mined_top/top03_Luca.csv",
+      "bytes": 258,
+      "sha256": "9128e67be7b95885d8f1f9e47a64bd21940e6ceeda992104503edbb5a6efa3df"
+    },
+    {
+      "path": "source/project/agent_decks/mined_top/top04_James_Cox_Henry_Chao.csv",
+      "bytes": 233,
+      "sha256": "f75b7e8444523dd393023f02a0ef4f176c4943ea34289a11bda10d09d986746f"
+    },
+    {
+      "path": "source/project/agent_decks/mined_top/top05_Majkel1337.csv",
+      "bytes": 262,
+      "sha256": "69c23217b429d44c16a2c0d5af689518654eeb4381f9777f33ea2b4dc60fa060"
+    },
+    {
+      "path": "source/project/agent_decks/mined_top/top06_LiamK.csv",
+      "bytes": 252,
+      "sha256": "b074e0e5ee7dd1afe9d8f8998e9b9efaf024c0ada1d352f9d64bc45e4fd99220"
+    },
+    {
+      "path": "source/project/agent_decks/mined_top/top11_Yushin_Ito.csv",
+      "bytes": 263,
+      "sha256": "9673331d750ebaf42a51ba45f3c74173f9472e55bd07c9ceb6f65f928b204823"
+    },
+    {
+      "path": "source/project/agent_decks/real_dragapult_ex.csv",
+      "bytes": 252,
+      "sha256": "a6a01e62ce073e1b46e658772aeff0e71a8aa68c2dccfbfa934b7fe934d94529"
+    },
+    {
+      "path": "source/project/agent_decks/real_mega_abomasnow_ex.csv",
+      "bytes": 185,
+      "sha256": "66e37caa6c0cc6eae69749c927f2bf717d4eeec3e8b003de113ffe131ee9ebc2"
+    },
+    {
+      "path": "source/project/agent_decks/real_mega_lucario_ex.csv",
+      "bytes": 241,
+      "sha256": "9c7e86786a8ec0cff272283cdcf733a859f3a4ef4d26923b009ad652936ddcd4"
+    },
+    {
+      "path": "source/project/agent_decks/ryotasueyoshi_alakazam_best5.csv",
+      "bytes": 262,
+      "sha256": "7b413177e5077777f2178143839c0155b03b92bbc8b3a6607621a7d43f351141"
+    },
+    {
+      "path": "source/project/agent_decks/starmie_cinderace_hybrid.csv",
+      "bytes": 261,
+      "sha256": "72372009ef9d9f3adbda221bf3d767c2c23aff40cc3728b5ced7fb36ecb41de1"
+    },
+    {
+      "path": "source/project/agent_decks/starmie_froslass_ashleysandlin.csv",
+      "bytes": 260,
+      "sha256": "77024e449190fe285a16a61c2c20c2f490aef05862c24464f838cab0ac0b8995"
+    },
+    {
+      "path": "source/project/agent_decks/starmie_froslass_risky_ruins.csv",
+      "bytes": 261,
+      "sha256": "42e67cd18ea2a55fc78c7bd3efe28b489ede9af2fb197385d4dc4ca6b15fd72b"
+    },
+    {
+      "path": "source/project/agent_decks/top10_live_goonew_d408fdb40f61.csv",
+      "bytes": 259,
+      "sha256": "8319a8ded0bf652999e5e4d91bc751f1e803d7caf22e62120d194f83645957d4"
+    },
+    {
+      "path": "source/project/agent_decks/top10_live_luca_3121746f2b28.csv",
+      "bytes": 252,
+      "sha256": "6ac73f525e9d78995b5955eb3bc8c492221ac373cd6206e4bba578c1ed012774"
+    },
+    {
+      "path": "source/project/agent_decks/top10_live_thai_c7b3253feaa4.csv",
+      "bytes": 257,
+      "sha256": "16612cc01d58fe84c16c597c26027e805139db1c26ea2661456be82283a89522"
+    },
+    {
+      "path": "source/project/agent_decks/top_lb_01_flg.csv",
+      "bytes": 252,
+      "sha256": "14a6fc50f0396593d8fd618678f89f196dfcceebcb62f6dc91b7a09d533dc469"
+    },
+    {
+      "path": "source/project/agent_decks/top_lb_02_Dries_Tufa_Labs.csv",
+      "bytes": 252,
+      "sha256": "26cae19abf04477757035110c34dd38e5f2e6396484a1c5ddef1c2c815209f89"
+    },
+    {
+      "path": "source/project/agent_decks/top_lb_03_Luca.csv",
+      "bytes": 258,
+      "sha256": "482cdd42f9786a4a3df03b98de4d4758f4020a4751132c0cebd554944197f02e"
+    },
+    {
+      "path": "source/project/agent_decks/top_lb_04_James_Cox_Henry_Chao.csv",
+      "bytes": 233,
+      "sha256": "4859775ef46a1f5c36117c13b1ab76438064cbd7a3c12648b5504c821ca04773"
+    },
+    {
+      "path": "source/project/agent_decks/top_lb_05_Majkel1337.csv",
+      "bytes": 245,
+      "sha256": "895c5819867baed057e8cc4ddcb9c32d04cc4fa5ba83d8918362f2b9e8412e4e"
+    },
+    {
+      "path": "source/project/agent_decks/top_lb_06_LiamK.csv",
+      "bytes": 254,
+      "sha256": "ba6720f5ddb825b718cd7f2905b357853b2c5615959326664f6115d76ab51231"
+    },
+    {
+      "path": "source/project/agent_decks/top_mined_alakazam.csv",
+      "bytes": 263,
+      "sha256": "0598646548d081832ec311c15fdc369b32c6f5e63175b0cfd1904d21fd082451"
+    },
+    {
+      "path": "source/project/data/CABT_API.md",
+      "bytes": 5883,
+      "sha256": "e7f790b9ce2a537845f184796d971844052204cda2de070fd55d26017d120d77"
+    },
+    {
+      "path": "source/project/data/COMPETITION_SCORING.md",
+      "bytes": 6558,
+      "sha256": "d1218818c9d7cbfcf4681f3340fdb953c5346553b9a7dc9d43c669ba2195656b"
+    },
+    {
+      "path": "source/project/data/EVAL_PROTOCOL.md",
+      "bytes": 9081,
+      "sha256": "c1abfaf265dbf55a930c409d6589ff44178dd07f08cccf361b54144923a33f64"
+    },
+    {
+      "path": "source/project/eval/__init__.py",
+      "bytes": 49,
+      "sha256": "cacfc8f2a0c4668f8d75230990c124afd5388f1a222501b103525f340153a2d4"
+    },
+    {
+      "path": "source/project/eval/field_registry.py",
+      "bytes": 1197,
+      "sha256": "8c0555731c35a64b8fa57d01bb6ae89fd0155e014ce99ed43c966dcae66c51ce"
+    },
+    {
+      "path": "source/project/eval/field_weights.py",
+      "bytes": 889,
+      "sha256": "2d4e3c7c20f1240ddbd6e2e5457b3fa8cb625ab6dbcd11368f14c95c887433dd"
+    },
+    {
+      "path": "source/project/eval/gates.py",
+      "bytes": 9821,
+      "sha256": "66037604073941aa7e2126da00c52b122ab1a376c28daacf11c7c9c06e91534b"
+    },
+    {
+      "path": "source/project/eval/harness.py",
+      "bytes": 12540,
+      "sha256": "f4b2d71f8dbc93588bb2f9a94e7a3d2e147a50fbe4001e08f4f1a3e8c08d511c"
+    },
+    {
+      "path": "source/project/field/registry.json",
+      "bytes": 15226,
+      "sha256": "d64fec6b26737eba2e76b1d63ca0434ffe00b508c37a2b55e9843fe64f281a5b"
+    },
+    {
+      "path": "source/project/README.md",
+      "bytes": 1606,
+      "sha256": "d307bc5ea72effc24d37642a1984befa1ea5d38052041fbede408e9c6a21c57c"
+    },
+    {
+      "path": "source/project/requirements.txt",
+      "bytes": 301,
+      "sha256": "827388fe367cbc71ae92b13109fe63cff7aeefe1b28e40309488b10cfef8d2fe"
+    },
+    {
+      "path": "source/project/RULINGS.md",
+      "bytes": 22718,
+      "sha256": "bcf9b56d90be942fe428b18d5d35f45f44ec40743c0d4567a88dcabb8f7fd865"
+    },
+    {
+      "path": "source/project/scripts/build_arch_opening_route_curriculum.py",
+      "bytes": 31706,
+      "sha256": "76675fe6a23734096b299c01d59559afb61342f736795dd55d1ffb093773439f"
+    },
+    {
+      "path": "source/project/scripts/build_arch_replay_curriculum_sample.py",
+      "bytes": 14399,
+      "sha256": "bc5deb5b5b79f3802271fd7ec029f96af4c37b74b26b2f279e1c0f15979cad29"
+    },
+    {
+      "path": "source/project/scripts/build_top10_focus_imitation_dataset.py",
+      "bytes": 20784,
+      "sha256": "a84abcd1cbfb75a8cd9d2d4abe56b915f62f8211fbf35bfadc5031932d7c2658"
+    },
+    {
+      "path": "source/project/scripts/check_upload_eligible.py",
+      "bytes": 15399,
+      "sha256": "4c463bbac6d82c73c9b2861f9e93d415458abd89a0290a1a376675da030689f8"
+    },
+    {
+      "path": "source/project/scripts/collect_iono_decisions.py",
+      "bytes": 35523,
+      "sha256": "ef5d74ee88e9856563c35e49d1ba500364a6cfbee7619ff8395e0afbf33cafd9"
+    },
+    {
+      "path": "source/project/scripts/convert_top10_focus_to_arch_curriculum.py",
+      "bytes": 10363,
+      "sha256": "f2361814b4917f9e29d3aaac335f3ef701569f39373453dd186f1b17a651599c"
+    },
+    {
+      "path": "source/project/scripts/director_gate.py",
+      "bytes": 139320,
+      "sha256": "48e19365e0ec6250178da23c44f48a4c624776dc6ea99cbf042ecc3511c4e04f"
+    },
+    {
+      "path": "source/project/scripts/extract_focus_episodes_from_zip.py",
+      "bytes": 14150,
+      "sha256": "97e665fc32a7473e7ba7891f420f1c6f8bb5d6db233f1e898ab4dd56837a7258"
+    },
+    {
+      "path": "source/project/scripts/extract_public_agents.py",
+      "bytes": 5491,
+      "sha256": "aae6b197a3fee936559fb853a86593eece0ef07a5c78b9af526684abc06f58f8"
+    },
+    {
+      "path": "source/project/scripts/gate_archaludon.py",
+      "bytes": 1947,
+      "sha256": "19f447cdbf434f16266714857e7e3a02ed69e51f69e01b9066b2ddd505750b4c"
+    },
+    {
+      "path": "source/project/scripts/stats_utils.py",
+      "bytes": 2299,
+      "sha256": "88f138cd4d1f18342fbc3092da0f999fd8a93e2f55483b5d2bfc9febcdeb99a9"
+    },
+    {
+      "path": "source/project/scripts/train_arch_replay_curriculum_sample_prior.py",
+      "bytes": 32207,
+      "sha256": "0abe1ee85d8f0f09ad69ea161bac61738f229f44513a7eb8cbac86803b9afcef"
+    },
+    {
+      "path": "source/project/scripts/train_arch_route_availability_prior.py",
+      "bytes": 36158,
+      "sha256": "10b4cb17dea81218bfa58614c74e33398434ed92f6b60208d2d9bd2df6ef2f39"
+    },
+    {
+      "path": "source/project/scripts/verify_archive.py",
+      "bytes": 6175,
+      "sha256": "463de8b97301d4db494416a9c808e39aa971c04d68ae72ea68e7eb2ed0c5228b"
+    },
+    {
+      "path": "source/ptcg-team-framework/.gitignore",
+      "bytes": 96,
+      "sha256": "02da7a949f30f3c2f9352f5d7233bc0cdfd2173917c8437e529907d9281dc401"
+    },
+    {
+      "path": "source/ptcg-team-framework/AGENTS.md",
+      "bytes": 2035,
+      "sha256": "44e141b1cf4202df53e3f32fd7619b29a55e56eea79f70e055673887a321beb7"
+    },
+    {
+      "path": "source/ptcg-team-framework/CONTRIBUTING.md",
+      "bytes": 468,
+      "sha256": "00969c0c7aac20e2918b2e85d922e302ec69789bdecc87c4bf2cf703c98d5874"
+    },
+    {
+      "path": "source/ptcg-team-framework/docs/architecture.md",
+      "bytes": 3126,
+      "sha256": "09163dfb3af1880168710f215f37dc6ee8484f2c0216547dec24c5536f278c4e"
+    },
+    {
+      "path": "source/ptcg-team-framework/docs/completion-audit.md",
+      "bytes": 5398,
+      "sha256": "a592fc0747099949731ae7463c1cf333962b9bd904f5c2070dfa94435c097377"
+    },
+    {
+      "path": "source/ptcg-team-framework/docs/team-framework-runbook.md",
+      "bytes": 3632,
+      "sha256": "a711fab59af775f0ba253f8ff147278534810b9002fcecfbe362fbe95003c3fb"
+    },
+    {
+      "path": "source/ptcg-team-framework/docs/team-framework-status.md",
+      "bytes": 3627,
+      "sha256": "17068094926ed70f6e0a3d20a4140b2b1a00505f4c97b0a4fc0a374b712d3b29"
+    },
+    {
+      "path": "source/ptcg-team-framework/docs/ten-day-plan.md",
+      "bytes": 1389,
+      "sha256": "a05bdc5242e76fb74f4aa5e33f590a1358370904b6735e59c91d1d060757da9a"
+    },
+    {
+      "path": "source/ptcg-team-framework/examples/minor-release-evidence.json",
+      "bytes": 331,
+      "sha256": "4b3f5853847d386a922befd4e130a704dbbc637f95222955eac41d1020ea79a5"
+    },
+    {
+      "path": "source/ptcg-team-framework/LICENSE",
+      "bytes": 1092,
+      "sha256": "bdbb3c42fc60b083e22a552c21f96d3fc0f480064bb8e3fae74f549260128abf"
+    },
+    {
+      "path": "source/ptcg-team-framework/pyproject.toml",
+      "bytes": 581,
+      "sha256": "edf7d39507648c907fb3eab679f188a9ea85ffbacdd01d384dd8b6734516f885"
+    },
+    {
+      "path": "source/ptcg-team-framework/README.md",
+      "bytes": 4974,
+      "sha256": "ae8e553136667b97aefd1ed6498978ee4a15a183de4ca5624572f90e4d1e25c5"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/__init__.py",
+      "bytes": 823,
+      "sha256": "53734caedca56da62f946c668165bbe380b0ce31026ccf6174cf60fc412257fa"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/accounts.py",
+      "bytes": 3184,
+      "sha256": "6f1afa1dc3b6e726adee420ffa82f8ee2e54afbdd3ff034a894ba6b71e88cc20"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/actions.py",
+      "bytes": 5896,
+      "sha256": "4ab95184d1b773b2c313f2b068ed3e1ee846fbbbca463cdeee6af02f98aa0f54"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/adapters/__init__.py",
+      "bytes": 428,
+      "sha256": "c314147770c4439459a1041978293072023f7b6b3e68aafac175f5b498798f94"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/adapters/base.py",
+      "bytes": 7586,
+      "sha256": "e5fcd65b0bfffe8b51f58e94fb9de89bfeb06a9a040f8d997a13cf72a7029b8c"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/adapters/c385.py",
+      "bytes": 1776,
+      "sha256": "b576590a67d5d71b828030ab95b53f86658d1ab71c9afc4822abd6550bf9f15b"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/adapters/dragapult.py",
+      "bytes": 1737,
+      "sha256": "e7dd32b54c6b046081dac4662b92e1490b15885059346e68aa5aed37e623f588"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/adapters/mega_lopunny.py",
+      "bytes": 1760,
+      "sha256": "0fbcfc7a575cbfb8163d87a24185a4b40d98dafd14d85ab47192c878536db384"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/adapters/raging_bolt.py",
+      "bytes": 1960,
+      "sha256": "25cdf952b9be2b79878b9762514e1171bb6b657eb6654e9ab9cb276410ae1d70"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/api.py",
+      "bytes": 1462,
+      "sha256": "813b8fe1e288fb20dccd69bec3839a60b288b425fa1da92956731324fdf70284"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/belief.py",
+      "bytes": 15146,
+      "sha256": "9d2d86d80bbd875492dd01229011991057e117f1793037cb4433243684da7cc9"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/cg_gateway.py",
+      "bytes": 4488,
+      "sha256": "0dc8c7c96cead6a69230b97a93f6b066466427bba3627ae53a401fb0076f1a8a"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/cli.py",
+      "bytes": 11861,
+      "sha256": "45e505ef7994915ba50c87698d29b541a81579390e2b99076705c7acd72c3e01"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/contracts.py",
+      "bytes": 2462,
+      "sha256": "b0b2daaf9b1fac571a43ca3b8c99d44e8a733b7552a19c7eb9baa53329955899"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/encoder.py",
+      "bytes": 4894,
+      "sha256": "68fb71fdd3c149d31039d94a38982419ef6552b8c1e9d096a87550fe3f14c92b"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/fixture_data/__init__.py",
+      "bytes": 45,
+      "sha256": "3fd1831187cf0d752ba7202b09466e4717c4537d62cb474485e64de4e09a45e2"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/fixture_data/c385.json",
+      "bytes": 1369,
+      "sha256": "e2d62f819ea95dd0f2f41225a484da3e5a9745028dad33343e3b2e91393d76cd"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/fixture_data/dragapult.json",
+      "bytes": 1813,
+      "sha256": "c099cba1f1cc9a4f911ee3a2b90599cdfda14599fc54c13394144bcbf1d314fa"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/fixture_data/mega-lopunny.json",
+      "bytes": 1579,
+      "sha256": "9915a0b497e1e033fa6c0d65578932a202741906c5c294ef203d965ace9cd247"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/fixture_data/raging-bolt.json",
+      "bytes": 1879,
+      "sha256": "c302e40f7fadceeb3d4981dcd856e985933e02ac98f636ee13a4c39f38ffad1e"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/fixtures.py",
+      "bytes": 2513,
+      "sha256": "c4d23e1de3ac4f3383b35c380ef394ee467cc5d9574345293baa582b64c92b6f"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/kaggle_client.py",
+      "bytes": 6218,
+      "sha256": "f7e28333c2a0d632b5fa7204858fb394dd4cb55b2dc1256d6593ebcbdd857773"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/ledger.py",
+      "bytes": 4413,
+      "sha256": "0d401ff08e89e6ec7b08f94902fd46f0db902daf14302d4c74dc36fb8e56a077"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/models.py",
+      "bytes": 5580,
+      "sha256": "37eb1375f44d715fecebf6df4f71cc4e8dc36376df30ac66c9ebcb54641c68c5"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/packager.py",
+      "bytes": 8218,
+      "sha256": "bd5dfe33d5622e90acdac135b5bd707c9ff4211f3b91737356d688a2755ee27c"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/planner.py",
+      "bytes": 28301,
+      "sha256": "fa040abc13f54574e61c42245933a377c24703da6f179ceb94e2135fca103401"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/py.typed",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/receipts.py",
+      "bytes": 5066,
+      "sha256": "2667a550ade4b1325e3645d305d24d9ac1b3f2430904cfc8d4828da06c945f62"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/registry.py",
+      "bytes": 689,
+      "sha256": "a527e08ca5092afebc21f2ea1dafbd7cb5bc497ac700a9c0e383b8cc8c784d32"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/release.py",
+      "bytes": 4887,
+      "sha256": "4506df8c1d3e083a44b99c5f673cfe782b524f377f21ea91b262ff77c9e6d13a"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/runtime.py",
+      "bytes": 9596,
+      "sha256": "2d4b52d8ef1a98e05a7a365f39778d41acd2c8c26a86087fd2fc1528cdf31683"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/scoring.py",
+      "bytes": 1069,
+      "sha256": "27882fed5a528c064301bdc4ef11f26988e2ae7b83b5d7e6c7fcfb944848c4c6"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/source_export.py",
+      "bytes": 4583,
+      "sha256": "b51cd751e02e0dfed1c3da51d0a68d0d8ace8d0639bf238cd69e5870124d0a54"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/strategic.py",
+      "bytes": 1167,
+      "sha256": "3a6074bb73ab343468ba3791a4b0f78d52d154babf40b7c5ddb02c658a1bae1a"
+    },
+    {
+      "path": "source/ptcg-team-framework/src/ptcg_team_framework/terminal.py",
+      "bytes": 2947,
+      "sha256": "2cbadda6003a38d55e75178f1d7c6bfd04bd6ac6cd80a44ee0b281ada47b4404"
+    },
+    {
+      "path": "source/ptcg-team-framework/tests/helpers.py",
+      "bytes": 4105,
+      "sha256": "0d4f334ac41b299ff200f62c39235f893d616e8a747bf617cd0b5c39d46b6cba"
+    },
+    {
+      "path": "source/ptcg-team-framework/tests/manual_bundle_cg_smoke.py",
+      "bytes": 3388,
+      "sha256": "67e4243846f76835c451087bbb1e46773adaebd12e0da24d839efa7c31bd397b"
+    },
+    {
+      "path": "source/ptcg-team-framework/tests/manual_cg_smoke.py",
+      "bytes": 3301,
+      "sha256": "156938a0930c280d4771557c58d9b6036feaa5e26d84a655a188d2e027bffc5d"
+    },
+    {
+      "path": "source/ptcg-team-framework/tests/test_contracts.py",
+      "bytes": 6355,
+      "sha256": "9e90b3a640a88c0786d593fa3c2624e8bc864bc64b475cae630d0386645dc92e"
+    },
+    {
+      "path": "source/ptcg-team-framework/tests/test_planner.py",
+      "bytes": 6192,
+      "sha256": "8017ecf01f1a6602aa4f5456770369b314546a20c745dc255e576bcb0313bb25"
+    },
+    {
+      "path": "source/ptcg-team-framework/tests/test_workflow.py",
+      "bytes": 11358,
+      "sha256": "f80b2277433869a52918a1ce5f0be98f182c2ccadbedab5fef43f2264959e5e6"
+    },
+    {
+      "path": "tests/test_public_tools.py",
+      "bytes": 2372,
+      "sha256": "707b6a8a8ed48f68e94b00bc6bfe8c0838701850a139b9875db3903b8449fc11"
+    },
+    {
+      "path": "tests/test_training_features.py",
+      "bytes": 8428,
+      "sha256": "9aa6dbfeb60f3034d810ac5e6c3ad5e4d4c89305878107955a8825dd8f89b3a5"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 2326,
+      "sha256": "41ea16cada066c0d325e0f2f0000e08cc293d832fd2453442173b7b284f73331"
+    },
+    {
+      "path": "tools/check_public_tree.py",
+      "bytes": 3432,
+      "sha256": "5d5ba1e4f289382f1e834790932f79dd0c891bc6c9a0c2c1dee160dd181ea8f4"
+    },
+    {
+      "path": "tools/official_assets.py",
+      "bytes": 7902,
+      "sha256": "394181b16cc5dcc380030fd71bfec3f05c06b26fef3b025534ec6e8a21d86844"
+    },
+    {
+      "path": "workflows/fleet/Fleet-Common.ps1",
+      "bytes": 13064,
+      "sha256": "bf4b6fd371d5d484b2d57dd034b5fd04fa9ae2e308a777c5f84a167da4d4e8af"
+    },
+    {
+      "path": "workflows/fleet/roles/_CONTRACT.md",
+      "bytes": 3819,
+      "sha256": "e69cbc248a04fb8e9ffa0f15d0b7c1485280bed8ce5e5639b12c2d47a3036fef"
+    },
+    {
+      "path": "workflows/fleet/roles/_ROUND.md",
+      "bytes": 1552,
+      "sha256": "8eeed2731ecd3f8fea68ceee585a48e6d335380651352c9f3355149bc8078b21"
+    },
+    {
+      "path": "workflows/fleet/roles/arch.md",
+      "bytes": 1249,
+      "sha256": "6e41ff326fbc2753b6701cbcacc1fffab5cbf79322d1ac9bf9d77109c5f9f146"
+    },
+    {
+      "path": "workflows/fleet/roles/crustle.md",
+      "bytes": 1346,
+      "sha256": "fd6179e584ea796656fce3711195422ce22fa615af0ebc02be34132b9a345c53"
+    },
+    {
+      "path": "workflows/fleet/roles/director.md",
+      "bytes": 2364,
+      "sha256": "bc7589c3b7cc39f101798fba305094674ee19d0f7195942a99f388afd04aa371"
+    },
+    {
+      "path": "workflows/fleet/roles/gputrain.md",
+      "bytes": 1605,
+      "sha256": "778afbdfae2df6dd08573910239c60772ae5ca65eb3a97b4260958c238bedb70"
+    },
+    {
+      "path": "workflows/fleet/roles/intel.md",
+      "bytes": 2012,
+      "sha256": "1f7310c4db490b5d4f16a77631c3e7dedcab960da5185c5b36cec05802699989"
+    },
+    {
+      "path": "workflows/fleet/roles/iono.md",
+      "bytes": 1932,
+      "sha256": "ae13bad486c5c32e05ada8eea07ae91aae004bc8d401d5380b32ddce9cdc708a"
+    },
+    {
+      "path": "workflows/fleet/Shard-Gate.ps1",
+      "bytes": 22293,
+      "sha256": "1699516e7ad957a6dd5f7036312fe85f948821360144190a9b86b7a37decd836"
+    },
+    {
+      "path": "workflows/prompts/AGENTS.md",
+      "bytes": 1920,
+      "sha256": "2559fd87b9bec7a3e4500cccabc33a0f6f9a31e4cea535c9a089a53eeee57655"
+    },
+    {
+      "path": "workflows/prompts/CLAUDE.md",
+      "bytes": 1922,
+      "sha256": "0f1d4218a80d3e0f6280da398b378d5f36ec3e36b9e68f9a1c9df97304c6b237"
+    }
+  ]
+}

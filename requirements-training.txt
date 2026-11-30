@@ -1,0 +1,3 @@
+# Select the PyTorch build appropriate to your own CPU/CUDA environment.
+torch>=2.2
+numpy>=1.26

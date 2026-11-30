@@ -1,0 +1,54 @@
+{
+  "schema": "deck-contract-fixture-v1",
+  "deck_slug": "c385",
+  "cases": [
+    {
+      "name": "Crustle evolves only after timing permission",
+      "kind": "evolution",
+      "source": 344,
+      "target": 345,
+      "appeared_this_turn": true,
+      "effect_evolution": false,
+      "expected": false
+    },
+    {
+      "name": "Ascension may evolve the same Dwebble",
+      "kind": "evolution",
+      "source": 344,
+      "target": 345,
+      "appeared_this_turn": true,
+      "effect_evolution": true,
+      "expected": true
+    },
+    {
+      "name": "Superb Scissors keeps weakness while ignoring effects",
+      "kind": "attack",
+      "attack": "Superb Scissors",
+      "inputs": {"attached_energy": 3, "target_is_weak": true},
+      "expected": {
+        "legal": true,
+        "active_damage": 240,
+        "distributed_damage_counters": 0,
+        "discarded_basic_energy": 0,
+        "effects": ["ignore_defender_effects"]
+      }
+    },
+    {
+      "name": "Recycler blocks premature deckout claim",
+      "kind": "deckout_claim",
+      "inputs": {
+        "opponent_deck": 0,
+        "recycler_remaining_upper": 1,
+        "required_draw_pending": true
+      },
+      "expected": false
+    },
+    {
+      "name": "Prize lead sign",
+      "kind": "prize_margin",
+      "self_remaining": 2,
+      "opponent_remaining": 5,
+      "expected": 3
+    }
+  ]
+}

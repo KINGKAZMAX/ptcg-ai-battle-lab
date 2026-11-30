@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "publication_date": "2026-11-30",
+  "stats": {
+    "reviewed_source_files": 4,
+    "reviewed_user_message_records": 313,
+    "reviewed_assistant_message_records": 3795,
+    "real_user_prompts_after_injected_context_filter": 14,
+    "historical_final_reports": 161,
+    "published_user_prompt_excerpts": 4,
+    "published_assistant_report_excerpts": 3,
+    "redaction_counts_in_published_excerpts": {
+      "credential": 1,
+      "email": 0,
+      "local_link": 7,
+      "local_path": 0,
+      "account_identifier": 1,
+      "uuid": 0,
+      "auth_header": 0
+    },
+    "current_publication_session_included": false,
+    "raw_tool_calls_included": false,
+    "reasoning_or_analysis_included": false
+  },
+  "entries": [
+    {
+      "timestamp_utc": "2026-08-11T20:36:25.046Z",
+      "role": "user",
+      "source": "historical-training-session",
+      "text": "/goal [REDACTED_SECRET] https://api.deepseek.com 開本地終端不同子agent，分部deepseek-v4-flash，deepseek-v4-pro，去輔助主綫提高[PROJECT_ACCOUNT]的排名和分數，学排名靠前的 50 名的玩家的录像回放的前 10 场对战，学习他们在打不同卡牌对手的时候是怎么使用撤退策略的，分析并让 DeepSeek 开 20 个子线程进行模拟对战，再把最终结果整理并出一份新的对战策略，進行本地cpu gpu强化訓練，再提交最强的"
+    },
+    {
+      "timestamp_utc": "2026-08-11T21:14:31.925Z",
+      "role": "assistant",
+      "source": "historical-training-session",
+      "text": "已完成：\n- 新增 20-worker DeepSeek 编排：`deepseek_retreat_strategy_workers.py`\n- 修正/增强 Top50 retreat replay mine：`analyze_top50_retreat_strategy.py`\n- 20 个 `deepseek-v4-flash` worker 全部返回，`deepseek-v4-pro` 汇总完成：\n  `SYNTHESIS.md`\n- 跑了本地 retreat A/B：`+7.50pp` raw，但 `NULL_SCREEN`，不够显著：\n  `CODEX_DEEPSEEK_RETREAT_ROUTE_AB_G20_20260812.md`\n- 跑了 CUDA research-only 训练：val top1 `39.29%`, top3 `71.32%`，结论 `CURRICULUM_OPTION_PRIOR_ONLY`：\n  `CODEX_DEEPSEEK_RETREAT_REPLAY_CURRICULUM_PRIOR_20260812.md`\n- 写了综合策略报告：\n  `CODEX_DEEPSEEK_TOP50_RETREAT_STRATEGY_SYNTHESIS_20260812.md`\n- 已更新 `STATE.md`",
+      "excerpt": true
+    },
+    {
+      "timestamp_utc": "2026-08-12T09:26:21.232Z",
+      "role": "user",
+      "source": "historical-training-session",
+      "text": "deepseek繼續分析如何突破，合理運用這台電腦性能"
+    },
+    {
+      "timestamp_utc": "2026-08-12T10:21:02.862Z",
+      "role": "user",
+      "source": "historical-training-session",
+      "text": "top10是什麼卡組，要不要換lucario卡組，立刻推送2次"
+    },
+    {
+      "timestamp_utc": "2026-08-12T18:50:11.176Z",
+      "role": "user",
+      "source": "historical-training-session",
+      "text": "(1、检测对手卡组为纯Crustle时，不进化为Marnie's Grimmsnarl ex，优先培养Froslass，通过Froslass的特性和Munkidori的特性取得胜利。2、检测对手卡组为Alakazam时，下调对于Munkidori的出场优先级，同时激活特定的Boss的代码。3、检测对手卡组为Marnie's Grimmsnarl ex时，优先保障我们时刻能有两组Marnie's Grimmsnarl ex，和更多的Munkidori，镜像对局中Munkidori才是致胜关键。4、检测对手卡组为Mega Lucario ex的对战中，DC可以优先集中给备战席的Makuhita。5、检测对手卡组为Teal Mask Ogerpon ex的对战中，基本参照对抗Crustle，但是保留出场Marnie's Grimmsnarl ex的可能，不过在Marnie's Grimmsnarl ex出场的回合就必须能够昏厥对手的Marnie's Grimmsnarl ex。）啓動多agent分析學習這個策略并且學習運用設置好之後馬上提交1、PTCG是一款有6张奖赏卡的游戏，通常的胜利方案是以取得这6张奖赏卡为主，也存在强制让对手抽干全牌库而获胜的控制卡组。 \n2、基于主要目的是拿取6张奖赏卡的背景下，我们在一般对局的开始就应当规划我们的获胜方法，从而倒推出我们需要几轮获胜、我们需要昏厥哪些宝可梦获胜、对手可能昏厥我们的哪些宝可梦，以及之后我们应该怎么做等系列问题，可谓宝可梦卡牌的实质是一场资源和轮次的交互博弈。我们取得胜利的决定性方案是决定性的，不过走的路线却是动态的。\r\n3、卡组中的卡都是一项资源，我们可以根据PTCG的基本动作为这些卡赋予等效的价值，不过根据时间的变动，他们的价值属性也在不断变化，例如老大的指令（Boss's Order)在开局伊始是一张价值属性很低的卡，因为他没有办法给我们提供过牌、充能、进化的便利，但是却可以强制交替对手的宝可梦，其最重要的反馈是可以便于我们昏厥可以昏厥的高价值宝可梦（多张奖励卡的宝可梦或者提供核心资源的宝可梦）。这里回到资源的论调，卡片是资源，所以抽卡就是获取资源，故而可以提供抽牌的志愿者非常强。因为送进弃牌区很难进一步回收资源，所以我们认为需要将卡牌送入弃牌区以获取卡牌的牌是破坏资源获取资源的，但是类似于高级球这样的卡牌又非常的强力，原因在于他可以将我们丢弃的资源转化为目前情况下动态分值更高的资源。同样，充能和换位都是一回合仅能执行一次的效果，所以能够提供额外充能或者换位的效果都是强力的资源，其中充能的权总往往会伴随着对局的推移慢慢下降。资源论是这个游戏的核心，也是最难的部分。\r\n4、卡组中的绝对核心其实只有宝可梦卡和能量，所有的训练家卡都是在辅助他们的战斗，其中有一部分卡可以等效帮我将众多重要的宝可梦、能力串联起来，这就是“等效”关系，在整体的逻辑中等效关系是复杂的，某一张训练家卡可能会等效很多卡牌，但是我们在实际的对局中又只能选择其中的一个，真让人感到有一点遗憾，这个时候就要回到我们的第一点，因为我们有设定的目的，我们倒推演算最接近目的方案即可。\r\n5、Anti策略：PTCG中因为存在属性克制以及某些特殊的特性，故而某些卡组在对战之中天然会存在较大的劣势，这往往可以归类为几种情况，其一是优势奖差，这体现在一套卡组是以一奖宝可梦为主的情况，他在面对以多奖宝可梦为核心的卡组时会拥有天然的奖差优势。但是这样的卡组往往会因为系统的因素存在一定的劣势，例如Meta大火的胡地（Alakazam）卡组，他需要依靠手牌数量来进行攻击，这个时候如果我们的卡组携带了裁判（Judge）就会占据上风，这个时候整场对局的目标就成了对胡地卡组抽牌轴的破坏为主了。其二是特性优势，目前Meta中的Crustle卡组因为不会受到宝可梦ex的招式的伤害，在面对ex宝可梦为主的卡组几乎占尽优势，其还存在120点伤害的招式也让他的破坏力不容小觑。在这种对局中，部分存在副打手的卡组就可以通过使用非ex的副打手来攻击，而没有携带副打手的ex卡组只能采用不进化为ex阶段来尝试攻击Crustle，通过这样恶心的办法来让自己取得胜利。"
+    },
+    {
+      "timestamp_utc": "2026-08-14T00:54:27.082Z",
+      "role": "assistant",
+      "source": "historical-training-session",
+      "text": "本輪新增了：\n\n- 重建 Top10 deck atlas：`20` deck exports\n- 重建 Top10 imitation：`42148` 行\n- 轉 Arch curriculum：`39725` 行\n- CUDA prior 訓練完成：top1 `53.32%`, top3 `80.35%`\n- Top10 retreat 分析：合法撤退時實際撤退只有 `5.53%`，高價值 bounded mine 是 `3.05%`\n- 測了 Top10 候選 `Ultra Ball -> END`：表面 `+5.31pp`，但未過 `2*SE`，且實際 override 對局 `6/10/11` 偏負，所以判定 `CAUSAL_REJECT`",
+      "excerpt": true
+    },
+    {
+      "timestamp_utc": "2026-08-14T03:56:06.515Z",
+      "role": "assistant",
+      "source": "historical-training-session",
+      "text": "这轮做出的新进展：\n- 启动 3 个只读子 agent，分别查本地突破面、meta/卡组、Kaggle 冠军方法映射。\n- 跑了 Top20 pressure gate：已知 native 行整体 `84.38%`，真正弱行是 `AlphaTcg Alakazam 60.00%`；Mega Lucario/Dragapult 不是当前主拖累，所以**不换 Lucario**。\n- 加跑 Alpha g320 confirm：`52.50%`，`route_not_ready_t4plus` 只有 `28.35%`，弱点确认更强。\n- CUDA prior 跑完：route-failure AUC `0.990/0.997`，但仍是 mining-only。\n- exact-group miner 仍无 A/B 权限；FML -> play-Duraludon prefilter `forced_seen=0`，关闭这条。\n- `py_compile` + `tests.test_no_submit_guard` 通过，最后确认无残留 Python 训练/评估进程。",
+      "excerpt": true
+    }
+  ]
+}

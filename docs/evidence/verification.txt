@@ -1,0 +1,90 @@
+PUBLICATION VALIDATION — 2026-11-30
+This is a new validation transcript, not a historical terminal screenshot.
+
+cwd=.
+command=python -m unittest discover -s tests -v
+test_nested_engine_discovery_with_synthetic_package (test_public_tools.PublicToolsTests.test_nested_engine_discovery_with_synthetic_package) ... ok
+test_random_baseline_matches_historical_sampling (test_public_tools.PublicToolsTests.test_random_baseline_matches_historical_sampling) ... ok
+test_zip_traversal_rejected_before_extraction (test_public_tools.PublicToolsTests.test_zip_traversal_rejected_before_extraction) ... ok
+test_episode_is_whole_across_seats_events_copies_and_row_order (test_training_features.TrainingFeatureTests.test_episode_is_whole_across_seats_events_copies_and_row_order) ... ok
+test_loss_weight_changes_loss_tensor_only (test_training_features.TrainingFeatureTests.test_loss_weight_changes_loss_tensor_only) ... ok
+test_missing_all_group_identity_fails_closed (test_training_features.TrainingFeatureTests.test_missing_all_group_identity_fails_closed) ... ok
+test_missing_episode_id_groups_whole_source_and_never_row_fallback (test_training_features.TrainingFeatureTests.test_missing_episode_id_groups_whole_source_and_never_row_fallback) ... ok
+test_nonfinite_or_nonpositive_weights_fail (test_training_features.TrainingFeatureTests.test_nonfinite_or_nonpositive_weights_fail) ... ok
+test_one_epoch_uses_grouped_holdout_and_emits_new_schema (test_training_features.TrainingFeatureTests.test_one_epoch_uses_grouped_holdout_and_emits_new_schema) ... ok
+test_outcomes_chosen_tags_provenance_and_weights_do_not_change_inputs (test_training_features.TrainingFeatureTests.test_outcomes_chosen_tags_provenance_and_weights_do_not_change_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.436s
+
+OK
+
+exit=0
+
+cwd=source\ptcg-team-framework
+command=python -m unittest discover -s tests -v
+{
+  "bundle": "C:/Users/USER\\AppData\\Local\\Temp\\tmpq16bfc7x\\submission.tar.gz",
+  "deck_slug": "dragapult",
+  "framework_id": "drag-v1",
+  "last_callable_is_agent": true,
+  "manifest_sha256": "5ce2389e0ed325eb053e48cc0f7a8a2ae02f01eec52888f138bb35316a5b2e8b",
+  "manifest_verified": true,
+  "no_file_exec": true,
+  "public_symbols": [
+    "DECK",
+    "FRAMEWORK_ID",
+    "LAST_RUNTIME_REPORT",
+    "agent"
+  ],
+  "reset_smoke": true,
+  "sha256": "2ab0830bb3dacc2ba54b85923cb7bdb48f7e91ccc40af64ddf76718d17948b84",
+  "size": 39163
+}
+{
+  "dailyLimit": 5,
+  "dailyQuota": 5,
+  "numToday": 2,
+  "remainingToday": 3
+}
+test_actor_public_digest_ignores_opponent_hand_and_prize_identity (test_contracts.ContractTests.test_actor_public_digest_ignores_opponent_hand_and_prize_identity) ... ok
+test_all_four_adapters_and_fixtures (test_contracts.ContractTests.test_all_four_adapters_and_fixtures) ... ok
+test_belief_is_stable_under_private_hand_identity_change (test_contracts.ContractTests.test_belief_is_stable_under_private_hand_identity_change) ... ok
+test_exact_physical_twins_deduplicate (test_contracts.ContractTests.test_exact_physical_twins_deduplicate) ... ok
+test_large_physical_twin_selection_does_not_expand_permutations (test_contracts.ContractTests.test_large_physical_twin_selection_does_not_expand_permutations) ... ok
+test_order_sensitive_and_unordered_selection (test_contracts.ContractTests.test_order_sensitive_and_unordered_selection) ... ok
+test_prize_margin_is_root_actor_perspective (test_contracts.ContractTests.test_prize_margin_is_root_actor_perspective) ... ok
+test_public_ledger_tracks_energy_status_and_control_obligations (test_contracts.ContractTests.test_public_ledger_tracks_energy_status_and_control_obligations) ... ok
+test_root_perspective_stays_private_during_opponent_controller (test_contracts.ContractTests.test_root_perspective_stays_private_during_opponent_controller) ... ok
+test_semantic_population_limit_fails_explicitly (test_contracts.ContractTests.test_semantic_population_limit_fails_explicitly) ... ok
+test_terminal_reason_is_taken_from_public_result_log (test_contracts.ContractTests.test_terminal_reason_is_taken_from_public_result_log) ... ok
+test_chance_is_adversarial_for_proof (test_planner.PlannerTests.test_chance_is_adversarial_for_proof) ... ok
+test_depth_cutoff_fails_closed_and_denominator_is_incomplete (test_planner.PlannerTests.test_depth_cutoff_fails_closed_and_denominator_is_incomplete) ... ok
+test_opponent_min_node_uses_best_response (test_planner.PlannerTests.test_opponent_min_node_uses_best_response) ... ok
+test_optional_scorer_orders_but_never_removes_candidate (test_planner.PlannerTests.test_optional_scorer_orders_but_never_removes_candidate) ... ok
+test_proved_win_selected_in_every_paired_world (test_planner.PlannerTests.test_proved_win_selected_in_every_paired_world) ... ok
+test_transposition_is_counted_by_opaque_state_key (test_planner.PlannerTests.test_transposition_is_counted_by_opaque_state_key) ... ok
+test_account_package_uses_manifest_deck_and_records_candidate (test_workflow.WorkflowTests.test_account_package_uses_manifest_deck_and_records_candidate) ... ok
+test_accounts_are_isolated_append_only_streams (test_workflow.WorkflowTests.test_accounts_are_isolated_append_only_streams) ... ok
+test_deterministic_exact_tar_thin_surface (test_workflow.WorkflowTests.test_deterministic_exact_tar_thin_surface) ... ok
+test_harvest_is_idempotent_by_episode_id (test_workflow.WorkflowTests.test_harvest_is_idempotent_by_episode_id) ... ok
+test_kaggle_submit_api_requires_explicit_authorization (test_workflow.WorkflowTests.test_kaggle_submit_api_requires_explicit_authorization) ... ok
+test_limits_records_an_account_quota_receipt (test_workflow.WorkflowTests.test_limits_records_an_account_quota_receipt) ... ok
+test_major_gate_passes_only_complete_proof (test_workflow.WorkflowTests.test_major_gate_passes_only_complete_proof) ... ok
+test_manifest_chain_rejects_rewrite (test_workflow.WorkflowTests.test_manifest_chain_rejects_rewrite) ... ok
+test_minor_and_major_gates_are_separate (test_workflow.WorkflowTests.test_minor_and_major_gates_are_separate) ... ok
+test_receipt_store_is_content_addressed_and_validates_proof (test_workflow.WorkflowTests.test_receipt_store_is_content_addressed_and_validates_proof) ... ok
+test_source_export_is_deterministic_and_privacy_scanned (test_workflow.WorkflowTests.test_source_export_is_deterministic_and_privacy_scanned) ... ok
+test_source_export_rejects_a_non_project_root (test_workflow.WorkflowTests.test_source_export_rejects_a_non_project_root) ... ok
+test_source_export_round_trip_is_identical (test_workflow.WorkflowTests.test_source_export_round_trip_is_identical) ... ok
+test_workspace_init_only_adds_deck_integration_files (test_workflow.WorkflowTests.test_workspace_init_only_adds_deck_integration_files) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 1.814s
+
+OK
+
+exit=0
+
+FRESH ENVIRONMENT INSTALL: PASS; CLI decks lists c385, dragapult, mega-lopunny, raging-bolt; doctor validates all four.
+EXTERNAL OFFICIAL SDK INTEGRATION SMOKE: completed 1 game against random baseline, result=b (baseline win). This only checks integration; no win-rate or ladder claim. Official SDK was loaded externally and is not in the public package.

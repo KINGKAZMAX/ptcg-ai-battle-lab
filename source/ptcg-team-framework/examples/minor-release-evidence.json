@@ -1,0 +1,14 @@
+{
+  "deck_valid": true,
+  "changed_loss_checkpoints": 2,
+  "improved_loss_checkpoints": 1,
+  "representative_wins": 8,
+  "regressed_wins": 0,
+  "entry_smoke": true,
+  "reset_smoke": true,
+  "exact_tar_smoke": true,
+  "runtime_errors": 0,
+  "exact_labels": 0,
+  "heuristic_labels": 2,
+  "bundle_hash": "replace-with-exact-sha256"
+}

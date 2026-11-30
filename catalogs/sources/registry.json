@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-11-30",
+  "timezone": "Asia/Hong_Kong",
+  "policy": "Primary sources only for substantive claims. Public visibility is not redistribution permission. Identity-only and historical links do not imply full current content verification.",
+  "sources": [
+    {
+      "id": "simulation-overview",
+      "category": "official_competition",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle",
+      "verification": "page_identity_only",
+      "access_and_rights_note": "Competition terms; no mirror permission inferred."
+    },
+    {
+      "id": "simulation-rules",
+      "category": "official_rules",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/rules",
+      "verification": "page_identity_only_current_body_unavailable",
+      "access_and_rights_note": "Historical bundled engine notice confirms competition-only use; read the version accepted on Kaggle."
+    },
+    {
+      "id": "simulation-data",
+      "category": "official_data",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/data",
+      "verification": "historical_project_source",
+      "access_and_rights_note": "Authenticated official download only; do not mirror engine, card tables, PDFs or replays."
+    },
+    {
+      "id": "simulation-leaderboard",
+      "category": "official_ranking",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+      "verification": "official_cli_csv_downloaded",
+      "access_and_rights_note": "Retained only ten public team labels, ranks and scores; see snapshot checksum."
+    },
+    {
+      "id": "strategy-rules",
+      "category": "official_rules",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/rules",
+      "verification": "indexed_primary_body_read",
+      "access_and_rights_note": "Competition Data restrictions; excludes sponsor materials from open-source code; participant model rights retain competition-use restrictions."
+    },
+    {
+      "id": "strategy-data",
+      "category": "official_data",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/data",
+      "verification": "historical_project_source",
+      "access_and_rights_note": "Obtain under applicable competition rules; no redistribution permission inferred."
+    },
+    {
+      "id": "playground-overview",
+      "category": "official_continuation",
+      "url": "https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground",
+      "verification": "indexed_primary_body_read",
+      "access_and_rights_note": "Separate best-of-three continuation; current rules and data access apply."
+    },
+    {
+      "id": "playground-data",
+      "category": "official_data",
+      "url": "https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground/data",
+      "verification": "page_identity_only",
+      "access_and_rights_note": "Accept current rules via organizer access; not a license extension for old packages."
+    },
+    {
+      "id": "playground-rules",
+      "category": "official_rules",
+      "url": "https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground/rules",
+      "verification": "linked_from_official_competition",
+      "access_and_rights_note": "Read current text before use; no authorization inferred from link."
+    },
+    {
+      "id": "cabt-api",
+      "category": "official_documentation",
+      "url": "https://matsuoinstitute.github.io/cabt/",
+      "verification": "primary_body_read",
+      "access_and_rights_note": "Documentation access does not license engine or card data redistribution."
+    },
+    {
+      "id": "episode-index",
+      "category": "official_data_index",
+      "url": "https://www.kaggle.com/datasets/kaggle/pokemon-tcg-ai-battle-episodes-index",
+      "verification": "page_identity_only",
+      "access_and_rights_note": "Resolve daily official replay sources under their access terms."
+    },
+    {
+      "id": "rl-mcts-starter",
+      "category": "organizer_starter",
+      "url": "https://www.kaggle.com/code/kiyotah/reinforcement-learning-and-mcts-sample-code",
+      "verification": "page_identity_only",
+      "access_and_rights_note": "Inspect source license and attached competition materials before reuse."
+    },
+    {
+      "id": "replay-export-starter",
+      "category": "organizer_starter",
+      "url": "https://www.kaggle.com/code/kiyotah/how-to-output-local-battle-as-json-and-view",
+      "verification": "historical_project_source",
+      "access_and_rights_note": "Historical reference; body not revalidated in this pass."
+    },
+    {
+      "id": "kaggle-environments",
+      "category": "official_integration_code",
+      "url": "https://github.com/Kaggle/kaggle-environments",
+      "verification": "linked_by_official_playground",
+      "access_and_rights_note": "Repository license and engine/data terms are separate."
+    },
+    {
+      "id": "rank1-author-code",
+      "category": "participant_code",
+      "url": "https://github.com/yijieyuan/kaggle-pokemon-tcg",
+      "verification": "indexed_primary_body_read",
+      "access_and_rights_note": "Author says code follows second round; figures and supplements currently advertised. No whole-project license asserted here."
+    },
+    {
+      "id": "rank3-author-code",
+      "category": "participant_code",
+      "url": "https://github.com/dipamc/kaggle-ptcg-ai-battle",
+      "verification": "primary_body_read",
+      "access_and_rights_note": "MIT shown by author repository; excluded official simulator dependencies remain under their own terms."
+    },
+    {
+      "id": "rank1-writeup",
+      "category": "participant_writeup",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/new-writeup-1784257142000",
+      "verification": "page_identity_only",
+      "access_and_rights_note": "Link and short attribution only; inspect original license and attachments."
+    },
+    {
+      "id": "rank2-writeup",
+      "category": "participant_writeup",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/new-writeup-1788449799640",
+      "verification": "indexed_primary_body_read",
+      "access_and_rights_note": "Link and short attribution only; inspect original license and attachments."
+    },
+    {
+      "id": "rank3-writeup",
+      "category": "participant_writeup",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/team-unown-gradiant-solution-all-decks-on-hand",
+      "verification": "page_identity_only_author_repository_read",
+      "access_and_rights_note": "Link and short attribution only; inspect original license and attachments."
+    },
+    {
+      "id": "rank4-writeup",
+      "category": "participant_writeup",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/new-writeup-1782463123738",
+      "verification": "page_identity_only",
+      "access_and_rights_note": "Link and short attribution only; inspect original license and attachments."
+    },
+    {
+      "id": "rank5-writeup",
+      "category": "participant_writeup",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/new-writeup-1787069823045",
+      "verification": "indexed_primary_body_read",
+      "access_and_rights_note": "Link and short attribution only; inspect original license and attachments."
+    },
+    {
+      "id": "rank6-writeup",
+      "category": "participant_writeup",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/new-writeup-1787373273295",
+      "verification": "indexed_primary_body_read",
+      "access_and_rights_note": "Link and short attribution only; inspect original license and attachments."
+    },
+    {
+      "id": "rank7-writeup",
+      "category": "participant_writeup",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/7th-place-solution-for-the-ptcg-ai-battle-challeng",
+      "verification": "page_identity_only",
+      "access_and_rights_note": "Link and short attribution only; inspect original license and attachments."
+    },
+    {
+      "id": "rank8-writeup",
+      "category": "participant_writeup",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/8th-place-solution-yaruki-genki-miwa-haruki",
+      "verification": "indexed_primary_body_read",
+      "access_and_rights_note": "Link and short attribution only; inspect original license and attachments."
+    },
+    {
+      "id": "community-archaludon-75wr",
+      "title": "A Sample Archaludon: 75% WR vs my 1300+ Starmie",
+      "url": "https://www.kaggle.com/code/masamikobayashi/a-sample-archaludon-75-wr-vs-my-1300-starmie",
+      "kind": "community_agent_notebook",
+      "author": "tomatomato / masamikobayashi",
+      "license": "Apache-2.0 (Kaggle notebook listing)",
+      "checked_date": "2026-11-30",
+      "verification": "Latest official kernels pull main-cell body matches the local delegate after newline/edge-whitespace normalization. SDK is excluded. Historical v5 version not independently recovered.",
+      "local_source": "source/project/agent/sample_archaludon_75wr_main.py"
+    }
+  ],
+  "gaps": [
+    {
+      "simulation_rank": 9,
+      "team": "Rmy",
+      "status": "no_independently_verified_solution_link_retrieved"
+    },
+    {
+      "simulation_rank": 10,
+      "team": "Azat Akhtyamov",
+      "status": "no_independently_verified_solution_link_retrieved"
+    }
+  ]
+}

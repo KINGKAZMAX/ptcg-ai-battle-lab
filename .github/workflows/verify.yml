@@ -1,0 +1,31 @@
+name: Verify public research kit
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  portable:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/check_public_tree.py
+      - run: python -m pip install --no-deps ./source/ptcg-team-framework
+      - run: ptcg-team decks
+      - run: ptcg-team doctor
+      - run: python -m unittest discover -s tests -v
+      - name: Portable framework contracts
+        working-directory: source/ptcg-team-framework
+        env:
+          PYTHONPATH: src:tests
+        run: python -m unittest discover -s tests -v
+  training-contracts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: python -m unittest discover -s tests -p test_training_features.py -v

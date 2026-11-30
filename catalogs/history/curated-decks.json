@@ -1,0 +1,94 @@
+{
+  "schema": "ptcg-curated-decks-v1",
+  "reviewed_at": "2026-11-30",
+  "decks": [
+    {
+      "id": "archaludon_ex_cinderace",
+      "source_path": "source/project/agent_decks/archaludon_ex_cinderace.csv",
+      "sha256_local_source": "ab3ec8abdd79d50cea19d6558104fd84ef48bd6e41e4c3ed9efaacaafe39b24a",
+      "card_count": 60,
+      "valid_60_integer_ids": true,
+      "distribution": "published research configuration"
+    },
+    {
+      "id": "real_iono",
+      "source_path": "source/project/agent_decks/real_iono.csv",
+      "sha256_local_source": "e36d46c5bcafdef8a5d0e6caeb34dd8db09119c62d8fb67c99e89e7eed39f974",
+      "card_count": 60,
+      "valid_60_integer_ids": true,
+      "distribution": "official local restore required; see catalogs/sources/official-deck-restore.json"
+    },
+    {
+      "id": "dragapult_ex_sample",
+      "source_path": "source/project/agent_decks/dragapult_ex_sample.csv",
+      "sha256_local_source": "c39c8fb6079f315e3b2129a68cfbffa6f7fca4be0b3fe8fb7931c325e67e6aff",
+      "card_count": 60,
+      "valid_60_integer_ids": true,
+      "distribution": "official local restore required; see catalogs/sources/official-deck-restore.json"
+    },
+    {
+      "id": "real_dragapult_ex",
+      "source_path": "source/project/agent_decks/real_dragapult_ex.csv",
+      "sha256_local_source": "711ca78a178f64e22e1efbd38bf6f12afa10ff2bbf98bbe39fed71839e87a402",
+      "card_count": 60,
+      "valid_60_integer_ids": true,
+      "distribution": "published research configuration"
+    },
+    {
+      "id": "real_mega_lucario_ex",
+      "source_path": "source/project/agent_decks/real_mega_lucario_ex.csv",
+      "sha256_local_source": "2cb58236ef7ba8e19bc2a3cbdadb5e244122edec7b1046753cbd72d2f4a1dbc7",
+      "card_count": 60,
+      "valid_60_integer_ids": true,
+      "distribution": "published research configuration"
+    },
+    {
+      "id": "real_mega_abomasnow_ex",
+      "source_path": "source/project/agent_decks/real_mega_abomasnow_ex.csv",
+      "sha256_local_source": "f8533badf8fc924b70858de4aa75c7eac50b19345082df9713e86d4605226a14",
+      "card_count": 60,
+      "valid_60_integer_ids": true,
+      "distribution": "published research configuration"
+    },
+    {
+      "id": "ryotasueyoshi_alakazam_best5",
+      "source_path": "source/project/agent_decks/ryotasueyoshi_alakazam_best5.csv",
+      "sha256_local_source": "89edbde696f70a47889a0390f06158e2b0e4ecf6eab405b3c991930003413f6a",
+      "card_count": 60,
+      "valid_60_integer_ids": true,
+      "distribution": "published research configuration"
+    },
+    {
+      "id": "top_mined_alakazam",
+      "source_path": "source/project/agent_decks/top_mined_alakazam.csv",
+      "sha256_local_source": "d88a6703b585708ab661372f9a0cd79688f3e353a3a794ca8bb4d96ee2e1e6f8",
+      "card_count": 60,
+      "valid_60_integer_ids": true,
+      "distribution": "published research configuration"
+    },
+    {
+      "id": "top_lb_dries_grimmsnarl",
+      "source_path": "source/project/agent_decks/top_lb_dries_grimmsnarl.csv",
+      "sha256_local_source": "1bc97f66fdbba9493c5439254ad72445913a1a83f24c0b2b39eda0ed004f75b8",
+      "card_count": 60,
+      "valid_60_integer_ids": true,
+      "distribution": "official local restore required; see catalogs/sources/official-deck-restore.json"
+    },
+    {
+      "id": "top_lb_luca_grimmsnarl",
+      "source_path": "source/project/agent_decks/top_lb_luca_grimmsnarl.csv",
+      "sha256_local_source": "6bc1d2d705627da1c05c6cf595169e3ae132d7f1d18a78a3b7c592cb5ce0dc10",
+      "card_count": 60,
+      "valid_60_integer_ids": true,
+      "distribution": "official local restore required; see catalogs/sources/official-deck-restore.json"
+    },
+    {
+      "id": "top_lb_liamk_grimmsnarl",
+      "source_path": "source/project/agent_decks/top_lb_liamk_grimmsnarl.csv",
+      "sha256_local_source": "91a3934342be319d4c8a6fe09c53d3dfd76dab40d914d855a185e2232037c4a3",
+      "card_count": 60,
+      "valid_60_integer_ids": true,
+      "distribution": "official local restore required; see catalogs/sources/official-deck-restore.json"
+    }
+  ]
+}

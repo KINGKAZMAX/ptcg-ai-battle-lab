@@ -1,0 +1,24 @@
+{
+  "schema": "ptcg-missing-sources-v1",
+  "verified_at": "2026-11-30",
+  "items": [
+    {
+      "reference": "graveyard/pre-reset-20260622",
+      "kind": "git branch",
+      "result": "not found in local git branch list; ls-tree returned Not a valid object name",
+      "impact": "old deleted RL/PPO/AZ/GA source cannot be claimed recovered"
+    },
+    {
+      "reference": "core/cards.py; core/engine.py; core/obs.py",
+      "kind": "planned modules",
+      "result": "not present; core/README.md labels modules planned",
+      "impact": "do not describe architecture plan as implemented"
+    },
+    {
+      "reference": "historical terminal screenshots",
+      "kind": "images",
+      "result": "only actually found and privacy-reviewed originals can be included",
+      "impact": "never reconstruct a screen as historical evidence"
+    }
+  ]
+}

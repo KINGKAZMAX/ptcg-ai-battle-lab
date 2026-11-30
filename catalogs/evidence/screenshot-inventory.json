@@ -1,0 +1,401 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-11-30",
+  "scope": "Project images excluding virtual environments, git internals and third-party checkout folders; personal Screenshots directory checked by project-specific filenames only; historical project session message attachments checked.",
+  "original_terminal_screenshots_located": 0,
+  "generated_project_visuals": 38,
+  "visually_reviewed": 31,
+  "selected_candidate_count": 3,
+  "images": [
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/01_policy_architecture.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/01_policy_architecture.png",
+      "kind": "generated_research_visual",
+      "bytes": 70244,
+      "sha256": "998cdb4a6b65aad4f023059a52238fa5ef520a792434d170a5de0f522cde9d4f",
+      "visually_reviewed": true,
+      "decision": "reviewed_publish_safe_candidate",
+      "reason": "Policy scoring from observable state and legal actions; historical Alakazam example.",
+      "published_path": "docs/evidence/images/01_policy_architecture.png"
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/02_deck_composition.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/02_deck_composition.png",
+      "kind": "generated_research_visual",
+      "bytes": 94226,
+      "sha256": "f576ded09f6f0588851ac713c25e5a1cf90e2db2a92d9c9d1446dd0ffbb03261",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/03_archive_anatomy.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/03_archive_anatomy.png",
+      "kind": "generated_research_visual",
+      "bytes": 46099,
+      "sha256": "59c3df0e89dcdad070c69c9fa2f0382b0b68c67a2c280a6ccfb96506082a90a1",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/04_loader_contract.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/04_loader_contract.png",
+      "kind": "generated_research_visual",
+      "bytes": 47422,
+      "sha256": "fe359022ee2c8be310305b83c415ff7cc6e2df605057ef33c7fc0eec243703bf",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/05_matchup_forest.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/05_matchup_forest.png",
+      "kind": "generated_research_visual",
+      "bytes": 76194,
+      "sha256": "04b71bf6ccd9f16a09a43c37dfd329fd3d351949cf2c47463a86c6c35f977c27",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/06_batch_drift.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/06_batch_drift.png",
+      "kind": "generated_research_visual",
+      "bytes": 58497,
+      "sha256": "efed53b82ab77c99b9f422a5b867ff17ddb058dbbaf12696e9f668657544a588",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/07_seat_balance.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/07_seat_balance.png",
+      "kind": "generated_research_visual",
+      "bytes": 53388,
+      "sha256": "cf2d245252aa523974fe63940dbc49c474501f37c3748a6dff9ebf5e65eddf25",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/08_completion_errors.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/08_completion_errors.png",
+      "kind": "generated_research_visual",
+      "bytes": 70996,
+      "sha256": "1c6eadd28febe3162734004bb611c77fc54eba57911561870b9e2c326c069c1d",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/09_official_score_context.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/09_official_score_context.png",
+      "kind": "generated_research_visual",
+      "bytes": 89744,
+      "sha256": "4d50eeb4923422e3bb8d48f3797f9e164136ff1135260e5e12b4d9ad27ba4d99",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/10_evidence_ladder.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/10_evidence_ladder.png",
+      "kind": "generated_research_visual",
+      "bytes": 71684,
+      "sha256": "eaf1167b277a56db1d7497ba49819c83b01bb5a9e567b8088d571fcabbd5121a",
+      "visually_reviewed": true,
+      "decision": "reviewed_publish_safe_candidate",
+      "reason": "Evidence chain: compile, loader probe, SDK game, public run and exact artifact validation.",
+      "published_path": "docs/evidence/images/10_evidence_ladder.png"
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/11_live_score_dashboard.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/11_live_score_dashboard.png",
+      "kind": "generated_research_visual",
+      "bytes": 259706,
+      "sha256": "f0b14b6d770098dcc5011ae1a6152989a2c10b4c041fadd86b8cf43963fcde0f",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/12_no_delete_identity_guard.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/12_no_delete_identity_guard.png",
+      "kind": "generated_research_visual",
+      "bytes": 118186,
+      "sha256": "5a31ed103274df6318157102d0613a2dba6e83d0ad285cf15357d000923ac17a",
+      "visually_reviewed": true,
+      "decision": "exclude_account_handle",
+      "reason": "Image contains a Kaggle account handle; not selected for publication."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_search_v12/output/v12_identity_safe_visuals/01_deck_and_score_context.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_search_v12/output/v12_identity_safe_visuals/01_deck_and_score_context.png",
+      "kind": "generated_research_visual",
+      "bytes": 140678,
+      "sha256": "443a64e408785789e68f0f4740814c318c05451941e5c4bac3ba31257b1365ef",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_search_v12/output/v12_identity_safe_visuals/02_identity_evidence_ladder.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_search_v12/output/v12_identity_safe_visuals/02_identity_evidence_ladder.png",
+      "kind": "generated_research_visual",
+      "bytes": 46962,
+      "sha256": "8c562e9eeaf182b4428dcf0605a3e92509522d4268f70c8cda48ff1df8e45a83",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_search_v12/output/v12_identity_safe_visuals/03_delta_to_owned_highwater.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_search_v12/output/v12_identity_safe_visuals/03_delta_to_owned_highwater.png",
+      "kind": "generated_research_visual",
+      "bytes": 122791,
+      "sha256": "772315d6aa45e7b8363d25938099f7cb265cd504ba6f842053a70da8173a82fe",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_search_v12/output/v12_identity_safe_visuals/04_deck_shape_audit.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_search_v12/output/v12_identity_safe_visuals/04_deck_shape_audit.png",
+      "kind": "generated_research_visual",
+      "bytes": 87936,
+      "sha256": "a9b9435c2896d3783c7aee843edb549c5ff38fd7b91778f1e82703a100f8c011",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_search_v12/output/v12_identity_safe_visuals/05_validation_gate_matrix.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_search_v12/output/v12_identity_safe_visuals/05_validation_gate_matrix.png",
+      "kind": "generated_research_visual",
+      "bytes": 56110,
+      "sha256": "496911f5ee0146972781475e3dbda525eca9145a4da9fb32f8df29ef0132b28b",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_search_v12/output/v12_identity_safe_visuals/06_mechanism_family_map.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_search_v12/output/v12_identity_safe_visuals/06_mechanism_family_map.png",
+      "kind": "generated_research_visual",
+      "bytes": 87610,
+      "sha256": "5b197f8170c0c24f851839c49f10ab55d8c1cd995a3ecb6e118bfd4b5eb9b306",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_search_v9/output/v9_quality_visuals/01_loader_contract_repair.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_search_v9/output/v9_quality_visuals/01_loader_contract_repair.png",
+      "kind": "generated_research_visual",
+      "bytes": 30269,
+      "sha256": "9bc5b5a728f822d54755f69e89bb5754858ff541b8e76f59af27f512326b9e4d",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_search_v9/output/v9_quality_visuals/02_official_score_context.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_search_v9/output/v9_quality_visuals/02_official_score_context.png",
+      "kind": "generated_research_visual",
+      "bytes": 39856,
+      "sha256": "7998d4d1ed054b6e5fc9d4ffdff878a301cf3394e5af747882e0ef5daa37a514",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_search_v9/output/v9_quality_visuals/03_evidence_ladder.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_search_v9/output/v9_quality_visuals/03_evidence_ladder.png",
+      "kind": "generated_research_visual",
+      "bytes": 26406,
+      "sha256": "a622d99abe8360771c4b58e6b2bf040bf5c9d95d66fa4434071632aaae21a175",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_search_v9/output/v9_quality_visuals/04_archive_anatomy.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_search_v9/output/v9_quality_visuals/04_archive_anatomy.png",
+      "kind": "generated_research_visual",
+      "bytes": 24433,
+      "sha256": "49fdf536a77a7380b24a9a9029c68616c7ad525b66576b080e53ff7597430693",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_search_v9/output/v9_quality_visuals/05_deck_copy_distribution.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_search_v9/output/v9_quality_visuals/05_deck_copy_distribution.png",
+      "kind": "generated_research_visual",
+      "bytes": 27805,
+      "sha256": "55bb11161b67c07799e5ac86a157c092c803abef81508c81925526a5b9833060",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_search_v9/output/v9_quality_visuals/06_delta_vs_highwater.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_search_v9/output/v9_quality_visuals/06_delta_vs_highwater.png",
+      "kind": "generated_research_visual",
+      "bytes": 32435,
+      "sha256": "d07c381617f4f8db2a5089a12f4821f7d3cb93ad7743e5b834dbbff4d56f3194",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_search_v9/output/v9_quality_visuals/07_startup_gap_closed.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_search_v9/output/v9_quality_visuals/07_startup_gap_closed.png",
+      "kind": "generated_research_visual",
+      "bytes": 25990,
+      "sha256": "251266de7ba070db2846d91ce7b04fe122ba7f6e931db5969717f82dd52a4d69",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/alakazam_search_v9/output/v9_quality_visuals/08_public_value_layer.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/alakazam_search_v9/output/v9_quality_visuals/08_public_value_layer.png",
+      "kind": "generated_research_visual",
+      "bytes": 28197,
+      "sha256": "4e85a31227bc98b1658b1e08b94100d964350ff3906603b408a1eb81165d442a",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/meta_router_844/output/observable_contextual_mill_visuals/01_deck_and_official_score_context.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/meta_router_844/output/observable_contextual_mill_visuals/01_deck_and_official_score_context.png",
+      "kind": "generated_research_visual",
+      "bytes": 197542,
+      "sha256": "c06cfae125943bec3e6f89db983cd9a2dc79c053912862ccc7983a19fd95f985",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/meta_router_844/output/observable_contextual_mill_visuals/02_uncertainty_gate_aggregate.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/meta_router_844/output/observable_contextual_mill_visuals/02_uncertainty_gate_aggregate.png",
+      "kind": "generated_research_visual",
+      "bytes": 78692,
+      "sha256": "3c0970a31ea43b4b95dc5cb6840dc3f90a2060ed5e012a045aca00575e78c9bc",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/meta_router_844/output/observable_contextual_mill_visuals/03_contextual_mechanism_map.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/meta_router_844/output/observable_contextual_mill_visuals/03_contextual_mechanism_map.png",
+      "kind": "generated_research_visual",
+      "bytes": 99287,
+      "sha256": "98e3c0f981afe4a8fea0fdca86518c34766f50b6d10f7badbefdd05867b278de",
+      "visually_reviewed": true,
+      "decision": "reviewed_publish_safe_candidate",
+      "reason": "Historical contextual policy switch and validation structure, without account handles.",
+      "published_path": "docs/evidence/images/03_contextual_mechanism_map.png"
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/meta_router_844/output/observable_contextual_mill_visuals/04_identity_and_claim_guard.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/meta_router_844/output/observable_contextual_mill_visuals/04_identity_and_claim_guard.png",
+      "kind": "generated_research_visual",
+      "bytes": 59650,
+      "sha256": "1ebf4549673946908b9687fe29fbe92c96e62938cfb5fbb74b946334cd510015",
+      "visually_reviewed": true,
+      "decision": "exclude_account_handle",
+      "reason": "Image contains a Kaggle account handle; not selected for publication."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/notebooks/kaggle_pull/meta_router_844/output/observable_contextual_mill_visuals/05_provenance_and_validation_chain.png",
+      "proposed_public_path": "source/project/notebooks/kaggle_pull/meta_router_844/output/observable_contextual_mill_visuals/05_provenance_and_validation_chain.png",
+      "kind": "generated_research_visual",
+      "bytes": 100632,
+      "sha256": "a229f0df6064d7221d7be0a2df68ba4efb2a40daf9918642c2d530c120a421cb",
+      "visually_reviewed": true,
+      "decision": "exclude_redundant_or_historical",
+      "reason": "Reviewed generated research plot; omitted to keep the public package focused."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/recordings/intel/rmy_loader_output_check_20260802_1108/mega_lopunny_visuals/01_mechanism.png",
+      "proposed_public_path": "source/project/recordings/intel/rmy_loader_output_check_20260802_1108/mega_lopunny_visuals/01_mechanism.png",
+      "kind": "generated_research_visual",
+      "bytes": 65942,
+      "sha256": "3a0224bf100743375ab26cd7baf0ffda090e71d5045ff826c8daeeed130ecd77",
+      "visually_reviewed": false,
+      "decision": "not_reviewed_not_selected",
+      "reason": "Additional historical research plot; excluded after scope was reduced."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/recordings/intel/rmy_loader_output_check_20260802_1108/mega_lopunny_visuals/02_deck_architecture.png",
+      "proposed_public_path": "source/project/recordings/intel/rmy_loader_output_check_20260802_1108/mega_lopunny_visuals/02_deck_architecture.png",
+      "kind": "generated_research_visual",
+      "bytes": 149586,
+      "sha256": "d7c994157e160efc8b0e5ffd1597e03b04c47cc51699e8527c227eb69716a53d",
+      "visually_reviewed": false,
+      "decision": "not_reviewed_not_selected",
+      "reason": "Additional historical research plot; excluded after scope was reduced."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/recordings/intel/rmy_loader_output_check_20260802_1108/mega_lopunny_visuals/03_replay_agreement.png",
+      "proposed_public_path": "source/project/recordings/intel/rmy_loader_output_check_20260802_1108/mega_lopunny_visuals/03_replay_agreement.png",
+      "kind": "generated_research_visual",
+      "bytes": 67152,
+      "sha256": "09fcedd9783bc5cece7d51ec6ec334182b488cac47e697f1b17868c2130509aa",
+      "visually_reviewed": false,
+      "decision": "not_reviewed_not_selected",
+      "reason": "Additional historical research plot; excluded after scope was reduced."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/recordings/intel/rmy_loader_output_check_20260802_1108/mega_lopunny_visuals/04_matched_panel.png",
+      "proposed_public_path": "source/project/recordings/intel/rmy_loader_output_check_20260802_1108/mega_lopunny_visuals/04_matched_panel.png",
+      "kind": "generated_research_visual",
+      "bytes": 76945,
+      "sha256": "4f358e6b0ad63db7cbff2e86ab85a51105c8ba2fd09b2c50bcf05fbb56ac09cd",
+      "visually_reviewed": false,
+      "decision": "not_reviewed_not_selected",
+      "reason": "Additional historical research plot; excluded after scope was reduced."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/recordings/intel/rmy_loader_output_check_20260802_1108/mega_lopunny_visuals/05_failure_shield.png",
+      "proposed_public_path": "source/project/recordings/intel/rmy_loader_output_check_20260802_1108/mega_lopunny_visuals/05_failure_shield.png",
+      "kind": "generated_research_visual",
+      "bytes": 104283,
+      "sha256": "cb07ba39667bea644342c0d82f1097df7562c2d311930fcbb274fff128ca46e1",
+      "visually_reviewed": false,
+      "decision": "not_reviewed_not_selected",
+      "reason": "Additional historical research plot; excluded after scope was reduced."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/recordings/intel/rmy_loader_output_check_20260802_1108/mega_lopunny_visuals/06_archive_manifest.png",
+      "proposed_public_path": "source/project/recordings/intel/rmy_loader_output_check_20260802_1108/mega_lopunny_visuals/06_archive_manifest.png",
+      "kind": "generated_research_visual",
+      "bytes": 65131,
+      "sha256": "8862de80e5ac50614a1d2563659cb971fed5535d0c59e6b27a877c3c5f89d16b",
+      "visually_reviewed": false,
+      "decision": "not_reviewed_not_selected",
+      "reason": "Additional historical research plot; excluded after scope was reduced."
+    },
+    {
+      "original_project_relative_path": "kaggle_pokemon/recordings/intel/rmy_loader_output_check_20260802_1108/mega_lopunny_visuals/07_evidence_ladder.png",
+      "proposed_public_path": "source/project/recordings/intel/rmy_loader_output_check_20260802_1108/mega_lopunny_visuals/07_evidence_ladder.png",
+      "kind": "generated_research_visual",
+      "bytes": 69334,
+      "sha256": "b72f60598c333a681433be05707c93f95b7628ee97023e6bfa47d3db8ae9315d",
+      "visually_reviewed": false,
+      "decision": "not_reviewed_not_selected",
+      "reason": "Additional historical research plot; excluded after scope was reduced."
+    }
+  ],
+  "limitations": [
+    "No original historical terminal screenshot was located in the inspected project folders or named screenshot candidates.",
+    "Unrelated personal images were not opened.",
+    "These generated diagrams must never be described as terminal screenshots.",
+    "No image has been edited or regenerated during this audit.",
+    "Candidate approval concerns visible privacy only; licensing and final relevance remain part of publication review."
+  ]
+}
