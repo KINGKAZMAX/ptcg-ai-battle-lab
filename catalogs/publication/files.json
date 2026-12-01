@@ -152,8 +152,8 @@
     },
     {
       "path": "docs/assets/lab.css",
-      "bytes": 23079,
-      "sha256": "25d3527d9ed3206993f7ab72ecc8094fdce5be197f1b7b143450c98abe3c294e"
+      "bytes": 24740,
+      "sha256": "fcd7f60f9b08eb533c183faa5770126d61550836896884c9236308deb97dc538"
     },
     {
       "path": "docs/assets/lab.js",
@@ -362,8 +362,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 7592,
-      "sha256": "41baf1918af5c92267d469e2b06bee323bc9c86c021ef6f2432e6b95ae9527e2"
+      "bytes": 7515,
+      "sha256": "4c479f2372adb55dcabfc607e5691db4e8e747fa56038a9bd54df865f7daa6bd"
     },
     {
       "path": "docs/library/01-agent-setup.md",

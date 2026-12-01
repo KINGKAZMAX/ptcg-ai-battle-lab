@@ -6,7 +6,7 @@
   <meta name="description" content="按编号浏览 11 套 PTCG 卡组：官方角色与卡牌图、60 张牌表、Agent 源码、本地训练方法及真实研究证据。">
   <meta name="theme-color" content="#2455a4">
   <title>PTCG Battle Lab · 卡组图鉴</title>
-  <link rel="stylesheet" href="assets/lab.css?v=3">
+  <link rel="stylesheet" href="assets/lab.css?v=4">
   <script src="assets/lab.js?v=3" defer></script>
 </head>
 <body>
@@ -24,7 +24,7 @@
     <div class="shell content">
       <noscript><p class="notice">交互图鉴需要 JavaScript。请打开 <a href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/README.md">图文版 README 与卡组目录</a>，或 <a href="downloads/decks/all-public-decks.json" download>下载公开牌表合集</a>。</p></noscript>
       <section id="decks" class="section deck-section" aria-labelledby="decks-title">
-        <div class="section-heading"><div><p class="eyebrow">DECK ATLAS</p><h2 id="decks-title">卡组图鉴 <span id="deck-count" class="count">11</span></h2><p>依编号浏览，按属性筛选。每套卡组都有自己的牌表与训练入口。</p></div><a class="textlink" href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/docs/history/MODELS_DECKS.md">模型与卡组说明</a></div>
+        <div class="atlas-heading"><h2 id="decks-title" class="sr-only">按编号浏览卡组</h2><span class="atlas-total"><strong id="deck-count">11</strong> 套研究卡组</span><a class="textlink" href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/docs/history/MODELS_DECKS.md">模型与卡组说明</a></div>
         <div class="atlas-controls"><label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="deck-search" type="search" placeholder="名称、编号、变体，或 cardId（如 id:345）" aria-label="搜索卡组名称、中文、编号、变体或卡牌ID" aria-controls="deck-grid"></label><button id="clear-deck-search" class="clear-search" type="button" hidden>清除筛选</button><p class="order-label">按编号排列</p></div>
         <div id="deck-filters" class="filters deck-filters" role="group" aria-label="按卡组属性筛选"></div>
         <div class="atlas-meta"><p id="deck-results" class="result-count" role="status">正在加载卡组…</p><p class="image-note">配图采用官方角色或单卡示意，来源可逐图查看。</p></div>
