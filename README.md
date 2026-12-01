@@ -2,6 +2,14 @@
 
 [![Verify](https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/actions/workflows/verify.yml/badge.svg)](https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/actions/workflows/verify.yml)
 
+**可视化资料库 · 2026-12-01**
+
+- [卡组图鉴](https://kingkazmax.github.io/ptcg-ai-battle-lab/#decks)按编号、属性和名称浏览牌表、策略与研究证据。
+- [官方数据库目录](docs/official/README.md)按卡牌、牌组、AI 比赛、赛事、规则和素材收录官方入口。在线筛选见[官方数据库](https://kingkazmax.github.io/ptcg-ai-battle-lab/#data)。
+- [比赛和世界赛](https://kingkazmax.github.io/ptcg-ai-battle-lab/#matches)展示每日同步的官方赛历，附可核验的赛事和赛季来源。
+- [Agent 设置](docs/library/01-agent-setup.md)、[历史 Prompt](docs/library/02-project-prompts.md)、[角色配置](docs/library/03-fleet-and-skills.md)与[可安装研究 Skill](skills/ptcg-battle-research/SKILL.md)。
+- [公开图集](https://kingkazmax.github.io/ptcg-ai-battle-lab/#gallery)收录按卡组编号的原有研究图。封面采用 Pokémon 官方频道的公告视频封面，出处列在[素材说明](docs/official/06-media/README.md)。
+
 一个精简的 Pokémon TCG AI 研究与复现仓库：主策略源码、可运行的团队框架、训练数据重建管线、离线训练器、真实迭代记录、提示词，以及官方数据和 Top 10 方案导航。
 
 按“去掉重复、无效和过时累赘”的要求整理于 **2026-11-30**。官方引擎、卡库和回放通过官方渠道在使用者本机恢复；本库不附带凭据、原始私人会话、训练数据或模型权重。详细边界见 [公开整理说明](docs/PUBLICATION.md) 和 [来源与授权](THIRD_PARTY_NOTICES.md)。

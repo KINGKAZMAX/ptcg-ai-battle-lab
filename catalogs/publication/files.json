@@ -6,6 +6,16 @@
       "sha256": "7846b37551c23529eb00c68fbb5a435390e922d9db2625cb88681c31746b289e"
     },
     {
+      "path": ".github/workflows/pages.yml",
+      "bytes": 1289,
+      "sha256": "0a0622a203563fd5d891f0fd8ec2681874758078cc4c23ebf48bd4bd9b3038e0"
+    },
+    {
+      "path": ".github/workflows/sync-competitions.yml",
+      "bytes": 1180,
+      "sha256": "9719d41ef9dabcd0b58a2b64750280ebc0cb90e3ec712b5daa97070ac57fbe1c"
+    },
+    {
       "path": ".github/workflows/verify.yml",
       "bytes": 1061,
       "sha256": "f990398c3381c9e723229fe9bd5f57292aa79b1e0e759ceb6bca1c84b885c7bb"
@@ -111,14 +121,99 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
+      "path": "docs/assets/lab.css",
+      "bytes": 10480,
+      "sha256": "72689f2e46c4f681172b365a06b8a49b1c0f244e2721581f08df40ef16267ab6"
+    },
+    {
+      "path": "docs/assets/lab.js",
+      "bytes": 12831,
+      "sha256": "67576f2c248cc5e3e7289dc8e5b9a23fd92f85c47295ab8071daf6b72bca1061"
+    },
+    {
+      "path": "docs/data/agent-workflows.json",
+      "bytes": 23024,
+      "sha256": "9b6cdf944d2a00711c2105358d6181b03b9ca9ed5435c46596262cbe80caba56"
+    },
+    {
+      "path": "docs/data/competition-updates.json",
+      "bytes": 33764,
+      "sha256": "a4f6dc1957f727f109d17310410886722f6e51ee58e1163c3e859cec5713a085"
+    },
+    {
+      "path": "docs/data/deck-atlas.json",
+      "bytes": 14579,
+      "sha256": "24d7256b7c39a78b260f1479346da4bc2baabb1603b062d35d9fe322c629e0a8"
+    },
+    {
+      "path": "docs/data/evidence-gallery.json",
+      "bytes": 11377,
+      "sha256": "55101425661c964bda82211f330bf97d90907b9b560bfba5c70d9b2e99e6ffba"
+    },
+    {
+      "path": "docs/data/official-cover.json",
+      "bytes": 518,
+      "sha256": "6106b4c8a5d44f9dd90800f96faba5ae01898f7425758502a7f9b533c128130a"
+    },
+    {
+      "path": "docs/data/official-databases.json",
+      "bytes": 7056,
+      "sha256": "4a92894020139210dcc23187d0f768048f93de18e5ed86afdae1457e9f39ed3e"
+    },
+    {
+      "path": "docs/data/worlds-2026-masters.json",
+      "bytes": 1050,
+      "sha256": "48eb0c25a1527bec1b7b925a74421009ab026e6891339365b8102d5b7d7cd56c"
+    },
+    {
+      "path": "docs/evidence/GALLERY.md",
+      "bytes": 4082,
+      "sha256": "0a3c30d191e9df50a66bd5e5952c97ade08f553a54e0570021b9bfdee70543d3"
+    },
+    {
       "path": "docs/evidence/images/01_policy_architecture.png",
       "bytes": 70244,
       "sha256": "998cdb4a6b65aad4f023059a52238fa5ef520a792434d170a5de0f522cde9d4f"
     },
     {
+      "path": "docs/evidence/images/03-alakazam-deck-composition.png",
+      "bytes": 94226,
+      "sha256": "f576ded09f6f0588851ac713c25e5a1cf90e2db2a92d9c9d1446dd0ffbb03261"
+    },
+    {
       "path": "docs/evidence/images/03_contextual_mechanism_map.png",
       "bytes": 99287,
       "sha256": "98e3c0f981afe4a8fea0fdca86518c34766f50b6d10f7badbefdd05867b278de"
+    },
+    {
+      "path": "docs/evidence/images/04-alakazam-matchup-intervals.png",
+      "bytes": 76194,
+      "sha256": "04b71bf6ccd9f16a09a43c37dfd329fd3d351949cf2c47463a86c6c35f977c27"
+    },
+    {
+      "path": "docs/evidence/images/05-alakazam-batch-drift.png",
+      "bytes": 58497,
+      "sha256": "efed53b82ab77c99b9f422a5b867ff17ddb058dbbaf12696e9f668657544a588"
+    },
+    {
+      "path": "docs/evidence/images/07-meta-router-local-gate.png",
+      "bytes": 78692,
+      "sha256": "3c0970a31ea43b4b95dc5cb6840dc3f90a2060ed5e012a045aca00575e78c9bc"
+    },
+    {
+      "path": "docs/evidence/images/08-rmy-movement-mechanism.png",
+      "bytes": 65942,
+      "sha256": "3a0224bf100743375ab26cd7baf0ffda090e71d5045ff826c8daeeed130ecd77"
+    },
+    {
+      "path": "docs/evidence/images/09-rmy-deck-composition.png",
+      "bytes": 149586,
+      "sha256": "d7c994157e160efc8b0e5ffd1597e03b04c47cc51699e8527c227eb69716a53d"
+    },
+    {
+      "path": "docs/evidence/images/10-rmy-replay-versus-game-gate.png",
+      "bytes": 104283,
+      "sha256": "cb07ba39667bea644342c0d82f1097df7562c2d311930fcbb274fff128ca46e1"
     },
     {
       "path": "docs/evidence/images/10_evidence_ladder.png",
@@ -132,8 +227,8 @@
     },
     {
       "path": "docs/evidence/SCREENSHOT_INVENTORY.md",
-      "bytes": 2683,
-      "sha256": "83351bba4935d97452bdbd0cbeeac669e54cf2f577fd89f3df980026d36681c4"
+      "bytes": 1945,
+      "sha256": "1aa46c8dc3caf55caf714577d2177629cc62f5a9475e8f4d0bd0872cbc9e6bb0"
     },
     {
       "path": "docs/evidence/verification.txt",
@@ -162,13 +257,83 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 4038,
-      "sha256": "05b9fd70095b33470f7e6676279dbb38b651c7b0e12e67e04673a3f8e243c789"
+      "bytes": 6119,
+      "sha256": "115a026f94e4cc8992d9581079a91db802f581bffa88a7f59a2e3c297bdba9c5"
+    },
+    {
+      "path": "docs/library/01-agent-setup.md",
+      "bytes": 4182,
+      "sha256": "a83d68e14c71887b53d08f51c7eb609afb1d9ee1e6aa139484a2bea443ae8d47"
+    },
+    {
+      "path": "docs/library/02-project-prompts.md",
+      "bytes": 7401,
+      "sha256": "7ba304db9b40e624796eed3966bb5c99f304a25d340400cdd0a7b3d05c5e597d"
+    },
+    {
+      "path": "docs/library/03-fleet-and-skills.md",
+      "bytes": 5860,
+      "sha256": "c3cac177ec785e086d46808d32c7518effc8568873f5490cbab4fccdaf579a9e"
+    },
+    {
+      "path": "docs/library/04-workflow-data-schema.md",
+      "bytes": 1784,
+      "sha256": "390bf6c8a179d3b06c5e94055df60fdbf1078a1131dc4a580ae12a2a22db20f2"
+    },
+    {
+      "path": "docs/library/source/hold-followup-3lane.rhai",
+      "bytes": 4211,
+      "sha256": "903a4fb29df1241a255d0fd21f9b4073184a869a33c52a7b9a484d7aaf9f25c0"
+    },
+    {
+      "path": "docs/library/source/local-trainer-agent-excerpt.md",
+      "bytes": 908,
+      "sha256": "35ac980609e1e526952c84f6d05eba8548c88ad2d585ace3b9a29990a05754b6"
+    },
+    {
+      "path": "docs/official/01-cards/README.md",
+      "bytes": 934,
+      "sha256": "bde68d416ec80baa590dd14c63f3431f4a5a085a21dba8e977c7a2cca4ac023d"
+    },
+    {
+      "path": "docs/official/02-decks/README.md",
+      "bytes": 934,
+      "sha256": "90f92eb9c9b814798535db7df6b805f9d9a0470526f5515529ca799198db11fb"
+    },
+    {
+      "path": "docs/official/03-ai-battle/README.md",
+      "bytes": 1614,
+      "sha256": "98f1b2845b96dfe41bef2491ec604fc2604b3acb0cfd19256998f140e2f06a3e"
+    },
+    {
+      "path": "docs/official/04-organized-play/README.md",
+      "bytes": 1068,
+      "sha256": "ac476eeec9138748c21c7acdb19c63e87e5c0a552b0f9e353eacb38ed23add08"
+    },
+    {
+      "path": "docs/official/05-rules/README.md",
+      "bytes": 953,
+      "sha256": "21d74b0500ef8d1d1348b39ca7c5e85a163d8a7f039054922903efe43c40574e"
+    },
+    {
+      "path": "docs/official/06-media/README.md",
+      "bytes": 983,
+      "sha256": "6249e96bb12a74254447298544176f2ab8d9bd51076e471df03172bd06aa8d31"
+    },
+    {
+      "path": "docs/official/README.md",
+      "bytes": 729,
+      "sha256": "537fa1a0842628ca4b4259689f3f15015abfcd87663ebaa40bb62137fad05140"
     },
     {
       "path": "docs/PUBLICATION.md",
       "bytes": 1490,
       "sha256": "af4473a47aafddfb2809f9ef9125a0334925d8d7475434ec5079842b0eb14787"
+    },
+    {
+      "path": "docs/research/COMPETITION_UPDATES.md",
+      "bytes": 3031,
+      "sha256": "4178da1f4f642c840187b959d919bd97f33afc9550ca7d7871e3a89427d6e2a3"
     },
     {
       "path": "docs/research/DATA_ACCESS.md",
@@ -197,8 +362,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5752,
-      "sha256": "d02797616e1dec2d235fe7cfd8d6834acf49ae5520b90d507031ad3629645508"
+      "bytes": 6767,
+      "sha256": "850c8ed991d5aacc1b126af933dba246e65131e3a7c7fe4f5acbb775c726d6e3"
     },
     {
       "path": "requirements-official.txt",
@@ -209,6 +374,11 @@
       "path": "requirements-training.txt",
       "bytes": 96,
       "sha256": "579d5785b1794e9c4af3b977cd18a8a01fe96f69a7b88ea654e930d0c5023abc"
+    },
+    {
+      "path": "skills/ptcg-battle-research/SKILL.md",
+      "bytes": 1849,
+      "sha256": "234d07b9f342029ba5211971a5a1ffa58738149f2eaf3634552fe52d2d0fbc65"
     },
     {
       "path": "source/project/agent/__init__.py",
@@ -936,9 +1106,19 @@
       "sha256": "5d5ba1e4f289382f1e834790932f79dd0c891bc6c9a0c2c1dee160dd181ea8f4"
     },
     {
+      "path": "tools/check_site_data.py",
+      "bytes": 2277,
+      "sha256": "50984ab0e926a51909996950f5ad1c386aab95164e52305c91de38f7b979e196"
+    },
+    {
       "path": "tools/official_assets.py",
       "bytes": 7902,
       "sha256": "394181b16cc5dcc380030fd71bfec3f05c06b26fef3b025534ec6e8a21d86844"
+    },
+    {
+      "path": "tools/sync_competitions.py",
+      "bytes": 12909,
+      "sha256": "c55bc2f747189078cc4fb83af23009bb639c5a46ea11d8a18aed95584429f624"
     },
     {
       "path": "workflows/fleet/Fleet-Common.ps1",

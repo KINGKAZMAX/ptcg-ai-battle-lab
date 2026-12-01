@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-12-01",
+  "categories": [
+    {"id":"cards","label":"卡牌与产品","dir":"01-cards"},
+    {"id":"decks","label":"牌组与策略","dir":"02-decks"},
+    {"id":"competition","label":"AI 比赛数据","dir":"03-ai-battle"},
+    {"id":"organized-play","label":"赛事与排名","dir":"04-organized-play"},
+    {"id":"rules","label":"规则与赛制","dir":"05-rules"},
+    {"id":"assets","label":"官方素材","dir":"06-media"}
+  ],
+  "items": [
+    {"id":"DB-01","category":"cards","title":"Pokémon TCG Card Database","lang":"EN","summary":"官方按名称、扩展包等条件查卡。包含独立卡页。","url":"https://www.pokemon.com/us/pokemon-tcg/pokemon-cards/","access":"官方在线查询"},
+    {"id":"DB-02","category":"cards","title":"ポケモンカード検索","lang":"JA","summary":"日本官网的卡牌检索，支持卡名、类型与赛制。","url":"https://www.pokemon-card.com/card-search/","access":"官方在线查询"},
+    {"id":"DB-03","category":"cards","title":"简体中文宝可梦卡牌产品","lang":"简中","summary":"简中官网的卡牌产品目录及扩展包信息。","url":"https://www.pokemon.cn/tcg/product","access":"官方产品目录"},
+    {"id":"DB-04","category":"cards","title":"宝可梦中国官网产品目录","lang":"简中","summary":"官方产品分类查询，辅助核对简中发售版本。","url":"https://www.pokemon.cn/products_category/products","access":"官方产品目录"},
+    {"id":"DB-05","category":"decks","title":"2026 世锦赛 TCG Masters 牌表","lang":"EN","summary":"官方参赛名次、卡组分类和 60 张牌表。含 Dragapult、Alakazam 与 Crustle。","url":"https://www.pokemon.com/uk/play-pokemon/worlds/2026/tcg-masters","access":"官网支持复制牌表"},
+    {"id":"DB-06","category":"decks","title":"公式デッキ構築・デッキレシピ","lang":"JA","summary":"日本官网组牌及官方示例牌表入口。","url":"https://www.pokemon-card.com/deck/","access":"官方在线查询"},
+    {"id":"DB-07","category":"decks","title":"Simulation Top 10 与公开方案","lang":"ZH / EN","summary":"仓库内保留的小型榜单快照、官方来源和作者方案。","url":"https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard","local":"docs/research/TOP10.md","access":"仓库内有索引"},
+    {"id":"DB-08","category":"competition","title":"AI Battle Simulation 官方数据","lang":"EN","summary":"竞赛所用卡表、样例、引擎和数据说明。","url":"https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/data","local":"docs/research/DATA_ACCESS.md","access":"接受比赛规则后下载"},
+    {"id":"DB-09","category":"competition","title":"官方对局回放索引","lang":"EN","summary":"查找赛题回放，请在满足适用规则后按需下载。","url":"https://www.kaggle.com/datasets/kaggle/pokemon-tcg-ai-battle-episodes-index","local":"tools/official_assets.py","access":"Kaggle 下载"},
+    {"id":"DB-10","category":"competition","title":"CABT 模拟器接口与文档","lang":"EN / JA","summary":"观察结构、合法动作和比赛引擎接口。","url":"https://matsuoinstitute.github.io/cabt/","access":"官网文档"},
+    {"id":"DB-11","category":"competition","title":"官方 RL/MCTS starter","lang":"EN","summary":"组织方发布的强化学习和树搜索起点。","url":"https://www.kaggle.com/code/kiyotah/reinforcement-learning-and-mcts-sample-code","local":"docs/research/PILOTS_AND_DECKS.md","access":"官方 Notebook"},
+    {"id":"DB-12","category":"competition","title":"Strategy 官方赛道","lang":"EN","summary":"策略赛的规则、成果提交方式和公开方案。","url":"https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy","access":"官方赛事页"},
+    {"id":"DB-13","category":"competition","title":"Playground 官方赛道","lang":"EN","summary":"独立于原 Simulation 的续赛，包含本轮截止日期和规则。","url":"https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground","access":"官方赛事页"},
+    {"id":"DB-14","category":"organized-play","title":"Play! Pokémon 国际赛与地区赛","lang":"EN","summary":"官方赛事主目录，可查看赛程、地点和比赛结果。","url":"https://championships.pokemon.com/en-us/events","access":"官网赛历"},
+    {"id":"DB-15","category":"organized-play","title":"官方赛事 JSON 接口","lang":"EN","summary":"前端赛历由此公开接口定时同步赛事名称、地区、日期和官方链接。","url":"https://championships.pokemon.com/api/events.json?locale=en-us","local":"docs/data/competition-updates.json","access":"仓库同步事实字段"},
+    {"id":"DB-16","category":"organized-play","title":"2026 Pokémon World Championships","lang":"EN","summary":"旧金山世锦赛官方赛程、结果与各赛种资料。","url":"https://championships.pokemon.com/en-us/events/worlds/2026/san-francisco","access":"官网世锦赛档案"},
+    {"id":"DB-17","category":"organized-play","title":"中国大陆赛事与公告","lang":"简中","summary":"官方地区赛事、城市赛、规则更新和活动公告。","url":"https://www.pokemon.cn/tcg/","access":"官方赛事入口"},
+    {"id":"DB-18","category":"rules","title":"Play! Pokémon 赛制与资源","lang":"EN","summary":"赛事政策、比赛规则与格式资源的官方汇总。","url":"https://www.pokemon.com/us/play-pokemon/about/tournaments-rules-and-resources","access":"官方规则文档"},
+    {"id":"DB-19","category":"rules","title":"ポケモンカードゲーム ルール","lang":"JA","summary":"日本官网规则、常见对战问题及说明。","url":"https://www.pokemon-card.com/rules/","access":"官方规则文档"},
+    {"id":"DB-20","category":"rules","title":"2027 赛季规则与更新","lang":"EN","summary":"官方赛季变化、资格和赛事计划。","url":"https://championships.pokemon.com/en-us/about/2027-season-changes","access":"官方赛季公告"},
+    {"id":"DB-21","category":"rules","title":"Simulation 比赛规则","lang":"EN","summary":"官方比赛数据使用、提交和适用条款。","url":"https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/rules","access":"官方适用条款"},
+    {"id":"DB-22","category":"assets","title":"Pokémon TCG Mega Evolution 官方媒体库","lang":"EN","summary":"官方媒体站的扩展包、产品图片和卡图来源。","url":"https://press.pokemon.com/en/Pokemon-TCG-Mega-Evolution-49281","access":"限资讯及编辑用途"},
+    {"id":"DB-23","category":"assets","title":"官方素材使用条件","lang":"EN","summary":"媒体素材仅限条款允许的资讯和编辑用途。","url":"https://press.pokemon.com/en/Assets-Use-Terms","access":"官方媒体条款"},
+    {"id":"DB-24","category":"assets","title":"Pokémon 官方扩展包站","lang":"EN","summary":"实体集换式卡牌的官方扩展包、产品和发售展示。","url":"https://tcg.pokemon.com/en-us/","access":"官方页面"}
+  ]
+}

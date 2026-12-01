@@ -1,0 +1,35 @@
+name: Sync official competition sources
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 1 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: official-source-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refresh official metadata without account credentials
+        run: python tools/sync_competitions.py
+      - name: Check publishable content
+        run: python tools/check_public_tree.py
+      - name: Commit compact metadata changes
+        shell: bash
+        run: |
+          if git diff --quiet -- docs/data/competition-updates.json; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- docs/data/competition-updates.json
+          git commit -m 'Refresh official competition and Championship Series metadata'
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

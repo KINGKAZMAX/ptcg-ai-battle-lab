@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "event": "2026 Pokémon World Championships · TCG Masters",
+  "verified_date": "2026-12-01",
+  "source_url": "https://www.pokemon.com/uk/play-pokemon/worlds/2026/tcg-masters",
+  "items": [
+    {"place":1,"stage":"冠军","deck":"Dragapult ex","deck_id":"dragapult","player":"Andrew Hedrick"},
+    {"place":2,"stage":"亚军","deck":"Alakazam","deck_id":"alakazam","player":"Diego Cassiraga"},
+    {"place":3,"stage":"四强","deck":"Dragapult ex","deck_id":"dragapult","player":"Brent Tonisson"},
+    {"place":3,"stage":"四强","deck":"Dragapult ex / Dusknoir","deck_id":"dragapult","player":"Henry Chao"},
+    {"place":5,"stage":"八强","deck":"Crustle","deck_id":"crustle","player":"Rune Heiremans"},
+    {"place":5,"stage":"八强","deck":"Crustle","deck_id":"crustle","player":"Satoshi Matsui"},
+    {"place":5,"stage":"八强","deck":"Alakazam","deck_id":"alakazam","player":"Mateusz Łaszkiewicz"},
+    {"place":5,"stage":"八强","deck":"Teal Mask Ogerpon ex Toolbox","deck_id":null,"player":"Nathan Spry"}
+  ]
+}

@@ -1,27 +1,19 @@
 # 截图与过程证据清单
 
-在检查的项目目录、旧项目会话附件和按项目名称筛选的本机 Screenshots 目录中，**没有找到原始历史终端截图**。没有重画或伪造“当时的终端画面”。本次找到的是 38 张 notebook/研究用图；其中已逐张查看 31 张。
+在检查的项目目录、旧项目会话附件和按项目名称筛选的本机 Screenshots 目录中，**没有找到原始历史终端截图**。没有重画或伪造“当时的终端画面”。找到的38张图片都是历史 notebook/研究可视化，现已逐张查看。
 
-按“删除重复、过时和无用材料”的要求，只推荐下面 3 张没有个人路径、email、密钥或账号 handle 的流程图作为可选补充。它们是历史研究图，**不是终端截图，也不是当前排名或策略效果的证明**。本清单没有复制图片；仓库最终保留哪些图，以公开文件清单为准。
+按“精选、不重复、按序号与卡组分类”的要求，公开保留10张有独立用途的图：通用证据流程、Alakazam策略与卡组、Meta router局面切换、Mega Lopunny机制与卡组，以及对照验证图。完整图文入口是 [视觉证据画廊](GALLERY.md)；机器索引是 [evidence-gallery.json](../data/evidence-gallery.json)。
 
-## 精选流程图候选
+## 隐私与真实性
 
-| 图 | 用途 | 原项目相对位置 |
-|---|---|---|
-| `01_policy_architecture.png` | Policy scoring from observable state and legal actions; historical Alakazam example. | `kaggle_pokemon/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/01_policy_architecture.png` |
-| `10_evidence_ladder.png` | Evidence chain: compile, loader probe, SDK game, public run and exact artifact validation. | `kaggle_pokemon/notebooks/kaggle_pull/alakazam_2304_audit/output/v8_field_audit_visuals/10_evidence_ladder.png` |
-| `03_contextual_mechanism_map.png` | Historical contextual policy switch and validation structure, without account handles. | `kaggle_pokemon/notebooks/kaggle_pull/meta_router_844/output/observable_contextual_mill_visuals/03_contextual_mechanism_map.png` |
+- 排除两张含有账号handle的 identity guard 图。
+- 排除重复流程、过时排名和重复旧分数图；第三方游戏特效素材未混入。
+- 已检查所选PNG的文本和EXIF类元数据，只有通用Matplotlib软件版本标签，没有GPS、作者名、私人路径或账号。
+- 原文件逐字节复制，SHA-256保持一致；没有编辑、生成或重画图像。图中的指标、版本和PASS/HOLD均属于原历史研究，不能当作当前训练或排名。
+- 原始会话未导出；只保留经过脱敏和去重的 [项目提示词精选](PROJECT_PROMPTS.md)。
 
-## 未收录的材料
+## 文字过程证据
 
-- 两张 identity guard 图直接包含 Kaggle 账号 handle，未推荐发布。
-- 其余已经查看的旧分数图、重复 loader 图和卡组分布图未推荐，避免用旧排名占据主要文档。
-- 另 7 张 RMY notebook 研究图未继续审核，未推荐发布。
-- 第三方游戏资源目录内的特效图和精灵图属于另一个工程，不应混入本项目训练过程证据。
-- 原始会话中包含敏感信息，未导出；只提供经过脱敏的 [项目提示词精选](PROJECT_PROMPTS.md)。
+原项目存在终端stdout/stderr和实验文字日志，但它们不是截图。历史例子包括 `kaggle_pokemon/eval/dragapult_baseline_session48_run.txt`、`kaggle_pokemon/eval/lucario_rules_baseline_session46_run.txt` 和 `fleet/logs/`。必要结果由公开训练说明、实验目录和去重指标呈现；未把文字转画为“历史终端截图”。
 
-## 可用的真实文本证据
-
-原项目确有终端文本和日志，而截图未找到。例如 `kaggle_pokemon/eval/dragapult_baseline_session48_run.txt`、`kaggle_pokemon/eval/lucario_rules_baseline_session46_run.txt`、`fleet/logs/`。终端 stdout/stderr 是文字记录，不应转画为“历史截图”。必要的结果应通过当前公开训练说明、实验目录和去重后的指标数据呈现；原始日志仍需独立脱敏后才能发布。
-
-完整逐文件审核记录和 SHA-256 见 [screenshot-inventory.json](../../catalogs/evidence/screenshot-inventory.json)。路径均为项目相对路径；未暴露私人目录位置。
+早期全量路径与SHA-256盘点见 [screenshot-inventory.json](../../catalogs/evidence/screenshot-inventory.json)。该文件保留第一次盘点时“推荐3张、查看31张”的历史快照；当前最终发布清单以新的10图画廊为准。

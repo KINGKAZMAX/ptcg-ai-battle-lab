@@ -1,0 +1,486 @@
+{
+  "schema_version": 1,
+  "updated_date": "2026-12-01",
+  "title": "本地Agent、Prompt与Skill工作流库",
+  "scope_note": "按序号和卡组分类；historical_source为真实历史原件/摘录，current_template为本次整理的复用模板。开发协作者与对局策略分别标注；安装和浏览均不提交比赛。",
+  "skill_audit": {
+    "dedicated_local_skills_found": 0,
+    "explanation": "检查含隐藏目录的工程与个人skills目录后，未发现本工程原创SKILL.md；实际找到本地trainer角色配置和三lane工作流。第三方checkout的skills不归为本工程原创或实际调用证据。",
+    "excluded_categories": [
+      "通用个人skill和其他项目skill",
+      "第三方checkout的完整技能包",
+      "隐藏系统/服务配置、凭据和账号状态",
+      "重复原件、旧自动提交启动方式和退休训练命令"
+    ],
+    "historical_project_sources": [
+      {
+        "path": ".grok/workflows/hold-followup-3lane.rhai",
+        "export_path": "docs/library/source/hold-followup-3lane.rhai",
+        "kind": "actual_workflow",
+        "transformation": "增加历史来源标签，绝对工作区路径替换为占位符"
+      },
+      {
+        "path": "kaggle_pokemon/.cursor/agents/ptcg-rl-trainer.md",
+        "export_path": "docs/library/source/local-trainer-agent-excerpt.md",
+        "kind": "actual_agent_spec_excerpt",
+        "transformation": "只摘录任务协调部分，省略旧训练命令、机器路径与过时门槛"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "WF-01",
+      "number": 1,
+      "title": "先设置开发协作者与对局agent",
+      "kind": "setup",
+      "status": "current_template",
+      "deck_ids": [
+        "archaludon",
+        "framework"
+      ],
+      "summary": "先区分写代码的协作者与实际接收obs的策略程序；无需复制个人账号配置。",
+      "doc_path": "docs/library/01-agent-setup.md",
+      "source_paths": [
+        "AGENTS.md",
+        "source/ptcg-team-framework/src/ptcg_team_framework/cli.py",
+        "source/project/agent/archaludon_agent.py"
+      ],
+      "prompt_text": "你是本项目的研究协作者。先读 AGENTS.md、README.md、docs/history/TRAINING_GUIDE.md 和 THIRD_PARTY_NOTICES.md。\n把开发协作者（写代码、分析）与对局 agent（接收 obs、返回合法索引）分开。保持 Archaludon 主线，一次只改一个杠杆。\n只使用 actor 决策时可见信息；按 episode/source 分组；结果与已选动作只作标签，权重只进 loss。\n报告代码与牌表 hash、真实对手 pilot、种子政策、场数、实际触发数、标准误和置信区间。\n没有足够支持判 NULL；退步回滚并记录。不降低门槛；安装、测试、网页部署均不提交 Kaggle。\n输出：假设、证据、一个改动、验证结果、KEEP/NULL/REJECT、下一步。",
+      "commands": [
+        {
+          "label": "框架安装与检查",
+          "cwd": ".",
+          "language": "sh",
+          "code": "python -m pip install ./source/ptcg-team-framework\nptcg-team decks\nptcg-team doctor"
+        }
+      ],
+      "steps": [
+        "运行无SDK依赖的框架检查。",
+        "每个协作者只提供项目AGENTS和一个角色任务。",
+        "选择brain×deck并恢复官方引擎与对手。"
+      ],
+      "tags": [
+        "入门",
+        "Agent设置"
+      ]
+    },
+    {
+      "id": "WF-02",
+      "number": 2,
+      "title": "Archaludon：当前主策略baseline",
+      "kind": "workflow",
+      "status": "current_template",
+      "deck_ids": [
+        "archaludon"
+      ],
+      "summary": "固定主策略与主牌表；历史1196.1不是当前源码的性能保证。",
+      "doc_path": "docs/library/01-agent-setup.md",
+      "source_paths": [
+        "source/project/scripts/gate_archaludon.py",
+        "source/project/agent/archaludon_agent.py",
+        "source/project/agent_decks/archaludon_ex_cinderace.csv",
+        "workflows/fleet/roles/arch.md"
+      ],
+      "prompt_text": "你是本项目的研究协作者。先读 AGENTS.md、README.md、docs/history/TRAINING_GUIDE.md 和 THIRD_PARTY_NOTICES.md。\n把开发协作者（写代码、分析）与对局 agent（接收 obs、返回合法索引）分开。保持 Archaludon 主线，一次只改一个杠杆。\n只使用 actor 决策时可见信息；按 episode/source 分组；结果与已选动作只作标签，权重只进 loss。\n报告代码与牌表 hash、真实对手 pilot、种子政策、场数、实际触发数、标准误和置信区间。\n没有足够支持判 NULL；退步回滚并记录。不降低门槛；安装、测试、网页部署均不提交 Kaggle。\n输出：假设、证据、一个改动、验证结果、KEEP/NULL/REJECT、下一步。\n本轮角色=arch；hero=Archaludon ex / Cinderace。先建立当前baseline，只找一个通用决策或路线完成时点的弱点。不要移植其他卡组的整个pilot。不得覆盖Iono/Crustle专属默认值。实际触发为0时，不得把胜率差解释为动作收益。",
+      "commands": [
+        {
+          "label": "小规模真实Iono诊断",
+          "cwd": "source/project",
+          "language": "sh",
+          "code": "python scripts/gate_archaludon.py --games 20 --opponents real_iono --report"
+        }
+      ],
+      "steps": [
+        "按训练指南恢复官方cg及starter pilot。",
+        "固定源码、牌表、对手pilot。",
+        "小样本只测管线，KEEP需要多shard对照。"
+      ],
+      "tags": [
+        "主策略",
+        "Baseline"
+      ]
+    },
+    {
+      "id": "WF-03",
+      "number": 3,
+      "title": "Iono：对手专项与训练数据请求",
+      "kind": "workflow",
+      "status": "current_template",
+      "deck_ids": [
+        "archaludon",
+        "iono"
+      ],
+      "summary": "hero仍为Archaludon；Iono lane研究真实Iono对手下的setup存活和路线弱点。",
+      "doc_path": "docs/library/03-fleet-and-skills.md",
+      "source_paths": [
+        "workflows/fleet/roles/iono.md",
+        "source/project/scripts/collect_iono_decisions.py",
+        "source/project/agent/official_registry.py"
+      ],
+      "prompt_text": "你是本项目的研究协作者。先读 AGENTS.md、README.md、docs/history/TRAINING_GUIDE.md 和 THIRD_PARTY_NOTICES.md。\n把开发协作者（写代码、分析）与对局 agent（接收 obs、返回合法索引）分开。保持 Archaludon 主线，一次只改一个杠杆。\n只使用 actor 决策时可见信息；按 episode/source 分组；结果与已选动作只作标签，权重只进 loss。\n报告代码与牌表 hash、真实对手 pilot、种子政策、场数、实际触发数、标准误和置信区间。\n没有足够支持判 NULL；退步回滚并记录。不降低门槛；安装、测试、网页部署均不提交 Kaggle。\n输出：假设、证据、一个改动、验证结果、KEEP/NULL/REJECT、下一步。\n本轮角色=iono。Iono是对手matchup，hero保持Archaludon。检查board wipe、后备存活、路线未完成；只提出一个精确条件或训练数据请求。不要启用旧REJECT lever或自动接管runtime。",
+      "commands": [
+        {
+          "label": "生成本机Iono决策资料",
+          "cwd": "source/project",
+          "language": "sh",
+          "code": "python scripts/collect_iono_decisions.py --games 200 --opponent real_iono --out episodes/iono_local"
+        }
+      ],
+      "steps": [
+        "恢复real_iono牌表与官方pilot。",
+        "收集当前规则baseline的可见决策。",
+        "离线候选交给gputrain，结果独立验证。"
+      ],
+      "tags": [
+        "Iono",
+        "对局专项"
+      ]
+    },
+    {
+      "id": "WF-04",
+      "number": 4,
+      "title": "Crustle：两对手分别评测",
+      "kind": "workflow",
+      "status": "current_template",
+      "deck_ids": [
+        "archaludon",
+        "crustle"
+      ],
+      "summary": "分别报告flg与majkel两行取min；registry可能为random pilot。",
+      "doc_path": "docs/library/03-fleet-and-skills.md",
+      "source_paths": [
+        "workflows/fleet/roles/crustle.md",
+        "source/project/field/registry.json",
+        "source/project/scripts/gate_archaludon.py"
+      ],
+      "prompt_text": "你是本项目的研究协作者。先读 AGENTS.md、README.md、docs/history/TRAINING_GUIDE.md 和 THIRD_PARTY_NOTICES.md。\n把开发协作者（写代码、分析）与对局 agent（接收 obs、返回合法索引）分开。保持 Archaludon 主线，一次只改一个杠杆。\n只使用 actor 决策时可见信息；按 episode/source 分组；结果与已选动作只作标签，权重只进 loss。\n报告代码与牌表 hash、真实对手 pilot、种子政策、场数、实际触发数、标准误和置信区间。\n没有足够支持判 NULL；退步回滚并记录。不降低门槛；安装、测试、网页部署均不提交 Kaggle。\n输出：假设、证据、一个改动、验证结果、KEEP/NULL/REJECT、下一步。\n本轮角色=crustle。分别报告两行与min，先确认pilot类型。random结果不是真实玩家私有程序胜率。区分均值不足与尾部崩盘，一次只测试一个资源、攻击顺序或能量承诺条件；收益还须检查Iono和dual护栏。",
+      "commands": [
+        {
+          "label": "两行诊断，非私有agent复原",
+          "cwd": "source/project",
+          "language": "sh",
+          "code": "python scripts/gate_archaludon.py --games 20 --opponents meta_crustle_flg meta_crustle_majkel --report"
+        }
+      ],
+      "steps": [
+        "核对牌表与pilot。",
+        "分别记录均值、尾部、样本和触发。",
+        "不覆盖Iono专属默认值。"
+      ],
+      "tags": [
+        "Crustle",
+        "变异"
+      ]
+    },
+    {
+      "id": "WF-05",
+      "number": 5,
+      "title": "按卡组创建独立框架适配目录",
+      "kind": "setup",
+      "status": "current_template",
+      "deck_ids": [
+        "framework",
+        "crustle",
+        "dragapult",
+        "mega-lopunny",
+        "raging-bolt"
+      ],
+      "summary": "四个实际内置adapter：c385、mega-lopunny、dragapult、raging-bolt。",
+      "doc_path": "docs/library/01-agent-setup.md",
+      "source_paths": [
+        "source/ptcg-team-framework/src/ptcg_team_framework/cli.py",
+        "source/ptcg-team-framework/README.md"
+      ],
+      "prompt_text": "你是本项目的研究协作者。先读 AGENTS.md、README.md、docs/history/TRAINING_GUIDE.md 和 THIRD_PARTY_NOTICES.md。\n把开发协作者（写代码、分析）与对局 agent（接收 obs、返回合法索引）分开。保持 Archaludon 主线，一次只改一个杠杆。\n只使用 actor 决策时可见信息；按 episode/source 分组；结果与已选动作只作标签，权重只进 loss。\n报告代码与牌表 hash、真实对手 pilot、种子政策、场数、实际触发数、标准误和置信区间。\n没有足够支持判 NULL；退步回滚并记录。不降低门槛；安装、测试、网页部署均不提交 Kaggle。\n输出：假设、证据、一个改动、验证结果、KEEP/NULL/REJECT、下一步。\n本轮做指定卡组适配。只新增卡组角色表、60张配置与公开可见状态fixture；复用planner、terminal、belief、release、packager。配置通过不等于已接官方引擎或已有榜单成绩。",
+      "commands": [
+        {
+          "label": "创建Dragapult适配目录",
+          "cwd": ".",
+          "language": "sh",
+          "code": "ptcg-team doctor --deck dragapult\nptcg-team init --deck dragapult --dest work/dragapult"
+        },
+        {
+          "label": "创建Mega Lopunny适配目录",
+          "cwd": ".",
+          "language": "sh",
+          "code": "ptcg-team doctor --deck mega-lopunny\nptcg-team init --deck mega-lopunny --dest work/mega-lopunny"
+        }
+      ],
+      "steps": [
+        "doctor指定adapter。",
+        "使用全新的--dest生成配置骨架。",
+        "portable测试后单独接SDK做真实引擎smoke。"
+      ],
+      "tags": [
+        "按卡组",
+        "Adapter"
+      ]
+    },
+    {
+      "id": "WF-06",
+      "number": 6,
+      "title": "Top10：只读来源与决策研究",
+      "kind": "prompt",
+      "status": "current_template",
+      "deck_ids": [
+        "archaludon",
+        "dragapult",
+        "lucario",
+        "alakazam",
+        "grimmsnarl",
+        "starmie",
+        "abomasnow"
+      ],
+      "summary": "区分牌表、公开源码和私有pilot；输出一个可验证提案。",
+      "doc_path": "docs/library/02-project-prompts.md",
+      "source_paths": [
+        "docs/research/TOP10.md",
+        "docs/research/DATA_ACCESS.md",
+        "workflows/fleet/roles/intel.md"
+      ],
+      "prompt_text": "你是本项目的研究协作者。先读 AGENTS.md、README.md、docs/history/TRAINING_GUIDE.md 和 THIRD_PARTY_NOTICES.md。\n把开发协作者（写代码、分析）与对局 agent（接收 obs、返回合法索引）分开。保持 Archaludon 主线，一次只改一个杠杆。\n只使用 actor 决策时可见信息；按 episode/source 分组；结果与已选动作只作标签，权重只进 loss。\n报告代码与牌表 hash、真实对手 pilot、种子政策、场数、实际触发数、标准误和置信区间。\n没有足够支持判 NULL；退步回滚并记录。不降低门槛；安装、测试、网页部署均不提交 Kaggle。\n输出：假设、证据、一个改动、验证结果、KEEP/NULL/REJECT、下一步。\n本轮角色=intel；只读brain，只写来源表与研究笔记。区分牌表、公开源码、私有pilot；不得宣称复制牌表即恢复策略。标记日期、比赛类型、事实与推断，将观察转成一个可A/B候选。",
+      "commands": [],
+      "steps": [
+        "读取带日期的官方来源。",
+        "按卡组研究可见回放。",
+        "用当前代码检查精确分母和动作收益。"
+      ],
+      "tags": [
+        "Top10",
+        "情报"
+      ]
+    },
+    {
+      "id": "WF-07",
+      "number": 7,
+      "title": "离线prior：标签隔离与按局验证",
+      "kind": "prompt",
+      "status": "current_template",
+      "deck_ids": [
+        "archaludon",
+        "iono",
+        "framework"
+      ],
+      "summary": "公开v2已修复旧泄漏；离线准确率不授予出货权限。",
+      "doc_path": "docs/library/02-project-prompts.md",
+      "source_paths": [
+        "source/project/scripts/train_arch_replay_curriculum_sample_prior.py",
+        "source/project/scripts/train_arch_route_availability_prior.py",
+        "tests/test_training_features.py",
+        "docs/history/TRAINING_GUIDE.md"
+      ],
+      "prompt_text": "你是本项目的研究协作者。先读 AGENTS.md、README.md、docs/history/TRAINING_GUIDE.md 和 THIRD_PARTY_NOTICES.md。\n把开发协作者（写代码、分析）与对局 agent（接收 obs、返回合法索引）分开。保持 Archaludon 主线，一次只改一个杠杆。\n只使用 actor 决策时可见信息；按 episode/source 分组；结果与已选动作只作标签，权重只进 loss。\n报告代码与牌表 hash、真实对手 pilot、种子政策、场数、实际触发数、标准误和置信区间。\n没有足够支持判 NULL；退步回滚并记录。不降低门槛；安装、测试、网页部署均不提交 Kaggle。\n输出：假设、证据、一个改动、验证结果、KEEP/NULL/REJECT、下一步。\n本轮角色=gputrain。只用自己的合法本地数据、新输出目录，避免覆盖并行任务。先运行训练特征测试，记录数据hash、分组、采样和设备。prior只用于样本挖掘；证实替代动作后才讨论runtime接入。",
+      "commands": [
+        {
+          "label": "先验证训练器契约",
+          "cwd": ".",
+          "language": "sh",
+          "code": "python -m unittest discover -s tests -p test_training_features.py -v"
+        }
+      ],
+      "steps": [
+        "合法数据与新实验目录。",
+        "先测试泄漏和分组边界。",
+        "记录hash、设备、训练与验证局数。"
+      ],
+      "tags": [
+        "训练",
+        "GPU",
+        "泄漏检查"
+      ]
+    },
+    {
+      "id": "WF-08",
+      "number": 8,
+      "title": "真实三lane HOLD编排原件",
+      "kind": "workflow",
+      "status": "historical_source",
+      "deck_ids": [
+        "archaludon",
+        "iono"
+      ],
+      "summary": "2026-08-13真实Grok/Rhai工作流：arch弱点、Iono、Top10情报；原件脱敏冻结。",
+      "doc_path": "docs/library/03-fleet-and-skills.md",
+      "source_paths": [
+        "docs/library/source/hold-followup-3lane.rhai"
+      ],
+      "prompt_text": "你是本项目的研究协作者。先读 AGENTS.md、README.md、docs/history/TRAINING_GUIDE.md 和 THIRD_PARTY_NOTICES.md。\n把开发协作者（写代码、分析）与对局 agent（接收 obs、返回合法索引）分开。保持 Archaludon 主线，一次只改一个杠杆。\n只使用 actor 决策时可见信息；按 episode/source 分组；结果与已选动作只作标签，权重只进 loss。\n报告代码与牌表 hash、真实对手 pilot、种子政策、场数、实际触发数、标准误和置信区间。\n没有足够支持判 NULL；退步回滚并记录。不降低门槛；安装、测试、网页部署均不提交 Kaggle。\n输出：假设、证据、一个改动、验证结果、KEEP/NULL/REJECT、下一步。\n分三路：arch-weakcell、iono-realiono、intel-top10。给每路不同笔记路径，不并发改主策略。每路只报告一个下一步；汇总证据而非投票放行。输出JSON：lane、summary、next_step、submitted:false、report_path。",
+      "commands": [],
+      "steps": [
+        "读历史原件理解共享HOLD边界。",
+        "复用前更新输入、日期、实验基线。",
+        "原.rhai需要原运行时，不能当Python或PowerShell执行。"
+      ],
+      "tags": [
+        "真实历史",
+        "多Agent",
+        "原始配置"
+      ]
+    },
+    {
+      "id": "WF-09",
+      "number": 9,
+      "title": "真实历史prompt与本地trainer角色",
+      "kind": "prompt",
+      "status": "historical_source",
+      "deck_ids": [
+        "archaludon",
+        "lucario",
+        "iono",
+        "crustle"
+      ],
+      "summary": "真实技术提示词与公开结果已脱敏；旧trainer只摘录仍有用的协调规则。",
+      "doc_path": "docs/library/02-project-prompts.md",
+      "source_paths": [
+        "docs/evidence/PROJECT_PROMPTS.md",
+        "docs/library/source/local-trainer-agent-excerpt.md",
+        "workflows/fleet/roles/_ROUND.md"
+      ],
+      "prompt_text": "历史真实用户提示词节选（2026-08-12，原文）：\ndeepseek繼續分析如何突破，合理運用這台電腦性能\n\n完整上下文与结果见 docs/evidence/PROJECT_PROMPTS.md；当前操作使用WF-01至WF-07。",
+      "commands": [],
+      "steps": [
+        "历史内容作为研究证据。",
+        "角色配置不等于策略网络或SKILL.md。",
+        "不推荐旧Lucario训练/自动提交命令。"
+      ],
+      "tags": [
+        "真实历史",
+        "Prompt",
+        "本地Agent"
+      ]
+    },
+    {
+      "id": "WF-10",
+      "number": 10,
+      "title": "本地skill盘点与项目规则复用",
+      "kind": "skill-audit",
+      "status": "verified_audit",
+      "deck_ids": [
+        "archaludon",
+        "iono",
+        "crustle",
+        "framework"
+      ],
+      "summary": "未找到本工程原创SKILL.md；实际工作流由项目规则、角色任务、轮次prompt和专用workflow组成。",
+      "doc_path": "docs/library/03-fleet-and-skills.md",
+      "source_paths": [
+        "AGENTS.md",
+        "workflows/prompts/AGENTS.md",
+        "workflows/prompts/CLAUDE.md",
+        "workflows/fleet/roles/_CONTRACT.md",
+        "workflows/fleet/roles/_ROUND.md"
+      ],
+      "prompt_text": "",
+      "commands": [],
+      "steps": [
+        "复用项目规则与一个角色任务。",
+        "不导出通用私人skill、其他项目技能或账号配置。",
+        "本次模板不冒充历史skill或历史调用证据。"
+      ],
+      "tags": [
+        "Skill盘点",
+        "来源边界"
+      ]
+    },
+    {
+      "id": "WF-11",
+      "number": 11,
+      "title": "可安装 PTCG 研究 Skill",
+      "kind": "setup",
+      "status": "current_template",
+      "deck_ids": [
+        "framework",
+        "archaludon",
+        "iono",
+        "crustle"
+      ],
+      "summary": "从项目的配对评估、角色分工和可见信息规则整理的 Codex Skill。",
+      "tags": [
+        "skill",
+        "codex",
+        "paired-ab"
+      ],
+      "doc_path": "skills/ptcg-battle-research/SKILL.md",
+      "source_paths": [
+        "workflows/fleet/roles/_CONTRACT.md",
+        "docs/history/TRAINING_GUIDE.md"
+      ],
+      "steps": [
+        "将仓库中 skills/ptcg-battle-research 复制到 Codex 技能目录。",
+        "在 PTCG Battle Lab 仓库内调用 $ptcg-battle-research。"
+      ],
+      "commands": [],
+      "prompt_text": ""
+    }
+  ],
+  "roles": [
+    {
+      "id": "director",
+      "title": "门槛与结果协调",
+      "scope": "汇总统计、来源与下一步；当前工作流无自动比赛提交。",
+      "deck_ids": [
+        "archaludon",
+        "iono",
+        "crustle"
+      ],
+      "source_path": "workflows/fleet/roles/director.md"
+    },
+    {
+      "id": "arch",
+      "title": "Archaludon主策略",
+      "scope": "通用scorer和路线时点；不覆盖专属lane。",
+      "deck_ids": [
+        "archaludon"
+      ],
+      "source_path": "workflows/fleet/roles/arch.md"
+    },
+    {
+      "id": "iono",
+      "title": "Iono对局专项",
+      "scope": "Archaludon vs Iono的候选与数据请求。",
+      "deck_ids": [
+        "archaludon",
+        "iono"
+      ],
+      "source_path": "workflows/fleet/roles/iono.md"
+    },
+    {
+      "id": "crustle",
+      "title": "Crustle对局专项",
+      "scope": "两个Crustle对手的最小值与尾部风险。",
+      "deck_ids": [
+        "archaludon",
+        "crustle"
+      ],
+      "source_path": "workflows/fleet/roles/crustle.md"
+    },
+    {
+      "id": "gputrain",
+      "title": "数据与离线训练",
+      "scope": "schema、按局验证、训练产物；不改门槛。",
+      "deck_ids": [
+        "archaludon",
+        "iono",
+        "framework"
+      ],
+      "source_path": "workflows/fleet/roles/gputrain.md"
+    },
+    {
+      "id": "intel",
+      "title": "官方来源与真实对手",
+      "scope": "Top10、回放和单杠杆提案；只读brain。",
+      "deck_ids": [
+        "archaludon",
+        "iono",
+        "crustle",
+        "dragapult",
+        "lucario",
+        "alakazam",
+        "grimmsnarl",
+        "starmie",
+        "abomasnow"
+      ],
+      "source_path": "workflows/fleet/roles/intel.md"
+    }
+  ]
+}

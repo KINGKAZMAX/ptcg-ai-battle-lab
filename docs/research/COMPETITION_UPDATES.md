@@ -1,0 +1,13 @@
+# Official competition and season updates / 比赛与赛季更新
+
+Reviewed on **2026-12-01**. [Website data](../data/competition-updates.json) separates the original AI competitions, the later Playground, physical TCG Worlds, season changes and individual calendar events.
+
+The original [Simulation](https://www.kaggle.com/competitions/pokemon-tcg-ai-battle) and [Strategy](https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy) submission periods have ended. The [Playground](https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground) is a separate best-of-three continuation. Its current official timeline lists **2027-01-01 entry**, **2027-01-08 final submission**, and **2027-01-22 post-deadline evaluation**, with deadlines at 23:59 UTC unless otherwise specified. An older page or local historical note may show an earlier schedule; follow the official competition page.
+
+For physical play, the [2026 TCG Masters results](https://www.pokemon.com/uk/play-pokemon/worlds/2026/tcg-masters) provide the official Worlds standings and deck resources. The [2027 season update](https://championships.pokemon.com/en-us/about/2027-season-changes) and [event calendar](https://championships.pokemon.com/en-us/events) cover the current Championship Series. Season labels differ from calendar years: an event named “2027 Las Vegas” can occur in December 2026. The automatic feed preserves the organizer's display date and does not invent a full ISO date from the season label.
+
+Run `python tools/sync_competitions.py` from the repository root. The standard-library-only tool reads public official sources, including the calendar feed linked by the official events page, and writes compact JSON. It uses no Kaggle account, API key or browser session. The [scheduled workflow](../../.github/workflows/sync-competitions.yml) runs daily at **09:17 Hong Kong time** and can also be run manually in GitHub Actions. GitHub may delay scheduled jobs.
+
+The JSON distinguishes `generated_at` (latest attempt), per-item `checked_at` (last successful content check), and per-source availability. Kaggle often returns a correct title inside an unreadable app shell; this records `metadata_only` and leaves the previous facts and dates intact. Network errors or changed schemas retain previous data. A partial result is visible as `status: partial`, and is not silently labeled current. Calendar refreshes require a valid, nonempty official schema. Source-change hashes identify fetched content changes, not an independently verified change of competitive strength.
+
+中文：每日同步的是官方来源状态和精简赛历，不是登录账户、上传比赛 agent，也不是复制官方全量数据。原比赛历史成绩、当前续赛榜和真人世界赛是三个不同对象。网页抓不到内容时会保留上次核实值并标出同步状态；新的比赛截止日仍应以官方页面为准。卡图、卡库、回放、完整卡组和文章正文不随此同步镜像。
