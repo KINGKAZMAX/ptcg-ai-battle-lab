@@ -19,8 +19,8 @@ jobs:
           python-version: '3.12'
       - name: Refresh official metadata without account credentials
         run: python tools/sync_competitions.py
-      - name: Check publishable content
-        run: python tools/check_public_tree.py
+      - name: Check content and refresh publication hashes
+        run: python tools/check_public_tree.py --manifest
       - name: Commit compact metadata changes
         shell: bash
         run: |
@@ -29,7 +29,7 @@ jobs:
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- docs/data/competition-updates.json
+          git add -- docs/data/competition-updates.json catalogs/publication/files.json
           git commit -m 'Refresh official competition and Championship Series metadata'
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"

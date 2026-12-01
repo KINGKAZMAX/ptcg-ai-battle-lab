@@ -25,7 +25,7 @@ def main() -> int:
     if (ROOT / '.git').exists():
         result = subprocess.run(['git', 'ls-files', '--cached', '--others', '--exclude-standard', '-z'], cwd=ROOT, capture_output=True, check=True)
         candidates = set(result.stdout.decode('utf-8').split('\0'))
-    for path in sorted(ROOT.rglob('*')):
+    for path in sorted(ROOT.rglob('*'), key=lambda item: item.relative_to(ROOT).as_posix()):
         if not path.is_file() or any(x in {'.git', '__pycache__', '.venv', '.pytest_cache', 'build', 'dist'} or x.endswith('.egg-info') for x in path.relative_to(ROOT).parts):
             continue
         rel = path.relative_to(ROOT).as_posix()
@@ -65,7 +65,7 @@ def main() -> int:
     if '--manifest' in sys.argv:
         target = ROOT / 'catalogs/publication/files.json'
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(json.dumps({'files': manifest}, ensure_ascii=False, indent=2), encoding='utf-8')
+        target.write_text(json.dumps({'files': manifest}, ensure_ascii=False, indent=2), encoding='utf-8', newline='\n')
     return 0
 
 

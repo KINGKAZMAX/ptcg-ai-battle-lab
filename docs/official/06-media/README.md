@@ -4,6 +4,8 @@
 
 资料库封面引用官方 Pokémon 频道的视频原始缩略图。图片由 YouTube 托管，点击封面回到官方公告。 [官方公告](https://www.youtube.com/watch?v=REcq6yy_Ugs) · [封面来源记录](../../data/official-cover.json)
 
+卡组图鉴采用日本官方图鉴中的 11 幅角色插画。每套卡组均列出宝可梦、形态、图鉴页和备用来源。四套以超级进化宝可梦命名的卡组使用相应的超级进化形态。[按卡组查看出处](../../research/DECK_COVERS.md) · [机器可读记录](../../data/deck-covers.json)
+
 ## DB-22 · Pokémon TCG Mega Evolution 官方媒体库
 
 官方媒体站的扩展包、产品图片和卡图来源。

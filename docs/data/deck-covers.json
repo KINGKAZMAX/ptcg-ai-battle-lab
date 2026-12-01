@@ -1,0 +1,537 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-01T12:23:43Z",
+  "rights_note": "External official image URLs and source links only. Artwork remains with its respective owners; no new image license is granted and no image files are mirrored in this repository.",
+  "treatment": "Unmodified official Pokémon character artwork used as representative research-deck visuals. These are not literal covers of the complete 60-card decks. No generated artwork.",
+  "design_note": "Interface colors and layout are local design decisions, not an asserted official brand palette.",
+  "items": {
+    "archaludon": {
+      "deck_id": "archaludon",
+      "src": "https://zukan.pokemon.co.jp/zukan-api/up/images/index/2dbefa4d9890af50d8939754da01f217.png",
+      "source_url": "https://zukan.pokemon.co.jp/detail/1018",
+      "source_title": "ブリジュラス｜ポケモンずかん",
+      "label": "官方铝钢桥龙角色插画",
+      "alt": "铝钢桥龙的官方角色插画，作为Archaludon ex / Cinderace研究牌组的代表图",
+      "kind": "representative_character_art",
+      "is_literal_deck_cover": false,
+      "pokemon_number": 1018,
+      "form": "standard",
+      "publisher": "The Pokémon Company",
+      "attribution": "©Pokémon/Nintendo/Creatures/GAME FREAK",
+      "terms_url": "https://www.pokemon.co.jp/rules/",
+      "referrer_policy": "no-referrer",
+      "verification": {
+        "http_status": 200,
+        "content_type": "image/png",
+        "width": 570,
+        "height": 570,
+        "no_referrer": true,
+        "checked_at": "2026-12-01T12:23:43Z",
+        "method": "HTTPS GET without Referer; PNG fully decoded in memory"
+      },
+      "source_verification": {
+        "http_status": 200,
+        "method": "Source page title and main image alt read; src extracted directly from that page",
+        "image_alt": "ブリジュラス"
+      },
+      "alternative": {
+        "src": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/1018.png",
+        "source_url": "https://www.pokemon.com/us/pokedex/archaludon",
+        "label": "官方角色插画备用",
+        "alt": "铝钢桥龙的官方角色插画备用图",
+        "kind": "representative_character_art",
+        "publisher": "The Pokémon Company International",
+        "terms_url": "https://www.pokemon.com/us/terms-of-use/",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/png",
+          "width": 475,
+          "height": 475,
+          "no_referrer": true,
+          "checked_at": "2026-12-01T12:23:43Z",
+          "method": "HTTPS GET without Referer; PNG fully decoded in memory"
+        }
+      }
+    },
+    "dragapult": {
+      "deck_id": "dragapult",
+      "src": "https://zukan.pokemon.co.jp/zukan-api/up/images/index/9cbf843398d5b862834f14c2a7d16002.png",
+      "source_url": "https://zukan.pokemon.co.jp/detail/0887",
+      "source_title": "ドラパルト｜ポケモンずかん",
+      "label": "官方多龙巴鲁托角色插画",
+      "alt": "多龙巴鲁托的官方角色插画，作为Dragapult ex研究牌组的代表图",
+      "kind": "representative_character_art",
+      "is_literal_deck_cover": false,
+      "pokemon_number": 887,
+      "form": "standard",
+      "publisher": "The Pokémon Company",
+      "attribution": "©Pokémon/Nintendo/Creatures/GAME FREAK",
+      "terms_url": "https://www.pokemon.co.jp/rules/",
+      "referrer_policy": "no-referrer",
+      "verification": {
+        "http_status": 200,
+        "content_type": "image/png",
+        "width": 570,
+        "height": 570,
+        "no_referrer": true,
+        "checked_at": "2026-12-01T12:23:43Z",
+        "method": "HTTPS GET without Referer; PNG fully decoded in memory"
+      },
+      "source_verification": {
+        "http_status": 200,
+        "method": "Source page title and main image alt read; src extracted directly from that page",
+        "image_alt": "ドラパルト"
+      },
+      "alternative": {
+        "src": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/887.png",
+        "source_url": "https://www.pokemon.com/us/pokedex/dragapult",
+        "label": "官方角色插画备用",
+        "alt": "多龙巴鲁托的官方角色插画备用图",
+        "kind": "representative_character_art",
+        "publisher": "The Pokémon Company International",
+        "terms_url": "https://www.pokemon.com/us/terms-of-use/",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/png",
+          "width": 475,
+          "height": 475,
+          "no_referrer": true,
+          "checked_at": "2026-12-01T12:23:43Z",
+          "method": "HTTPS GET without Referer; PNG fully decoded in memory"
+        }
+      }
+    },
+    "alakazam": {
+      "deck_id": "alakazam",
+      "src": "https://zukan.pokemon.co.jp/zukan-api/up/images/index/2b9dbf708bbe9eb6cfe0559507368265.png",
+      "source_url": "https://zukan.pokemon.co.jp/detail/0065",
+      "source_title": "フーディン｜ポケモンずかん",
+      "label": "官方胡地角色插画",
+      "alt": "胡地的官方角色插画，作为Alakazam研究牌组的代表图",
+      "kind": "representative_character_art",
+      "is_literal_deck_cover": false,
+      "pokemon_number": 65,
+      "form": "standard",
+      "publisher": "The Pokémon Company",
+      "attribution": "©Pokémon/Nintendo/Creatures/GAME FREAK",
+      "terms_url": "https://www.pokemon.co.jp/rules/",
+      "referrer_policy": "no-referrer",
+      "verification": {
+        "http_status": 200,
+        "content_type": "image/png",
+        "width": 570,
+        "height": 570,
+        "no_referrer": true,
+        "checked_at": "2026-12-01T12:23:43Z",
+        "method": "HTTPS GET without Referer; PNG fully decoded in memory"
+      },
+      "source_verification": {
+        "http_status": 200,
+        "method": "Source page title and main image alt read; src extracted directly from that page",
+        "image_alt": "フーディン"
+      },
+      "alternative": {
+        "src": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/065.png",
+        "source_url": "https://www.pokemon.com/us/pokedex/alakazam",
+        "label": "官方角色插画备用",
+        "alt": "胡地的官方角色插画备用图",
+        "kind": "representative_character_art",
+        "publisher": "The Pokémon Company International",
+        "terms_url": "https://www.pokemon.com/us/terms-of-use/",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/png",
+          "width": 475,
+          "height": 475,
+          "no_referrer": true,
+          "checked_at": "2026-12-01T12:23:43Z",
+          "method": "HTTPS GET without Referer; PNG fully decoded in memory"
+        }
+      }
+    },
+    "iono": {
+      "deck_id": "iono",
+      "src": "https://zukan.pokemon.co.jp/zukan-api/up/images/index/2ad788502a26d3b91b68902d51896d0d.png",
+      "source_url": "https://zukan.pokemon.co.jp/detail/0939",
+      "source_title": "ハラバリー｜ポケモンずかん",
+      "label": "官方电肚蛙角色插画",
+      "alt": "电肚蛙的官方角色插画，作为Iono’s Bellibolt ex研究牌组的代表图",
+      "kind": "representative_character_art",
+      "is_literal_deck_cover": false,
+      "pokemon_number": 939,
+      "form": "standard",
+      "publisher": "The Pokémon Company",
+      "attribution": "©Pokémon/Nintendo/Creatures/GAME FREAK",
+      "terms_url": "https://www.pokemon.co.jp/rules/",
+      "referrer_policy": "no-referrer",
+      "verification": {
+        "http_status": 200,
+        "content_type": "image/png",
+        "width": 570,
+        "height": 570,
+        "no_referrer": true,
+        "checked_at": "2026-12-01T12:23:43Z",
+        "method": "HTTPS GET without Referer; PNG fully decoded in memory"
+      },
+      "source_verification": {
+        "http_status": 200,
+        "method": "Source page title and main image alt read; src extracted directly from that page",
+        "image_alt": "ハラバリー"
+      },
+      "alternative": {
+        "src": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/939.png",
+        "source_url": "https://www.pokemon.com/us/pokedex/bellibolt",
+        "label": "官方角色插画备用",
+        "alt": "电肚蛙的官方角色插画备用图",
+        "kind": "representative_character_art",
+        "publisher": "The Pokémon Company International",
+        "terms_url": "https://www.pokemon.com/us/terms-of-use/",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/png",
+          "width": 475,
+          "height": 475,
+          "no_referrer": true,
+          "checked_at": "2026-12-01T12:23:43Z",
+          "method": "HTTPS GET without Referer; PNG fully decoded in memory"
+        }
+      }
+    },
+    "lucario": {
+      "deck_id": "lucario",
+      "src": "https://zukan.pokemon.co.jp/zukan-api/up/images/index/4e646ee4f6ad9d9ea4b4022f74d63805.png",
+      "source_url": "https://zukan.pokemon.co.jp/detail/0448-1",
+      "source_title": "メガルカリオ｜ポケモンずかん",
+      "label": "官方超级路卡利欧角色插画",
+      "alt": "超级路卡利欧的官方角色插画，作为Mega Lucario ex研究牌组的代表图",
+      "kind": "representative_character_art",
+      "is_literal_deck_cover": false,
+      "pokemon_number": 448,
+      "form": "Mega",
+      "publisher": "The Pokémon Company",
+      "attribution": "©Pokémon/Nintendo/Creatures/GAME FREAK",
+      "terms_url": "https://www.pokemon.co.jp/rules/",
+      "referrer_policy": "no-referrer",
+      "verification": {
+        "http_status": 200,
+        "content_type": "image/png",
+        "width": 570,
+        "height": 570,
+        "no_referrer": true,
+        "checked_at": "2026-12-01T12:23:43Z",
+        "method": "HTTPS GET without Referer; PNG fully decoded in memory"
+      },
+      "source_verification": {
+        "http_status": 200,
+        "method": "Source page title and main image alt read; src extracted directly from that page",
+        "image_alt": "メガルカリオ"
+      },
+      "alternative": {
+        "src": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/448_f2.png",
+        "source_url": "https://www.pokemon.com/us/pokedex/lucario",
+        "label": "官方角色插画备用",
+        "alt": "超级路卡利欧的官方角色插画备用图",
+        "kind": "representative_character_art",
+        "publisher": "The Pokémon Company International",
+        "terms_url": "https://www.pokemon.com/us/terms-of-use/",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/png",
+          "width": 475,
+          "height": 475,
+          "no_referrer": true,
+          "checked_at": "2026-12-01T12:23:43Z",
+          "method": "HTTPS GET without Referer; PNG fully decoded in memory"
+        }
+      }
+    },
+    "crustle": {
+      "deck_id": "crustle",
+      "src": "https://zukan.pokemon.co.jp/zukan-api/up/images/index/33e34252ba6e3b9ed66c1ca7c169b885.png",
+      "source_url": "https://zukan.pokemon.co.jp/detail/0558",
+      "source_title": "イワパレス｜ポケモンずかん",
+      "label": "官方岩殿居蟹角色插画",
+      "alt": "岩殿居蟹的官方角色插画，作为Crustle / Team Rocket’s Articuno研究牌组的代表图",
+      "kind": "representative_character_art",
+      "is_literal_deck_cover": false,
+      "pokemon_number": 558,
+      "form": "standard",
+      "publisher": "The Pokémon Company",
+      "attribution": "©Pokémon/Nintendo/Creatures/GAME FREAK",
+      "terms_url": "https://www.pokemon.co.jp/rules/",
+      "referrer_policy": "no-referrer",
+      "verification": {
+        "http_status": 200,
+        "content_type": "image/png",
+        "width": 570,
+        "height": 570,
+        "no_referrer": true,
+        "checked_at": "2026-12-01T12:23:43Z",
+        "method": "HTTPS GET without Referer; PNG fully decoded in memory"
+      },
+      "source_verification": {
+        "http_status": 200,
+        "method": "Source page title and main image alt read; src extracted directly from that page",
+        "image_alt": "イワパレス"
+      },
+      "alternative": {
+        "src": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/558.png",
+        "source_url": "https://www.pokemon.com/us/pokedex/crustle",
+        "label": "官方角色插画备用",
+        "alt": "岩殿居蟹的官方角色插画备用图",
+        "kind": "representative_character_art",
+        "publisher": "The Pokémon Company International",
+        "terms_url": "https://www.pokemon.com/us/terms-of-use/",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/png",
+          "width": 475,
+          "height": 475,
+          "no_referrer": true,
+          "checked_at": "2026-12-01T12:23:43Z",
+          "method": "HTTPS GET without Referer; PNG fully decoded in memory"
+        }
+      }
+    },
+    "grimmsnarl": {
+      "deck_id": "grimmsnarl",
+      "src": "https://zukan.pokemon.co.jp/zukan-api/up/images/index/dfe55b95e7763a95484ff8bc33561839.png",
+      "source_url": "https://zukan.pokemon.co.jp/detail/0861",
+      "source_title": "オーロンゲ｜ポケモンずかん",
+      "label": "官方长毛巨魔角色插画",
+      "alt": "长毛巨魔的官方角色插画，作为Marnie’s Grimmsnarl ex研究牌组的代表图",
+      "kind": "representative_character_art",
+      "is_literal_deck_cover": false,
+      "pokemon_number": 861,
+      "form": "standard",
+      "publisher": "The Pokémon Company",
+      "attribution": "©Pokémon/Nintendo/Creatures/GAME FREAK",
+      "terms_url": "https://www.pokemon.co.jp/rules/",
+      "referrer_policy": "no-referrer",
+      "verification": {
+        "http_status": 200,
+        "content_type": "image/png",
+        "width": 570,
+        "height": 570,
+        "no_referrer": true,
+        "checked_at": "2026-12-01T12:23:43Z",
+        "method": "HTTPS GET without Referer; PNG fully decoded in memory"
+      },
+      "source_verification": {
+        "http_status": 200,
+        "method": "Source page title and main image alt read; src extracted directly from that page",
+        "image_alt": "オーロンゲ"
+      },
+      "alternative": {
+        "src": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/861.png",
+        "source_url": "https://www.pokemon.com/us/pokedex/grimmsnarl",
+        "label": "官方角色插画备用",
+        "alt": "长毛巨魔的官方角色插画备用图",
+        "kind": "representative_character_art",
+        "publisher": "The Pokémon Company International",
+        "terms_url": "https://www.pokemon.com/us/terms-of-use/",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/png",
+          "width": 475,
+          "height": 475,
+          "no_referrer": true,
+          "checked_at": "2026-12-01T12:23:43Z",
+          "method": "HTTPS GET without Referer; PNG fully decoded in memory"
+        }
+      }
+    },
+    "starmie": {
+      "deck_id": "starmie",
+      "src": "https://zukan.pokemon.co.jp/zukan-api/up/images/index/0f253cf526f582c55eb4a468266eec2f.png",
+      "source_url": "https://zukan.pokemon.co.jp/detail/0121-1",
+      "source_title": "メガスターミー｜ポケモンずかん",
+      "label": "官方超级宝石海星角色插画",
+      "alt": "超级宝石海星的官方角色插画，作为超级宝石海星 ex 与超级雪妖女 ex 研究卡组的代表图",
+      "kind": "representative_character_art",
+      "is_literal_deck_cover": false,
+      "pokemon_number": 121,
+      "form": "Mega",
+      "publisher": "The Pokémon Company",
+      "attribution": "©Pokémon/Nintendo/Creatures/GAME FREAK",
+      "terms_url": "https://www.pokemon.co.jp/rules/",
+      "referrer_policy": "no-referrer",
+      "verification": {
+        "http_status": 200,
+        "content_type": "image/png",
+        "width": 570,
+        "height": 570,
+        "no_referrer": true,
+        "checked_at": "2026-12-01T12:23:43Z",
+        "method": "HTTPS GET without Referer; PNG fully decoded in memory"
+      },
+      "source_verification": {
+        "http_status": 200,
+        "method": "Source page title and main image alt read; src extracted directly from that page",
+        "image_alt": "メガスターミー"
+      },
+      "alternative": {
+        "src": "https://asia.pokemon-card.com/my/card-img/default00025088.png",
+        "source_url": "https://asia.pokemon-card.com/my/card-search/detail/25088/",
+        "label": "官方 Mega Starmie ex 卡牌图备用",
+        "alt": "官方 Mega Starmie ex 卡牌插画与卡面",
+        "kind": "representative_card_art",
+        "publisher": "The Pokémon Company",
+        "terms_url": "https://asia.pokemon-card.com/my/policy/",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/png",
+          "width": 819,
+          "height": 1114,
+          "no_referrer": true,
+          "checked_at": "2026-12-01T12:23:43Z",
+          "method": "HTTPS GET without Referer; PNG fully decoded in memory"
+        }
+      }
+    },
+    "abomasnow": {
+      "deck_id": "abomasnow",
+      "src": "https://zukan.pokemon.co.jp/zukan-api/up/images/index/67128086bca72bc4815c3d5319bbdd92.png",
+      "source_url": "https://zukan.pokemon.co.jp/detail/0460-1",
+      "source_title": "メガユキノオー｜ポケモンずかん",
+      "label": "官方超级暴雪王角色插画",
+      "alt": "超级暴雪王的官方角色插画，作为Mega Abomasnow ex研究牌组的代表图",
+      "kind": "representative_character_art",
+      "is_literal_deck_cover": false,
+      "pokemon_number": 460,
+      "form": "Mega",
+      "publisher": "The Pokémon Company",
+      "attribution": "©Pokémon/Nintendo/Creatures/GAME FREAK",
+      "terms_url": "https://www.pokemon.co.jp/rules/",
+      "referrer_policy": "no-referrer",
+      "verification": {
+        "http_status": 200,
+        "content_type": "image/png",
+        "width": 570,
+        "height": 570,
+        "no_referrer": true,
+        "checked_at": "2026-12-01T12:23:43Z",
+        "method": "HTTPS GET without Referer; PNG fully decoded in memory"
+      },
+      "source_verification": {
+        "http_status": 200,
+        "method": "Source page title and main image alt read; src extracted directly from that page",
+        "image_alt": "メガユキノオー"
+      },
+      "alternative": {
+        "src": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/460_f2.png",
+        "source_url": "https://www.pokemon.com/us/pokedex/abomasnow",
+        "label": "官方角色插画备用",
+        "alt": "超级暴雪王的官方角色插画备用图",
+        "kind": "representative_character_art",
+        "publisher": "The Pokémon Company International",
+        "terms_url": "https://www.pokemon.com/us/terms-of-use/",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/png",
+          "width": 475,
+          "height": 475,
+          "no_referrer": true,
+          "checked_at": "2026-12-01T12:23:43Z",
+          "method": "HTTPS GET without Referer; PNG fully decoded in memory"
+        }
+      }
+    },
+    "mega-lopunny": {
+      "deck_id": "mega-lopunny",
+      "src": "https://zukan.pokemon.co.jp/zukan-api/up/images/index/fb2f640144a7d8434f930799d98e5e11.png",
+      "source_url": "https://zukan.pokemon.co.jp/detail/0428-1",
+      "source_title": "メガミミロップ｜ポケモンずかん",
+      "label": "官方超级长耳兔角色插画",
+      "alt": "超级长耳兔的官方角色插画，作为Mega Lopunny ex研究牌组的代表图",
+      "kind": "representative_character_art",
+      "is_literal_deck_cover": false,
+      "pokemon_number": 428,
+      "form": "Mega",
+      "publisher": "The Pokémon Company",
+      "attribution": "©Pokémon/Nintendo/Creatures/GAME FREAK",
+      "terms_url": "https://www.pokemon.co.jp/rules/",
+      "referrer_policy": "no-referrer",
+      "verification": {
+        "http_status": 200,
+        "content_type": "image/png",
+        "width": 570,
+        "height": 570,
+        "no_referrer": true,
+        "checked_at": "2026-12-01T12:23:43Z",
+        "method": "HTTPS GET without Referer; PNG fully decoded in memory"
+      },
+      "source_verification": {
+        "http_status": 200,
+        "method": "Source page title and main image alt read; src extracted directly from that page",
+        "image_alt": "メガミミロップ"
+      },
+      "alternative": {
+        "src": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/428_f2.png",
+        "source_url": "https://www.pokemon.com/us/pokedex/lopunny",
+        "label": "官方角色插画备用",
+        "alt": "超级长耳兔的官方角色插画备用图",
+        "kind": "representative_character_art",
+        "publisher": "The Pokémon Company International",
+        "terms_url": "https://www.pokemon.com/us/terms-of-use/",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/png",
+          "width": 475,
+          "height": 475,
+          "no_referrer": true,
+          "checked_at": "2026-12-01T12:23:43Z",
+          "method": "HTTPS GET without Referer; PNG fully decoded in memory"
+        }
+      }
+    },
+    "raging-bolt": {
+      "deck_id": "raging-bolt",
+      "src": "https://zukan.pokemon.co.jp/zukan-api/up/images/index/fdb62382ab24810cccf9184bcc1871ca.png",
+      "source_url": "https://zukan.pokemon.co.jp/detail/1021",
+      "source_title": "タケルライコ｜ポケモンずかん",
+      "label": "官方猛雷鼓角色插画",
+      "alt": "猛雷鼓的官方角色插画，作为Raging Bolt ex / Ogerpon研究牌组的代表图",
+      "kind": "representative_character_art",
+      "is_literal_deck_cover": false,
+      "pokemon_number": 1021,
+      "form": "standard",
+      "publisher": "The Pokémon Company",
+      "attribution": "©Pokémon/Nintendo/Creatures/GAME FREAK",
+      "terms_url": "https://www.pokemon.co.jp/rules/",
+      "referrer_policy": "no-referrer",
+      "verification": {
+        "http_status": 200,
+        "content_type": "image/png",
+        "width": 570,
+        "height": 570,
+        "no_referrer": true,
+        "checked_at": "2026-12-01T12:23:43Z",
+        "method": "HTTPS GET without Referer; PNG fully decoded in memory"
+      },
+      "source_verification": {
+        "http_status": 200,
+        "method": "Source page title and main image alt read; src extracted directly from that page",
+        "image_alt": "タケルライコ"
+      },
+      "alternative": {
+        "src": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/1021.png",
+        "source_url": "https://www.pokemon.com/us/pokedex/raging-bolt",
+        "label": "官方角色插画备用",
+        "alt": "猛雷鼓的官方角色插画备用图",
+        "kind": "representative_character_art",
+        "publisher": "The Pokémon Company International",
+        "terms_url": "https://www.pokemon.com/us/terms-of-use/",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/png",
+          "width": 475,
+          "height": 475,
+          "no_referrer": true,
+          "checked_at": "2026-12-01T12:23:43Z",
+          "method": "HTTPS GET without Referer; PNG fully decoded in memory"
+        }
+      }
+    }
+  }
+}

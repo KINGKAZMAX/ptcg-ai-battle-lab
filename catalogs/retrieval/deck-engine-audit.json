@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-12-01",
+  "scope": "Installed official native engine; configurations only; no engine assets included",
+  "competitive_validation": false,
+  "reports": [
+    {
+      "id": "archaludon",
+      "deck_id": "archaludon",
+      "sha256": "ab3ec8abdd79d50cea19d6558104fd84ef48bd6e41e4c3ed9efaacaafe39b24a",
+      "card_count": 60,
+      "engine_start_ok": true,
+      "legal_decisions": 10
+    },
+    {
+      "id": "dragapult",
+      "deck_id": "dragapult",
+      "sha256": "a6a01e62ce073e1b46e658772aeff0e71a8aa68c2dccfbfa934b7fe934d94529",
+      "card_count": 60,
+      "engine_start_ok": true,
+      "legal_decisions": 10
+    },
+    {
+      "id": "alakazam",
+      "deck_id": "alakazam",
+      "sha256": "7b413177e5077777f2178143839c0155b03b92bbc8b3a6607621a7d43f351141",
+      "card_count": 60,
+      "engine_start_ok": true,
+      "legal_decisions": 10
+    },
+    {
+      "id": "lucario",
+      "deck_id": "lucario",
+      "sha256": "9c7e86786a8ec0cff272283cdcf733a859f3a4ef4d26923b009ad652936ddcd4",
+      "card_count": 60,
+      "engine_start_ok": true,
+      "legal_decisions": 10
+    },
+    {
+      "id": "grimmsnarl",
+      "deck_id": "grimmsnarl",
+      "sha256": "14a6fc50f0396593d8fd618678f89f196dfcceebcb62f6dc91b7a09d533dc469",
+      "card_count": 60,
+      "engine_start_ok": true,
+      "legal_decisions": 10
+    },
+    {
+      "id": "starmie",
+      "deck_id": "starmie",
+      "sha256": "77024e449190fe285a16a61c2c20c2f490aef05862c24464f838cab0ac0b8995",
+      "card_count": 60,
+      "engine_start_ok": true,
+      "legal_decisions": 10
+    },
+    {
+      "id": "abomasnow",
+      "deck_id": "abomasnow",
+      "sha256": "66e37caa6c0cc6eae69749c927f2bf717d4eeec3e8b003de113ffe131ee9ebc2",
+      "card_count": 60,
+      "engine_start_ok": true,
+      "legal_decisions": 10
+    },
+    {
+      "id": "crustle",
+      "deck_id": "crustle",
+      "sha256": "462a93bf54fd1162e0cc64aac57964a746ce8e35c5efc2b95a6fc953d61379e6",
+      "card_count": 60,
+      "engine_start_ok": true,
+      "legal_decisions": 10
+    },
+    {
+      "id": "mega-lopunny",
+      "deck_id": "mega-lopunny",
+      "sha256": "efeb7b1eed235cce405c24d5d3e7a24955054e48fc09982ddfd5c75f54a62fe0",
+      "card_count": 60,
+      "engine_start_ok": true,
+      "legal_decisions": 10
+    },
+    {
+      "id": "raging-bolt",
+      "deck_id": "raging-bolt",
+      "sha256": "58c3f8b27c3bbe125a91259a4b207e3d9a6ae7d5bc1386d1dfd4d4a2cb96e20f",
+      "card_count": 60,
+      "engine_start_ok": true,
+      "legal_decisions": 10
+    },
+    {
+      "id": "dragapult-framework",
+      "deck_id": "dragapult",
+      "sha256": "c837a1054c7891b69535d2d91d8aeadd1bd120aa2bd6ea608ea425b58e8b5116",
+      "card_count": 60,
+      "engine_start_ok": true,
+      "legal_decisions": 10
+    }
+  ],
+  "mapping_corrections": [
+    {
+      "deck_id": "crustle",
+      "use": "framework c385 (344/345 Crustle, 414 Articuno)",
+      "rejected": "top_lb_01_flg.csv contains 646/647/648 Grimmsnarl, not Crustle"
+    },
+    {
+      "deck_id": "grimmsnarl",
+      "use": "top_lb_01_flg.csv confirmed 646/647/648 Marnie line"
+    },
+    {
+      "deck_id": "raging-bolt",
+      "use": "MIT framework adapter; confirmed 63 Raging Bolt ex and 96 Teal Mask Ogerpon ex"
+    }
+  ],
+  "local_collection_check": {
+    "pilot": "archaludon",
+    "games": 4,
+    "rows": 309,
+    "episode_groups": 4,
+    "data_sha256": "7aed02700ea9f43bea8036b449b71691ad52e5d566e2c9618d2140e9988ba757",
+    "legal_decisions": 346,
+    "raw_data_published": false
+  },
+  "local_training_check": {
+    "device": "cpu",
+    "epochs": 1,
+    "rows": 309,
+    "train_rows": 221,
+    "val_rows": 88,
+    "feature_schema": "actor-public-option-prior-v2",
+    "split": {
+      "strategy": "episode_id_else_entire_source",
+      "groups": 4,
+      "train_groups": 3,
+      "val_groups": 1,
+      "group_fallback_used": true,
+      "assignment_sha256": "e95759e69896336ef511aa37839002dd3e92ce4393c5b4c969b2a4aa1391d077"
+    },
+    "model_published": false,
+    "competitive_validation": false
+  },
+  "official_local_restore_check": {
+    "id": "iono",
+    "fresh_download": true,
+    "card_count": 60,
+    "sha256": "e36d46c5bcafdef8a5d0e6caeb34dd8db09119c62d8fb67c99e89e7eed39f974",
+    "raw_data_published": false
+  },
+  "http_fetch_check": {
+    "real_public_decks": 11,
+    "destination": "fresh temporary directory",
+    "all_sha256_matched": true,
+    "method": "local HTTP server serving the exact Pages assets; remote deployment pending parent"
+  },
+  "archetype_checks": [
+    {
+      "deck_id": "archaludon",
+      "expected_signature_ids": [
+        169,
+        190,
+        666
+      ],
+      "match": true
+    },
+    {
+      "deck_id": "dragapult",
+      "expected_signature_ids": [
+        119,
+        120,
+        121
+      ],
+      "match": true
+    },
+    {
+      "deck_id": "alakazam",
+      "expected_signature_ids": [
+        741,
+        742,
+        743
+      ],
+      "match": true
+    },
+    {
+      "deck_id": "iono",
+      "expected_signature_ids": [
+        265,
+        268,
+        269
+      ],
+      "match": true
+    },
+    {
+      "deck_id": "lucario",
+      "expected_signature_ids": [
+        677,
+        678
+      ],
+      "match": true
+    },
+    {
+      "deck_id": "crustle",
+      "expected_signature_ids": [
+        344,
+        345,
+        414
+      ],
+      "match": true
+    },
+    {
+      "deck_id": "grimmsnarl",
+      "expected_signature_ids": [
+        646,
+        647,
+        648
+      ],
+      "match": true
+    },
+    {
+      "deck_id": "starmie",
+      "expected_signature_ids": [
+        1030,
+        1031,
+        861
+      ],
+      "match": true
+    },
+    {
+      "deck_id": "abomasnow",
+      "expected_signature_ids": [
+        722,
+        723
+      ],
+      "match": true
+    },
+    {
+      "deck_id": "mega-lopunny",
+      "expected_signature_ids": [
+        848,
+        849,
+        66
+      ],
+      "match": true
+    },
+    {
+      "deck_id": "raging-bolt",
+      "expected_signature_ids": [
+        63,
+        96
+      ],
+      "match": true
+    }
+  ]
+}

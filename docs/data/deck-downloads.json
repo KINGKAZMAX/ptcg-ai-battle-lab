@@ -1,0 +1,1339 @@
+{
+  "schema_version": 1,
+  "bundle_type": "exact_60_card_ids_only",
+  "manifest_path": "downloads/decks/manifest.json",
+  "batch_path": "downloads/decks/all-public-decks.json",
+  "items": [
+    {
+      "id": "archaludon",
+      "deck_id": "archaludon",
+      "name": "Archaludon ex / Cinderace",
+      "source_path": "source/project/agent_decks/archaludon_ex_cinderace.csv",
+      "agent_path": "source/project/agent/archaludon_agent.py",
+      "variant": "project_research_configuration",
+      "rights": "Already-public project configuration; retain repository notices.",
+      "access": "public_bundle",
+      "card_count": 60,
+      "sha256": "ab3ec8abdd79d50cea19d6558104fd84ef48bd6e41e4c3ed9efaacaafe39b24a",
+      "ordered_ids_sha256": "ab3ec8abdd79d50cea19d6558104fd84ef48bd6e41e4c3ed9efaacaafe39b24a",
+      "multiset_sha256": "f82ebe107a6eb3261c98c7c9a8506a5857c402734753d45fa898d8b3b29d4240",
+      "csv_path": "downloads/decks/archaludon.csv",
+      "bundle_path": "downloads/decks/all-public-decks.json",
+      "composition": [
+        {
+          "id": 8,
+          "count": 12
+        },
+        {
+          "id": 57,
+          "count": 1
+        },
+        {
+          "id": 169,
+          "count": 4
+        },
+        {
+          "id": 190,
+          "count": 4
+        },
+        {
+          "id": 666,
+          "count": 4
+        },
+        {
+          "id": 1097,
+          "count": 3
+        },
+        {
+          "id": 1121,
+          "count": 4
+        },
+        {
+          "id": 1122,
+          "count": 4
+        },
+        {
+          "id": 1147,
+          "count": 3
+        },
+        {
+          "id": 1152,
+          "count": 4
+        },
+        {
+          "id": 1159,
+          "count": 1
+        },
+        {
+          "id": 1182,
+          "count": 4
+        },
+        {
+          "id": 1185,
+          "count": 4
+        },
+        {
+          "id": 1227,
+          "count": 4
+        },
+        {
+          "id": 1244,
+          "count": 4
+        }
+      ],
+      "validation": "exact_60_integer_ids_and_sha256; engine legality requires local SDK",
+      "cli": {
+        "export": "python tools/decks.py export --deck archaludon --out data/local/decks",
+        "fetch": "python tools/decks.py fetch --deck archaludon --out data/local/decks",
+        "smoke": "python tools/decks.py smoke --deck-file data/local/decks/archaludon.csv --sdk source/project/data/sim/sample_submission --pilot archaludon",
+        "collect": "python tools/decks.py collect --deck-file data/local/decks/archaludon.csv --sdk source/project/data/sim/sample_submission --games 4 --steps 200 --out data/local/curriculum/archaludon.jsonl --pilot archaludon",
+        "train": "python tools/decks.py train --data data/local/curriculum/archaludon.jsonl --out data/local/models/archaludon --epochs 3"
+      },
+      "notes": [
+        "Full 60-card ordered configuration, not a single cover card.",
+        "Framework adapter and local research variants are separate; a deck list does not include a private pilot.",
+        "Collection is a plumbing check, not competitive RL; legal-random examples teach a random policy unless a suitable pilot is explicitly selected."
+      ]
+    },
+    {
+      "id": "dragapult",
+      "deck_id": "dragapult",
+      "name": "Dragapult ex local research variant",
+      "source_path": "source/project/agent_decks/real_dragapult_ex.csv",
+      "agent_path": null,
+      "variant": "project_research_configuration",
+      "rights": "Already-public project configuration; retain repository notices.",
+      "access": "public_bundle",
+      "card_count": 60,
+      "sha256": "a6a01e62ce073e1b46e658772aeff0e71a8aa68c2dccfbfa934b7fe934d94529",
+      "ordered_ids_sha256": "a6a01e62ce073e1b46e658772aeff0e71a8aa68c2dccfbfa934b7fe934d94529",
+      "multiset_sha256": "a6a01e62ce073e1b46e658772aeff0e71a8aa68c2dccfbfa934b7fe934d94529",
+      "csv_path": "downloads/decks/dragapult.csv",
+      "bundle_path": "downloads/decks/all-public-decks.json",
+      "composition": [
+        {
+          "id": 2,
+          "count": 3
+        },
+        {
+          "id": 5,
+          "count": 3
+        },
+        {
+          "id": 7,
+          "count": 2
+        },
+        {
+          "id": 31,
+          "count": 1
+        },
+        {
+          "id": 45,
+          "count": 1
+        },
+        {
+          "id": 112,
+          "count": 2
+        },
+        {
+          "id": 119,
+          "count": 4
+        },
+        {
+          "id": 120,
+          "count": 4
+        },
+        {
+          "id": 121,
+          "count": 2
+        },
+        {
+          "id": 140,
+          "count": 1
+        },
+        {
+          "id": 235,
+          "count": 1
+        },
+        {
+          "id": 272,
+          "count": 1
+        },
+        {
+          "id": 324,
+          "count": 2
+        },
+        {
+          "id": 325,
+          "count": 1
+        },
+        {
+          "id": 326,
+          "count": 2
+        },
+        {
+          "id": 1071,
+          "count": 1
+        },
+        {
+          "id": 1079,
+          "count": 2
+        },
+        {
+          "id": 1080,
+          "count": 1
+        },
+        {
+          "id": 1086,
+          "count": 4
+        },
+        {
+          "id": 1097,
+          "count": 2
+        },
+        {
+          "id": 1121,
+          "count": 4
+        },
+        {
+          "id": 1152,
+          "count": 3
+        },
+        {
+          "id": 1182,
+          "count": 3
+        },
+        {
+          "id": 1198,
+          "count": 2
+        },
+        {
+          "id": 1213,
+          "count": 1
+        },
+        {
+          "id": 1227,
+          "count": 4
+        },
+        {
+          "id": 1231,
+          "count": 1
+        },
+        {
+          "id": 1250,
+          "count": 1
+        },
+        {
+          "id": 1256,
+          "count": 1
+        }
+      ],
+      "validation": "exact_60_integer_ids_and_sha256; engine legality requires local SDK",
+      "cli": {
+        "export": "python tools/decks.py export --deck dragapult --out data/local/decks",
+        "fetch": "python tools/decks.py fetch --deck dragapult --out data/local/decks",
+        "smoke": "python tools/decks.py smoke --deck-file data/local/decks/dragapult.csv --sdk source/project/data/sim/sample_submission --pilot legal-random",
+        "collect": "python tools/decks.py collect --deck-file data/local/decks/dragapult.csv --sdk source/project/data/sim/sample_submission --games 4 --steps 200 --out data/local/curriculum/dragapult.jsonl --pilot legal-random",
+        "train": "python tools/decks.py train --data data/local/curriculum/dragapult.jsonl --out data/local/models/dragapult --epochs 3"
+      },
+      "notes": [
+        "Full 60-card ordered configuration, not a single cover card.",
+        "Framework adapter and local research variants are separate; a deck list does not include a private pilot.",
+        "Collection is a plumbing check, not competitive RL; legal-random examples teach a random policy unless a suitable pilot is explicitly selected."
+      ]
+    },
+    {
+      "id": "alakazam",
+      "deck_id": "alakazam",
+      "name": "Alakazam historical best5 configuration",
+      "source_path": "source/project/agent_decks/ryotasueyoshi_alakazam_best5.csv",
+      "agent_path": "source/project/agent/alakazam_agent.py",
+      "variant": "project_research_configuration",
+      "rights": "Already-public project configuration; retain repository notices.",
+      "access": "public_bundle",
+      "card_count": 60,
+      "sha256": "7b413177e5077777f2178143839c0155b03b92bbc8b3a6607621a7d43f351141",
+      "ordered_ids_sha256": "7b413177e5077777f2178143839c0155b03b92bbc8b3a6607621a7d43f351141",
+      "multiset_sha256": "166390c7da5670aa5f12bcb8adc67c6bd69ee0f5d21a772f4fce2dc217f399b1",
+      "csv_path": "downloads/decks/alakazam.csv",
+      "bundle_path": "downloads/decks/all-public-decks.json",
+      "composition": [
+        {
+          "id": 5,
+          "count": 2
+        },
+        {
+          "id": 13,
+          "count": 1
+        },
+        {
+          "id": 19,
+          "count": 4
+        },
+        {
+          "id": 66,
+          "count": 2
+        },
+        {
+          "id": 140,
+          "count": 1
+        },
+        {
+          "id": 142,
+          "count": 1
+        },
+        {
+          "id": 305,
+          "count": 3
+        },
+        {
+          "id": 343,
+          "count": 1
+        },
+        {
+          "id": 741,
+          "count": 4
+        },
+        {
+          "id": 742,
+          "count": 4
+        },
+        {
+          "id": 743,
+          "count": 3
+        },
+        {
+          "id": 858,
+          "count": 1
+        },
+        {
+          "id": 1079,
+          "count": 3
+        },
+        {
+          "id": 1081,
+          "count": 3
+        },
+        {
+          "id": 1086,
+          "count": 4
+        },
+        {
+          "id": 1097,
+          "count": 1
+        },
+        {
+          "id": 1129,
+          "count": 1
+        },
+        {
+          "id": 1152,
+          "count": 4
+        },
+        {
+          "id": 1156,
+          "count": 3
+        },
+        {
+          "id": 1182,
+          "count": 2
+        },
+        {
+          "id": 1225,
+          "count": 4
+        },
+        {
+          "id": 1231,
+          "count": 4
+        },
+        {
+          "id": 1264,
+          "count": 4
+        }
+      ],
+      "validation": "exact_60_integer_ids_and_sha256; engine legality requires local SDK",
+      "cli": {
+        "export": "python tools/decks.py export --deck alakazam --out data/local/decks",
+        "fetch": "python tools/decks.py fetch --deck alakazam --out data/local/decks",
+        "smoke": "python tools/decks.py smoke --deck-file data/local/decks/alakazam.csv --sdk source/project/data/sim/sample_submission --pilot legal-random",
+        "collect": "python tools/decks.py collect --deck-file data/local/decks/alakazam.csv --sdk source/project/data/sim/sample_submission --games 4 --steps 200 --out data/local/curriculum/alakazam.jsonl --pilot legal-random",
+        "train": "python tools/decks.py train --data data/local/curriculum/alakazam.jsonl --out data/local/models/alakazam --epochs 3"
+      },
+      "notes": [
+        "Full 60-card ordered configuration, not a single cover card.",
+        "Framework adapter and local research variants are separate; a deck list does not include a private pilot.",
+        "Collection is a plumbing check, not competitive RL; legal-random examples teach a random policy unless a suitable pilot is explicitly selected."
+      ]
+    },
+    {
+      "id": "lucario",
+      "deck_id": "lucario",
+      "name": "Mega Lucario ex local research variant",
+      "source_path": "source/project/agent_decks/real_mega_lucario_ex.csv",
+      "agent_path": "source/project/agent/lucario_policy.py",
+      "variant": "project_research_configuration",
+      "rights": "Already-public project configuration; retain repository notices.",
+      "access": "public_bundle",
+      "card_count": 60,
+      "sha256": "9c7e86786a8ec0cff272283cdcf733a859f3a4ef4d26923b009ad652936ddcd4",
+      "ordered_ids_sha256": "9c7e86786a8ec0cff272283cdcf733a859f3a4ef4d26923b009ad652936ddcd4",
+      "multiset_sha256": "9c7e86786a8ec0cff272283cdcf733a859f3a4ef4d26923b009ad652936ddcd4",
+      "csv_path": "downloads/decks/lucario.csv",
+      "bundle_path": "downloads/decks/all-public-decks.json",
+      "composition": [
+        {
+          "id": 6,
+          "count": 14
+        },
+        {
+          "id": 673,
+          "count": 2
+        },
+        {
+          "id": 674,
+          "count": 2
+        },
+        {
+          "id": 675,
+          "count": 2
+        },
+        {
+          "id": 676,
+          "count": 3
+        },
+        {
+          "id": 677,
+          "count": 4
+        },
+        {
+          "id": 678,
+          "count": 4
+        },
+        {
+          "id": 1102,
+          "count": 4
+        },
+        {
+          "id": 1123,
+          "count": 2
+        },
+        {
+          "id": 1141,
+          "count": 4
+        },
+        {
+          "id": 1142,
+          "count": 4
+        },
+        {
+          "id": 1152,
+          "count": 2
+        },
+        {
+          "id": 1159,
+          "count": 1
+        },
+        {
+          "id": 1182,
+          "count": 3
+        },
+        {
+          "id": 1192,
+          "count": 4
+        },
+        {
+          "id": 1227,
+          "count": 4
+        },
+        {
+          "id": 1252,
+          "count": 1
+        }
+      ],
+      "validation": "exact_60_integer_ids_and_sha256; engine legality requires local SDK",
+      "cli": {
+        "export": "python tools/decks.py export --deck lucario --out data/local/decks",
+        "fetch": "python tools/decks.py fetch --deck lucario --out data/local/decks",
+        "smoke": "python tools/decks.py smoke --deck-file data/local/decks/lucario.csv --sdk source/project/data/sim/sample_submission --pilot legal-random",
+        "collect": "python tools/decks.py collect --deck-file data/local/decks/lucario.csv --sdk source/project/data/sim/sample_submission --games 4 --steps 200 --out data/local/curriculum/lucario.jsonl --pilot legal-random",
+        "train": "python tools/decks.py train --data data/local/curriculum/lucario.jsonl --out data/local/models/lucario --epochs 3"
+      },
+      "notes": [
+        "Full 60-card ordered configuration, not a single cover card.",
+        "Framework adapter and local research variants are separate; a deck list does not include a private pilot.",
+        "Collection is a plumbing check, not competitive RL; legal-random examples teach a random policy unless a suitable pilot is explicitly selected."
+      ]
+    },
+    {
+      "id": "grimmsnarl",
+      "deck_id": "grimmsnarl",
+      "name": "Marnie's Grimmsnarl ex historical flg configuration",
+      "source_path": "source/project/agent_decks/top_lb_01_flg.csv",
+      "agent_path": null,
+      "variant": "project_research_configuration",
+      "rights": "Already-public project configuration; retain repository notices.",
+      "access": "public_bundle",
+      "card_count": 60,
+      "sha256": "14a6fc50f0396593d8fd618678f89f196dfcceebcb62f6dc91b7a09d533dc469",
+      "ordered_ids_sha256": "14a6fc50f0396593d8fd618678f89f196dfcceebcb62f6dc91b7a09d533dc469",
+      "multiset_sha256": "fbf09e954de192beebd2ee538c2f870cacb44e8112dc741adc97920b0f297585",
+      "csv_path": "downloads/decks/grimmsnarl.csv",
+      "bundle_path": "downloads/decks/all-public-decks.json",
+      "composition": [
+        {
+          "id": 7,
+          "count": 10
+        },
+        {
+          "id": 104,
+          "count": 2
+        },
+        {
+          "id": 112,
+          "count": 4
+        },
+        {
+          "id": 646,
+          "count": 4
+        },
+        {
+          "id": 647,
+          "count": 3
+        },
+        {
+          "id": 648,
+          "count": 3
+        },
+        {
+          "id": 860,
+          "count": 2
+        },
+        {
+          "id": 1079,
+          "count": 3
+        },
+        {
+          "id": 1080,
+          "count": 1
+        },
+        {
+          "id": 1086,
+          "count": 4
+        },
+        {
+          "id": 1097,
+          "count": 3
+        },
+        {
+          "id": 1122,
+          "count": 1
+        },
+        {
+          "id": 1152,
+          "count": 4
+        },
+        {
+          "id": 1161,
+          "count": 2
+        },
+        {
+          "id": 1182,
+          "count": 2
+        },
+        {
+          "id": 1219,
+          "count": 4
+        },
+        {
+          "id": 1227,
+          "count": 4
+        },
+        {
+          "id": 1259,
+          "count": 4
+        }
+      ],
+      "validation": "exact_60_integer_ids_and_sha256; engine legality requires local SDK",
+      "cli": {
+        "export": "python tools/decks.py export --deck grimmsnarl --out data/local/decks",
+        "fetch": "python tools/decks.py fetch --deck grimmsnarl --out data/local/decks",
+        "smoke": "python tools/decks.py smoke --deck-file data/local/decks/grimmsnarl.csv --sdk source/project/data/sim/sample_submission --pilot legal-random",
+        "collect": "python tools/decks.py collect --deck-file data/local/decks/grimmsnarl.csv --sdk source/project/data/sim/sample_submission --games 4 --steps 200 --out data/local/curriculum/grimmsnarl.jsonl --pilot legal-random",
+        "train": "python tools/decks.py train --data data/local/curriculum/grimmsnarl.jsonl --out data/local/models/grimmsnarl --epochs 3"
+      },
+      "notes": [
+        "Full 60-card ordered configuration, not a single cover card.",
+        "Framework adapter and local research variants are separate; a deck list does not include a private pilot.",
+        "Collection is a plumbing check, not competitive RL; legal-random examples teach a random policy unless a suitable pilot is explicitly selected."
+      ]
+    },
+    {
+      "id": "starmie",
+      "deck_id": "starmie",
+      "name": "Mega Starmie ex / Mega Froslass ex",
+      "source_path": "source/project/agent_decks/starmie_froslass_ashleysandlin.csv",
+      "agent_path": "source/project/agent/starmie_agent.py",
+      "variant": "project_research_configuration",
+      "rights": "Already-public project configuration; retain repository notices.",
+      "access": "public_bundle",
+      "card_count": 60,
+      "sha256": "77024e449190fe285a16a61c2c20c2f490aef05862c24464f838cab0ac0b8995",
+      "ordered_ids_sha256": "77024e449190fe285a16a61c2c20c2f490aef05862c24464f838cab0ac0b8995",
+      "multiset_sha256": "66ecf274503908b99f687dff343655a91b709a4bdf76021b9aedcb6ac84f30db",
+      "csv_path": "downloads/decks/starmie.csv",
+      "bundle_path": "downloads/decks/all-public-decks.json",
+      "composition": [
+        {
+          "id": 3,
+          "count": 9
+        },
+        {
+          "id": 11,
+          "count": 1
+        },
+        {
+          "id": 12,
+          "count": 1
+        },
+        {
+          "id": 17,
+          "count": 1
+        },
+        {
+          "id": 860,
+          "count": 4
+        },
+        {
+          "id": 861,
+          "count": 3
+        },
+        {
+          "id": 1030,
+          "count": 4
+        },
+        {
+          "id": 1031,
+          "count": 3
+        },
+        {
+          "id": 1086,
+          "count": 4
+        },
+        {
+          "id": 1097,
+          "count": 1
+        },
+        {
+          "id": 1119,
+          "count": 4
+        },
+        {
+          "id": 1122,
+          "count": 3
+        },
+        {
+          "id": 1123,
+          "count": 2
+        },
+        {
+          "id": 1145,
+          "count": 2
+        },
+        {
+          "id": 1182,
+          "count": 2
+        },
+        {
+          "id": 1189,
+          "count": 4
+        },
+        {
+          "id": 1211,
+          "count": 1
+        },
+        {
+          "id": 1225,
+          "count": 2
+        },
+        {
+          "id": 1227,
+          "count": 4
+        },
+        {
+          "id": 1229,
+          "count": 3
+        },
+        {
+          "id": 1252,
+          "count": 2
+        }
+      ],
+      "validation": "exact_60_integer_ids_and_sha256; engine legality requires local SDK",
+      "cli": {
+        "export": "python tools/decks.py export --deck starmie --out data/local/decks",
+        "fetch": "python tools/decks.py fetch --deck starmie --out data/local/decks",
+        "smoke": "python tools/decks.py smoke --deck-file data/local/decks/starmie.csv --sdk source/project/data/sim/sample_submission --pilot legal-random",
+        "collect": "python tools/decks.py collect --deck-file data/local/decks/starmie.csv --sdk source/project/data/sim/sample_submission --games 4 --steps 200 --out data/local/curriculum/starmie.jsonl --pilot legal-random",
+        "train": "python tools/decks.py train --data data/local/curriculum/starmie.jsonl --out data/local/models/starmie --epochs 3"
+      },
+      "notes": [
+        "Full 60-card ordered configuration, not a single cover card.",
+        "Framework adapter and local research variants are separate; a deck list does not include a private pilot.",
+        "Collection is a plumbing check, not competitive RL; legal-random examples teach a random policy unless a suitable pilot is explicitly selected."
+      ]
+    },
+    {
+      "id": "abomasnow",
+      "deck_id": "abomasnow",
+      "name": "Mega Abomasnow ex local research variant",
+      "source_path": "source/project/agent_decks/real_mega_abomasnow_ex.csv",
+      "agent_path": null,
+      "variant": "project_research_configuration",
+      "rights": "Already-public project configuration; retain repository notices.",
+      "access": "public_bundle",
+      "card_count": 60,
+      "sha256": "66e37caa6c0cc6eae69749c927f2bf717d4eeec3e8b003de113ffe131ee9ebc2",
+      "ordered_ids_sha256": "66e37caa6c0cc6eae69749c927f2bf717d4eeec3e8b003de113ffe131ee9ebc2",
+      "multiset_sha256": "66e37caa6c0cc6eae69749c927f2bf717d4eeec3e8b003de113ffe131ee9ebc2",
+      "csv_path": "downloads/decks/abomasnow.csv",
+      "bundle_path": "downloads/decks/all-public-decks.json",
+      "composition": [
+        {
+          "id": 3,
+          "count": 35
+        },
+        {
+          "id": 721,
+          "count": 2
+        },
+        {
+          "id": 722,
+          "count": 4
+        },
+        {
+          "id": 723,
+          "count": 4
+        },
+        {
+          "id": 1145,
+          "count": 4
+        },
+        {
+          "id": 1158,
+          "count": 1
+        },
+        {
+          "id": 1205,
+          "count": 2
+        },
+        {
+          "id": 1227,
+          "count": 4
+        },
+        {
+          "id": 1235,
+          "count": 4
+        }
+      ],
+      "validation": "exact_60_integer_ids_and_sha256; engine legality requires local SDK",
+      "cli": {
+        "export": "python tools/decks.py export --deck abomasnow --out data/local/decks",
+        "fetch": "python tools/decks.py fetch --deck abomasnow --out data/local/decks",
+        "smoke": "python tools/decks.py smoke --deck-file data/local/decks/abomasnow.csv --sdk source/project/data/sim/sample_submission --pilot legal-random",
+        "collect": "python tools/decks.py collect --deck-file data/local/decks/abomasnow.csv --sdk source/project/data/sim/sample_submission --games 4 --steps 200 --out data/local/curriculum/abomasnow.jsonl --pilot legal-random",
+        "train": "python tools/decks.py train --data data/local/curriculum/abomasnow.jsonl --out data/local/models/abomasnow --epochs 3"
+      },
+      "notes": [
+        "Full 60-card ordered configuration, not a single cover card.",
+        "Framework adapter and local research variants are separate; a deck list does not include a private pilot.",
+        "Collection is a plumbing check, not competitive RL; legal-random examples teach a random policy unless a suitable pilot is explicitly selected."
+      ]
+    },
+    {
+      "id": "crustle",
+      "deck_id": "crustle",
+      "name": "Crustle / Articuno framework c385",
+      "source_path": "source/ptcg-team-framework/src/ptcg_team_framework/adapters/c385.py",
+      "agent_path": "source/ptcg-team-framework/src/ptcg_team_framework/adapters/c385.py",
+      "variant": "framework_adapter",
+      "rights": "MIT framework deck configuration.",
+      "access": "public_bundle",
+      "card_count": 60,
+      "sha256": "462a93bf54fd1162e0cc64aac57964a746ce8e35c5efc2b95a6fc953d61379e6",
+      "ordered_ids_sha256": "462a93bf54fd1162e0cc64aac57964a746ce8e35c5efc2b95a6fc953d61379e6",
+      "multiset_sha256": "462a93bf54fd1162e0cc64aac57964a746ce8e35c5efc2b95a6fc953d61379e6",
+      "csv_path": "downloads/decks/crustle.csv",
+      "bundle_path": "downloads/decks/all-public-decks.json",
+      "composition": [
+        {
+          "id": 1,
+          "count": 3
+        },
+        {
+          "id": 3,
+          "count": 1
+        },
+        {
+          "id": 6,
+          "count": 1
+        },
+        {
+          "id": 7,
+          "count": 3
+        },
+        {
+          "id": 16,
+          "count": 4
+        },
+        {
+          "id": 18,
+          "count": 2
+        },
+        {
+          "id": 112,
+          "count": 4
+        },
+        {
+          "id": 117,
+          "count": 2
+        },
+        {
+          "id": 344,
+          "count": 4
+        },
+        {
+          "id": 345,
+          "count": 4
+        },
+        {
+          "id": 414,
+          "count": 2
+        },
+        {
+          "id": 1086,
+          "count": 4
+        },
+        {
+          "id": 1120,
+          "count": 1
+        },
+        {
+          "id": 1147,
+          "count": 4
+        },
+        {
+          "id": 1152,
+          "count": 4
+        },
+        {
+          "id": 1159,
+          "count": 1
+        },
+        {
+          "id": 1198,
+          "count": 4
+        },
+        {
+          "id": 1210,
+          "count": 4
+        },
+        {
+          "id": 1227,
+          "count": 4
+        },
+        {
+          "id": 1236,
+          "count": 4
+        }
+      ],
+      "validation": "exact_60_integer_ids_and_sha256; engine legality requires local SDK",
+      "cli": {
+        "export": "python tools/decks.py export --deck crustle --out data/local/decks",
+        "fetch": "python tools/decks.py fetch --deck crustle --out data/local/decks",
+        "smoke": "python tools/decks.py smoke --deck-file data/local/decks/crustle.csv --sdk source/project/data/sim/sample_submission --pilot legal-random",
+        "collect": "python tools/decks.py collect --deck-file data/local/decks/crustle.csv --sdk source/project/data/sim/sample_submission --games 4 --steps 200 --out data/local/curriculum/crustle.jsonl --pilot legal-random",
+        "train": "python tools/decks.py train --data data/local/curriculum/crustle.jsonl --out data/local/models/crustle --epochs 3"
+      },
+      "notes": [
+        "Full 60-card ordered configuration, not a single cover card.",
+        "Framework adapter and local research variants are separate; a deck list does not include a private pilot.",
+        "Collection is a plumbing check, not competitive RL; legal-random examples teach a random policy unless a suitable pilot is explicitly selected."
+      ]
+    },
+    {
+      "id": "mega-lopunny",
+      "deck_id": "mega-lopunny",
+      "name": "Mega Lopunny / Dudunsparce framework",
+      "source_path": "source/ptcg-team-framework/src/ptcg_team_framework/adapters/mega_lopunny.py",
+      "agent_path": "source/ptcg-team-framework/src/ptcg_team_framework/adapters/mega_lopunny.py",
+      "variant": "framework_adapter",
+      "rights": "MIT framework deck configuration.",
+      "access": "public_bundle",
+      "card_count": 60,
+      "sha256": "efeb7b1eed235cce405c24d5d3e7a24955054e48fc09982ddfd5c75f54a62fe0",
+      "ordered_ids_sha256": "efeb7b1eed235cce405c24d5d3e7a24955054e48fc09982ddfd5c75f54a62fe0",
+      "multiset_sha256": "ae8f420757b8f9e143c7b9b5357cf8aafd675e49bf383910adc26aed1d075a08",
+      "csv_path": "downloads/decks/mega-lopunny.csv",
+      "bundle_path": "downloads/decks/all-public-decks.json",
+      "composition": [
+        {
+          "id": 11,
+          "count": 4
+        },
+        {
+          "id": 13,
+          "count": 1
+        },
+        {
+          "id": 14,
+          "count": 3
+        },
+        {
+          "id": 66,
+          "count": 4
+        },
+        {
+          "id": 174,
+          "count": 1
+        },
+        {
+          "id": 305,
+          "count": 4
+        },
+        {
+          "id": 848,
+          "count": 4
+        },
+        {
+          "id": 849,
+          "count": 3
+        },
+        {
+          "id": 1086,
+          "count": 4
+        },
+        {
+          "id": 1121,
+          "count": 4
+        },
+        {
+          "id": 1122,
+          "count": 4
+        },
+        {
+          "id": 1152,
+          "count": 4
+        },
+        {
+          "id": 1174,
+          "count": 4
+        },
+        {
+          "id": 1182,
+          "count": 4
+        },
+        {
+          "id": 1225,
+          "count": 4
+        },
+        {
+          "id": 1227,
+          "count": 4
+        },
+        {
+          "id": 1229,
+          "count": 4
+        }
+      ],
+      "validation": "exact_60_integer_ids_and_sha256; engine legality requires local SDK",
+      "cli": {
+        "export": "python tools/decks.py export --deck mega-lopunny --out data/local/decks",
+        "fetch": "python tools/decks.py fetch --deck mega-lopunny --out data/local/decks",
+        "smoke": "python tools/decks.py smoke --deck-file data/local/decks/mega-lopunny.csv --sdk source/project/data/sim/sample_submission --pilot legal-random",
+        "collect": "python tools/decks.py collect --deck-file data/local/decks/mega-lopunny.csv --sdk source/project/data/sim/sample_submission --games 4 --steps 200 --out data/local/curriculum/mega-lopunny.jsonl --pilot legal-random",
+        "train": "python tools/decks.py train --data data/local/curriculum/mega-lopunny.jsonl --out data/local/models/mega-lopunny --epochs 3"
+      },
+      "notes": [
+        "Full 60-card ordered configuration, not a single cover card.",
+        "Framework adapter and local research variants are separate; a deck list does not include a private pilot.",
+        "Collection is a plumbing check, not competitive RL; legal-random examples teach a random policy unless a suitable pilot is explicitly selected."
+      ]
+    },
+    {
+      "id": "raging-bolt",
+      "deck_id": "raging-bolt",
+      "name": "Raging Bolt / Ogerpon framework",
+      "source_path": "source/ptcg-team-framework/src/ptcg_team_framework/adapters/raging_bolt.py",
+      "agent_path": "source/ptcg-team-framework/src/ptcg_team_framework/adapters/raging_bolt.py",
+      "variant": "framework_adapter",
+      "rights": "MIT framework deck configuration.",
+      "access": "public_bundle",
+      "card_count": 60,
+      "sha256": "58c3f8b27c3bbe125a91259a4b207e3d9a6ae7d5bc1386d1dfd4d4a2cb96e20f",
+      "ordered_ids_sha256": "58c3f8b27c3bbe125a91259a4b207e3d9a6ae7d5bc1386d1dfd4d4a2cb96e20f",
+      "multiset_sha256": "8bf8cae3bb54050674aa5631029790646490e6d91376a187403c278b2a755aa1",
+      "csv_path": "downloads/decks/raging-bolt.csv",
+      "bundle_path": "downloads/decks/all-public-decks.json",
+      "composition": [
+        {
+          "id": 1,
+          "count": 3
+        },
+        {
+          "id": 2,
+          "count": 4
+        },
+        {
+          "id": 4,
+          "count": 4
+        },
+        {
+          "id": 6,
+          "count": 3
+        },
+        {
+          "id": 44,
+          "count": 1
+        },
+        {
+          "id": 63,
+          "count": 4
+        },
+        {
+          "id": 96,
+          "count": 3
+        },
+        {
+          "id": 99,
+          "count": 1
+        },
+        {
+          "id": 140,
+          "count": 1
+        },
+        {
+          "id": 171,
+          "count": 1
+        },
+        {
+          "id": 184,
+          "count": 1
+        },
+        {
+          "id": 1088,
+          "count": 1
+        },
+        {
+          "id": 1094,
+          "count": 3
+        },
+        {
+          "id": 1097,
+          "count": 1
+        },
+        {
+          "id": 1116,
+          "count": 3
+        },
+        {
+          "id": 1118,
+          "count": 2
+        },
+        {
+          "id": 1119,
+          "count": 4
+        },
+        {
+          "id": 1121,
+          "count": 4
+        },
+        {
+          "id": 1123,
+          "count": 2
+        },
+        {
+          "id": 1127,
+          "count": 2
+        },
+        {
+          "id": 1182,
+          "count": 2
+        },
+        {
+          "id": 1198,
+          "count": 4
+        },
+        {
+          "id": 1227,
+          "count": 4
+        },
+        {
+          "id": 1250,
+          "count": 2
+        }
+      ],
+      "validation": "exact_60_integer_ids_and_sha256; engine legality requires local SDK",
+      "cli": {
+        "export": "python tools/decks.py export --deck raging-bolt --out data/local/decks",
+        "fetch": "python tools/decks.py fetch --deck raging-bolt --out data/local/decks",
+        "smoke": "python tools/decks.py smoke --deck-file data/local/decks/raging-bolt.csv --sdk source/project/data/sim/sample_submission --pilot legal-random",
+        "collect": "python tools/decks.py collect --deck-file data/local/decks/raging-bolt.csv --sdk source/project/data/sim/sample_submission --games 4 --steps 200 --out data/local/curriculum/raging-bolt.jsonl --pilot legal-random",
+        "train": "python tools/decks.py train --data data/local/curriculum/raging-bolt.jsonl --out data/local/models/raging-bolt --epochs 3"
+      },
+      "notes": [
+        "Full 60-card ordered configuration, not a single cover card.",
+        "Framework adapter and local research variants are separate; a deck list does not include a private pilot.",
+        "Collection is a plumbing check, not competitive RL; legal-random examples teach a random policy unless a suitable pilot is explicitly selected."
+      ]
+    },
+    {
+      "id": "dragapult-framework",
+      "deck_id": "dragapult",
+      "name": "Dragapult framework adapter",
+      "source_path": "source/ptcg-team-framework/src/ptcg_team_framework/adapters/dragapult.py",
+      "agent_path": "source/ptcg-team-framework/src/ptcg_team_framework/adapters/dragapult.py",
+      "variant": "framework_adapter",
+      "rights": "MIT framework deck configuration.",
+      "access": "public_bundle",
+      "card_count": 60,
+      "sha256": "c837a1054c7891b69535d2d91d8aeadd1bd120aa2bd6ea608ea425b58e8b5116",
+      "ordered_ids_sha256": "c837a1054c7891b69535d2d91d8aeadd1bd120aa2bd6ea608ea425b58e8b5116",
+      "multiset_sha256": "88d9c72ca151a8bce77caaf4a0cd608c260e7439e55f9e3bdd9b17e7b13aa613",
+      "csv_path": "downloads/decks/dragapult-framework.csv",
+      "bundle_path": "downloads/decks/all-public-decks.json",
+      "composition": [
+        {
+          "id": 2,
+          "count": 4
+        },
+        {
+          "id": 5,
+          "count": 4
+        },
+        {
+          "id": 7,
+          "count": 2
+        },
+        {
+          "id": 66,
+          "count": 1
+        },
+        {
+          "id": 112,
+          "count": 2
+        },
+        {
+          "id": 119,
+          "count": 4
+        },
+        {
+          "id": 120,
+          "count": 4
+        },
+        {
+          "id": 121,
+          "count": 3
+        },
+        {
+          "id": 140,
+          "count": 1
+        },
+        {
+          "id": 235,
+          "count": 1
+        },
+        {
+          "id": 305,
+          "count": 1
+        },
+        {
+          "id": 1071,
+          "count": 1
+        },
+        {
+          "id": 1080,
+          "count": 1
+        },
+        {
+          "id": 1086,
+          "count": 4
+        },
+        {
+          "id": 1097,
+          "count": 3
+        },
+        {
+          "id": 1120,
+          "count": 4
+        },
+        {
+          "id": 1121,
+          "count": 4
+        },
+        {
+          "id": 1152,
+          "count": 4
+        },
+        {
+          "id": 1182,
+          "count": 3
+        },
+        {
+          "id": 1198,
+          "count": 2
+        },
+        {
+          "id": 1227,
+          "count": 4
+        },
+        {
+          "id": 1240,
+          "count": 1
+        },
+        {
+          "id": 1260,
+          "count": 2
+        }
+      ],
+      "validation": "exact_60_integer_ids_and_sha256; engine legality requires local SDK",
+      "cli": {
+        "export": "python tools/decks.py export --deck dragapult-framework --out data/local/decks",
+        "fetch": "python tools/decks.py fetch --deck dragapult-framework --out data/local/decks",
+        "smoke": "python tools/decks.py smoke --deck-file data/local/decks/dragapult-framework.csv --sdk source/project/data/sim/sample_submission --pilot legal-random",
+        "collect": "python tools/decks.py collect --deck-file data/local/decks/dragapult-framework.csv --sdk source/project/data/sim/sample_submission --games 4 --steps 200 --out data/local/curriculum/dragapult-framework.jsonl --pilot legal-random",
+        "train": "python tools/decks.py train --data data/local/curriculum/dragapult-framework.jsonl --out data/local/models/dragapult-framework --epochs 3"
+      },
+      "notes": [
+        "Full 60-card ordered configuration, not a single cover card.",
+        "Framework adapter and local research variants are separate; a deck list does not include a private pilot.",
+        "Collection is a plumbing check, not competitive RL; legal-random examples teach a random policy unless a suitable pilot is explicitly selected."
+      ]
+    },
+    {
+      "id": "iono",
+      "deck_id": "iono",
+      "name": "kiyotah/iono-deck",
+      "access": "official_local",
+      "variant": "official_original",
+      "card_count": 60,
+      "sha256": "e36d46c5bcafdef8a5d0e6caeb34dd8db09119c62d8fb67c99e89e7eed39f974",
+      "csv_path": null,
+      "bundle_path": null,
+      "source_path": null,
+      "agent_path": null,
+      "source_url": "https://www.kaggle.com/datasets/kiyotah/iono-deck",
+      "dataset": "kiyotah/iono-deck",
+      "target": "source/project/agent_decks/real_iono.csv",
+      "rights": "Official access and competition-use terms; not mirrored.",
+      "cli": {
+        "export": null,
+        "fetch": "python tools/decks.py restore --deck iono --out data/local/decks --rules-accepted",
+        "smoke": "python tools/decks.py smoke --deck-file data/local/decks/iono.csv --sdk source/project/data/sim/sample_submission --pilot legal-random",
+        "collect": "python tools/decks.py collect --deck-file data/local/decks/iono.csv --sdk source/project/data/sim/sample_submission --games 4 --steps 200 --out data/local/curriculum/iono.jsonl --pilot legal-random",
+        "train": "python tools/decks.py train --data data/local/curriculum/iono.jsonl --out data/local/models/iono --epochs 3"
+      },
+      "notes": [
+        "Full 60-card ordered configuration, not a single cover card.",
+        "Framework adapter and local research variants are separate; a deck list does not include a private pilot.",
+        "Collection is a plumbing check, not competitive RL; legal-random examples teach a random policy unless a suitable pilot is explicitly selected."
+      ]
+    },
+    {
+      "id": "dragapult-official",
+      "deck_id": "dragapult",
+      "name": "kiyotah/dragapult-ex-deck",
+      "access": "official_local",
+      "variant": "official_original",
+      "card_count": 60,
+      "sha256": "30c8c7365c75f38fd6e7e1d8543c42ce7055ed6fd1c6e9eb244e44484b78e724",
+      "csv_path": null,
+      "bundle_path": null,
+      "source_path": null,
+      "agent_path": null,
+      "source_url": "https://www.kaggle.com/datasets/kiyotah/dragapult-ex-deck",
+      "dataset": "kiyotah/dragapult-ex-deck",
+      "target": "source/project/agent_decks/dragapult_ex_sample.csv",
+      "rights": "Official access and competition-use terms; not mirrored.",
+      "cli": {
+        "export": null,
+        "fetch": "python tools/decks.py restore --deck dragapult-official --out data/local/decks --rules-accepted",
+        "smoke": "python tools/decks.py smoke --deck-file data/local/decks/dragapult-official.csv --sdk source/project/data/sim/sample_submission --pilot legal-random",
+        "collect": "python tools/decks.py collect --deck-file data/local/decks/dragapult-official.csv --sdk source/project/data/sim/sample_submission --games 4 --steps 200 --out data/local/curriculum/dragapult-official.jsonl --pilot legal-random",
+        "train": "python tools/decks.py train --data data/local/curriculum/dragapult-official.jsonl --out data/local/models/dragapult-official --epochs 3"
+      },
+      "notes": [
+        "Full 60-card ordered configuration, not a single cover card.",
+        "Framework adapter and local research variants are separate; a deck list does not include a private pilot.",
+        "Collection is a plumbing check, not competitive RL; legal-random examples teach a random policy unless a suitable pilot is explicitly selected."
+      ]
+    },
+    {
+      "id": "lucario-official",
+      "deck_id": "lucario",
+      "name": "kiyotah/mega-lucario-ex-deck",
+      "access": "official_local",
+      "variant": "official_original",
+      "card_count": 60,
+      "sha256": "406e2e9bd6ae82b8008b16ee64ffcbb58e4a50cd6bc36e33ae655456c6b9afee",
+      "csv_path": null,
+      "bundle_path": null,
+      "source_path": null,
+      "agent_path": null,
+      "source_url": "https://www.kaggle.com/datasets/kiyotah/mega-lucario-ex-deck",
+      "dataset": "kiyotah/mega-lucario-ex-deck",
+      "target": "source/project/agent_decks/official_lucario_original.csv",
+      "rights": "Official access and competition-use terms; not mirrored.",
+      "cli": {
+        "export": null,
+        "fetch": "python tools/decks.py restore --deck lucario-official --out data/local/decks --rules-accepted",
+        "smoke": "python tools/decks.py smoke --deck-file data/local/decks/lucario-official.csv --sdk source/project/data/sim/sample_submission --pilot legal-random",
+        "collect": "python tools/decks.py collect --deck-file data/local/decks/lucario-official.csv --sdk source/project/data/sim/sample_submission --games 4 --steps 200 --out data/local/curriculum/lucario-official.jsonl --pilot legal-random",
+        "train": "python tools/decks.py train --data data/local/curriculum/lucario-official.jsonl --out data/local/models/lucario-official --epochs 3"
+      },
+      "notes": [
+        "Full 60-card ordered configuration, not a single cover card.",
+        "Framework adapter and local research variants are separate; a deck list does not include a private pilot.",
+        "Collection is a plumbing check, not competitive RL; legal-random examples teach a random policy unless a suitable pilot is explicitly selected."
+      ]
+    },
+    {
+      "id": "abomasnow-official",
+      "deck_id": "abomasnow",
+      "name": "kiyotah/mega-abomasnow-ex-deck",
+      "access": "official_local",
+      "variant": "official_original",
+      "card_count": 60,
+      "sha256": "7af2d7e111c084da535b89758730b3fd6cbb7c0543a9444499c5b61efdc8aecd",
+      "csv_path": null,
+      "bundle_path": null,
+      "source_path": null,
+      "agent_path": null,
+      "source_url": "https://www.kaggle.com/datasets/kiyotah/mega-abomasnow-ex-deck",
+      "dataset": "kiyotah/mega-abomasnow-ex-deck",
+      "target": "source/project/agent_decks/official_abomasnow_original.csv",
+      "rights": "Official access and competition-use terms; not mirrored.",
+      "cli": {
+        "export": null,
+        "fetch": "python tools/decks.py restore --deck abomasnow-official --out data/local/decks --rules-accepted",
+        "smoke": "python tools/decks.py smoke --deck-file data/local/decks/abomasnow-official.csv --sdk source/project/data/sim/sample_submission --pilot legal-random",
+        "collect": "python tools/decks.py collect --deck-file data/local/decks/abomasnow-official.csv --sdk source/project/data/sim/sample_submission --games 4 --steps 200 --out data/local/curriculum/abomasnow-official.jsonl --pilot legal-random",
+        "train": "python tools/decks.py train --data data/local/curriculum/abomasnow-official.jsonl --out data/local/models/abomasnow-official --epochs 3"
+      },
+      "notes": [
+        "Full 60-card ordered configuration, not a single cover card.",
+        "Framework adapter and local research variants are separate; a deck list does not include a private pilot.",
+        "Collection is a plumbing check, not competitive RL; legal-random examples teach a random policy unless a suitable pilot is explicitly selected."
+      ]
+    }
+  ],
+  "public_count": 11,
+  "official_local_count": 4,
+  "excludes": [
+    "engine",
+    "full card database",
+    "replays",
+    "weights",
+    "private pilot code"
+  ],
+  "updated_date": "2026-12-01"
+}

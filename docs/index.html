@@ -3,60 +3,54 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="PTCG AI Battle 研究资料库，按卡组浏览 Agent、训练过程、官方数据、世锦赛与研究图。">
-  <meta name="theme-color" content="#111529">
-  <title>PTCG Battle Lab · 卡组与研究档案</title>
-  <link rel="stylesheet" href="assets/lab.css?v=2">
-  <script src="assets/lab.js?v=2" defer></script>
+  <meta name="description" content="按编号浏览 11 套 PTCG 卡组：官方角色与卡牌图、60 张牌表、Agent 源码、本地训练方法及真实研究证据。">
+  <meta name="theme-color" content="#2455a4">
+  <title>PTCG Battle Lab · 卡组图鉴</title>
+  <link rel="stylesheet" href="assets/lab.css?v=3">
+  <script src="assets/lab.js?v=3" defer></script>
 </head>
 <body>
-  <a class="skip" href="#main">跳至内容</a>
+  <a class="skip" href="#decks">跳至卡组图鉴</a>
   <header class="top"><div class="shell nav">
-    <a class="brand" href="#home"><span class="brand-symbol" aria-hidden="true">▰</span> Battle Lab</a>
-    <nav aria-label="资料库"><a href="#decks">卡组</a><a href="#data">官方数据</a><a href="#matches">赛事</a><a href="#workflows">Agent</a><a href="#gallery">图集</a></nav>
-    <a class="repo-link" href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab">GitHub ↗</a>
+    <a class="brand" href="#home" aria-label="PTCG Battle Lab 首页"><span class="brand-mark">PTCG</span><span>Battle Lab</span></a>
+    <nav aria-label="资料库导航"><a href="#decks" class="nav-primary">卡组图鉴</a><a href="#data">官方数据</a><a href="#matches">比赛</a><a href="#workflows">训练与 Agent</a><a href="#gallery">过程图集</a></nav>
+    <a class="repo-link" href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab">GitHub</a>
   </div></header>
   <main id="main">
-    <section id="home" class="hero">
-      <div class="shell hero-grid">
-        <div class="hero-copy">
-          <p class="kicker"><span></span> Pokémon Trading Card Game · 独立研究资料库</p>
-          <h1>PTCG<br><em>Battle Lab</em></h1>
-          <p class="hero-intro">从卡组到决策。浏览实战牌表、Agent 配置、训练证据和官方赛事资料。</p>
-          <div class="actions"><a class="button bright" href="#decks">浏览卡组 <span aria-hidden="true">↓</span></a><a class="button outline" href="#data">官方数据库</a></div>
-        </div>
-        <figure id="official-cover" class="cover" aria-label="PTCG 官方封面"></figure>
-      </div>
-    </section>
-    <div class="index-band"><div class="shell index-inner"><span><strong id="deck-count">–</strong> 卡组索引</span><span><strong id="source-count">–</strong> 官方来源</span><span><strong id="image-count">–</strong> 原有研究图</span><a href="#matches" class="index-sync"><i></i> 查看赛事同步状态 →</a></div></div>
+    <section id="home" class="hero"><div class="shell hero-inner">
+      <div class="hero-copy"><p class="eyebrow">POKÉMON TRADING CARD GAME · 独立研究档案</p><h1>PTCG 卡组图鉴</h1><p class="hero-intro">11 套研究卡组，从真实牌表连接 Agent 源码、本地训练和对局证据。</p><div class="hero-actions"><a class="button primary" href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/docs/library/05-deck-training.md">开始本地训练</a><a class="button secondary" id="batch-download" href="downloads/decks/all-public-decks.json" download>下载公开牌表合集</a></div></div>
+      <figure id="official-cover" class="official-cover" aria-label="Pokémon TCG 官方公告封面"></figure>
+    </div></section>
     <div class="shell content">
-      <noscript><p>交互目录需要 JavaScript。也可直接打开 <a href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/tree/main/docs">GitHub 文档目录</a>。</p></noscript>
-      <section id="decks" class="section">
-        <div class="section-heading"><div><p class="kicker">DECK ATLAS</p><h2>卡组图鉴</h2><p>按编号或属性查看牌表、核心卡与对应研究证据。</p></div><a class="textlink" href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/docs/history/MODELS_DECKS.md">完整模型与卡组说明 ↗</a></div>
-        <div class="controls"><label class="search"><span aria-hidden="true">⌕</span><input id="deck-search" type="search" placeholder="搜索卡组或编号" aria-label="搜索卡组或编号"></label><div id="deck-filters" class="filters" aria-label="卡组属性"></div></div>
-        <p id="deck-results" class="result-count" aria-live="polite"></p><div id="deck-grid" class="deck-grid"></div>
+      <noscript><p class="notice">交互图鉴需要 JavaScript。请打开 <a href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/README.md">图文版 README 与卡组目录</a>，或 <a href="downloads/decks/all-public-decks.json" download>下载公开牌表合集</a>。</p></noscript>
+      <section id="decks" class="section deck-section" aria-labelledby="decks-title">
+        <div class="section-heading"><div><p class="eyebrow">DECK ATLAS</p><h2 id="decks-title">卡组图鉴 <span id="deck-count" class="count">11</span></h2><p>依编号浏览，按属性筛选。每套卡组都有自己的牌表与训练入口。</p></div><a class="textlink" href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/docs/history/MODELS_DECKS.md">模型与卡组说明</a></div>
+        <div class="atlas-controls"><label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="deck-search" type="search" placeholder="名称、编号、变体，或 cardId（如 id:345）" aria-label="搜索卡组名称、中文、编号、变体或卡牌ID" aria-controls="deck-grid"></label><button id="clear-deck-search" class="clear-search" type="button" hidden>清除筛选</button><p class="order-label">按编号排列</p></div>
+        <div id="deck-filters" class="filters deck-filters" role="group" aria-label="按卡组属性筛选"></div>
+        <div class="atlas-meta"><p id="deck-results" class="result-count" role="status">正在加载卡组…</p><p class="image-note">配图采用官方角色或单卡示意，来源可逐图查看。</p></div>
+        <div id="deck-grid" class="deck-grid" aria-label="卡组列表" aria-busy="true"></div>
       </section>
-      <section id="data" class="section">
-        <div class="section-heading"><div><p class="kicker">OFFICIAL DATA</p><h2>官方数据库</h2><p>卡牌、牌表、比赛数据、规则与素材的官方入口。</p></div><a class="textlink" href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/tree/main/docs/official">GitHub 分类目录 ↗</a></div>
-        <div id="data-filters" class="filters" aria-label="数据库分类"></div><div id="data-grid" class="resource-grid"></div>
+      <section class="getting-started" aria-labelledby="start-title"><div><p class="eyebrow">FROM DECK TO AGENT</p><h2 id="start-title">把一套牌，变成可复现的实验。</h2><p>下载 60 张牌表，恢复官方引擎，验证合法动作，再采集数据、训练和对照评估。</p></div><a class="button primary" href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/docs/library/05-deck-training.md">打开训练指南</a></section>
+      <section id="data" class="section" aria-labelledby="data-title">
+        <div class="section-heading"><div><p class="eyebrow">OFFICIAL DATA</p><h2 id="data-title">官方数据库 <span id="source-count" class="count">–</span></h2><p>卡牌、牌表、比赛数据、规则与素材的官方入口。</p></div><a class="textlink" href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/tree/main/docs/official">查看分类目录</a></div>
+        <div id="data-filters" class="filters" role="group" aria-label="数据库分类"></div><div id="data-grid" class="resource-grid"></div>
       </section>
-      <section id="matches" class="section">
-        <div class="section-heading"><div><p class="kicker">COMPETITIVE PLAY</p><h2>比赛与世界赛</h2><p>官方赛程、世锦赛牌表与 Kaggle AI 赛道。</p></div><a class="textlink" href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/docs/research/TOP10.md">Simulation Top 10 ↗</a></div>
-        <div class="feed-heading"><div id="match-filters" class="filters" aria-label="赛事分类"></div><p id="feed-status" class="feed-status" aria-live="polite">正在读取官方来源的同步记录…</p></div>
-        <div id="event-list" class="event-list"></div>
-        <details class="workflow worlds"><summary>2026 世锦赛 TCG Masters 八强卡组</summary><div id="worlds-list"></div></details>
+      <section id="matches" class="section" aria-labelledby="matches-title">
+        <div class="section-heading"><div><p class="eyebrow">COMPETITIVE PLAY</p><h2 id="matches-title">比赛与世界赛</h2><p>官方赛程、世锦赛牌表与 Kaggle AI 赛道。</p></div><a class="textlink" href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/docs/research/TOP10.md">Simulation Top 10</a></div>
+        <div class="feed-heading"><div id="match-filters" class="filters" role="group" aria-label="赛事分类"></div><p id="feed-status" class="feed-status" role="status">正在读取官方来源的同步记录…</p></div>
+        <div id="event-list" class="event-list"></div><details class="workflow worlds"><summary>2026 世锦赛 TCG Masters 八强卡组</summary><div id="worlds-list"></div></details>
       </section>
-      <section id="workflows" class="section">
-        <div class="section-heading"><div><p class="kicker">AGENT PLAYBOOK</p><h2>Skill、Prompt 与 Agent</h2><p>本地角色配置、真实提示词与可复用设置流程。</p></div><a class="textlink" href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/docs/history/TRAINING_GUIDE.md">训练复现指南 ↗</a></div>
-        <div id="workflow-filters" class="filters" aria-label="工作流卡组"></div><div id="workflow-list" class="workflow-list"></div>
+      <section id="workflows" class="section" aria-labelledby="workflows-title">
+        <div class="section-heading"><div><p class="eyebrow">AGENT PLAYBOOK</p><h2 id="workflows-title">Skill、Prompt 与 Agent</h2><p>本地角色配置、真实提示词与可复用的训练流程。</p></div><a class="textlink" href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/docs/library/05-deck-training.md">训练复现指南</a></div>
+        <div id="workflow-filters" class="filters" role="group" aria-label="工作流卡组"></div><div id="workflow-list" class="workflow-list"></div>
       </section>
-      <section id="gallery" class="section">
-        <div class="section-heading"><div><p class="kicker">RESEARCH EVIDENCE</p><h2>图集与过程证据</h2><p>按编号展示项目原有图表，点击查看完整图像与出处。</p></div><a class="textlink" href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/docs/evidence/SCREENSHOT_INVENTORY.md">来源及截图核查 ↗</a></div>
-        <div id="gallery-filters" class="filters" aria-label="图集卡组"></div><div id="gallery-grid" class="gallery-grid"></div>
+      <section id="gallery" class="section" aria-labelledby="gallery-title">
+        <div class="section-heading"><div><p class="eyebrow">RESEARCH EVIDENCE</p><h2 id="gallery-title">图集与过程证据 <span id="image-count" class="count">–</span></h2><p>按编号展示项目原有图表，点击查看完整图像与出处。</p></div><a class="textlink" href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/docs/evidence/SCREENSHOT_INVENTORY.md">来源及截图核查</a></div>
+        <div id="gallery-filters" class="filters" role="group" aria-label="图集卡组"></div><div id="gallery-grid" class="gallery-grid"></div>
       </section>
     </div>
   </main>
-  <footer><div class="shell footer-content"><div><strong>PTCG Battle Lab</strong><p>独立研究档案。宝可梦名称及官方媒体归原权利人所有。</p></div><a href="https://www.pokemon.com/us/pokemon-tcg/pokemon-cards/">官方卡牌数据库 ↗</a><a href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/THIRD_PARTY_NOTICES.md">素材来源与授权 ↗</a><a href="#home">回到顶部 ↑</a></div></footer>
+  <footer><div class="shell footer-content"><div><a class="brand footer-brand" href="#home"><span class="brand-mark">PTCG</span><span>Battle Lab</span></a><p>独立研究档案。宝可梦名称及官方媒体归原权利人所有。</p></div><div class="footer-links"><a href="https://www.pokemon.com/us/pokemon-tcg/pokemon-cards/">官方卡牌数据库</a><a href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/THIRD_PARTY_NOTICES.md">素材来源与授权</a><a href="#decks">卡组图鉴</a></div></div></footer>
   <dialog id="detail" aria-labelledby="detail-title"><form method="dialog"><button class="close" aria-label="关闭详情">×</button></form><div id="detail-content"></div></dialog>
 </body>
 </html>

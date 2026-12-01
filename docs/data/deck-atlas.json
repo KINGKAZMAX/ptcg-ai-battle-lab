@@ -81,8 +81,8 @@
       "name": "Dragapult ex",
       "zh": "多龙巴鲁托 ex",
       "type": "dragon",
-      "status": "框架适配器 · 世锦赛牌表",
-      "summary": "Phantom Dive 可分配备战区伤害。提供本地研究变体、框架适配器与官方 2026 世锦赛公开牌表入口。",
+      "status": "研究变体 · 框架适配器",
+      "summary": "Phantom Dive 可分配备战区伤害。分别提供本地研究版、框架适配器版和官方 starter 的取得方式，另附世锦赛选手牌表。",
       "card": "sv06/130",
       "file": "source/project/agent_decks/real_dragapult_ex.csv",
       "agent": "source/ptcg-team-framework/src/ptcg_team_framework/adapters/dragapult.py",
@@ -212,7 +212,7 @@
       "name": "Alakazam",
       "zh": "胡地",
       "type": "psychic",
-      "status": "历史对照 · 世锦赛牌表",
+      "status": "历史对照 · 研究牌表",
       "summary": "以手牌数量驱动输出的单奖路线。收录策略图、构成分析、控制组测量及 2026 世锦赛官方牌表入口。",
       "card": "me01/56",
       "file": "source/project/agent_decks/ryotasueyoshi_alakazam_best5.csv",
@@ -410,14 +410,108 @@
     {
       "id": "crustle",
       "order": 6,
-      "name": "Crustle / Articuno",
-      "zh": "岩殿居蟹 / 急冻鸟",
+      "name": "Crustle / Team Rocket’s Articuno",
+      "zh": "岩殿居蟹 / 火箭队的急冻鸟",
       "type": "grass",
-      "status": "框架适配器 · 世锦赛牌表",
-      "summary": "以单奖和免疫路线限制 ex 攻手，框架提供 C385 控制适配器。",
-      "file": "source/project/agent_decks/top_lb_01_flg.csv",
+      "status": "C385 控制 · 框架适配器",
+      "summary": "C385 控制牌表用岩殿居蟹限制 ex 攻手，搭配火箭队的急冻鸟。可下载框架适配器的完整牌表，也可对照世锦赛选手的独立牌表。",
+      "file": "docs/downloads/decks/crustle.csv",
       "agent": "source/ptcg-team-framework/src/ptcg_team_framework/adapters/c385.py",
       "event": "https://www.pokemon.com/uk/play-pokemon/worlds/2026/tcg-masters",
+      "composition": [
+        {
+          "id": 16,
+          "count": 4
+        },
+        {
+          "id": 112,
+          "count": 4
+        },
+        {
+          "id": 344,
+          "count": 4
+        },
+        {
+          "id": 345,
+          "count": 4
+        },
+        {
+          "id": 1086,
+          "count": 4
+        },
+        {
+          "id": 1147,
+          "count": 4
+        },
+        {
+          "id": 1152,
+          "count": 4
+        },
+        {
+          "id": 1198,
+          "count": 4
+        },
+        {
+          "id": 1210,
+          "count": 4
+        },
+        {
+          "id": 1227,
+          "count": 4
+        },
+        {
+          "id": 1236,
+          "count": 4
+        },
+        {
+          "id": 1,
+          "count": 3
+        },
+        {
+          "id": 7,
+          "count": 3
+        },
+        {
+          "id": 18,
+          "count": 2
+        },
+        {
+          "id": 117,
+          "count": 2
+        },
+        {
+          "id": 414,
+          "count": 2
+        },
+        {
+          "id": 3,
+          "count": 1
+        },
+        {
+          "id": 6,
+          "count": 1
+        },
+        {
+          "id": 1120,
+          "count": 1
+        },
+        {
+          "id": 1159,
+          "count": 1
+        }
+      ],
+      "card_reference": "https://www.pokemon.com/uk/play-pokemon/worlds/2026/tcg-masters"
+    },
+    {
+      "id": "grimmsnarl",
+      "order": 7,
+      "name": "Marnie’s Grimmsnarl ex",
+      "zh": "玛俐的长毛巨魔 ex",
+      "type": "darkness",
+      "status": "历史对手 · 研究牌表",
+      "summary": "玛俐的捣蛋小妖、诈唬魔与长毛巨魔 ex 构成进化线。这里收录历史对手的牌表与针对伤害分配的研究记录。",
+      "card_reference": "https://www.pokemon.com/us/features/2025-north-america-pokemon-tcg-international-championships-power-rankings",
+      "file": "source/project/agent_decks/top_lb_01_flg.csv",
       "composition": [
         {
           "id": 7,
@@ -491,24 +585,13 @@
           "id": 1122,
           "count": 1
         }
-      ],
-      "card_reference": "https://www.pokemon.com/uk/play-pokemon/worlds/2026/tcg-masters"
-    },
-    {
-      "id": "grimmsnarl",
-      "order": 7,
-      "name": "Marnie’s Grimmsnarl ex",
-      "zh": "玛俐的长毛巨魔 ex",
-      "type": "darkness",
-      "status": "历史对手 · Prompt 记录",
-      "summary": "暗系对手研究，保留针对多奖与伤害分配的历史技术指令。",
-      "card_reference": "https://www.pokemon.com/us/features/2025-north-america-pokemon-tcg-international-championships-power-rankings"
+      ]
     },
     {
       "id": "starmie",
       "order": 8,
-      "name": "Mega Starmie ex / Froslass",
-      "zh": "超级宝石海星 ex / 雪妖女",
+      "name": "Mega Starmie ex / Mega Froslass ex",
+      "zh": "超级宝石海星 ex / 超级雪妖女 ex",
       "type": "water",
       "status": "历史对手 · 研究变体",
       "summary": "规则策略基准的主要对照之一。提供一份研究牌表和试验策略。",
@@ -608,8 +691,8 @@
       "name": "Mega Abomasnow ex",
       "zh": "超级暴雪王 ex",
       "type": "water",
-      "status": "官方 starter · 研究变体",
-      "summary": "研究变体可直接查看。官方原版牌表和参考策略通过本地恢复命令取得。",
+      "status": "研究变体 · 官方 starter",
+      "summary": "本地研究变体可整副下载。官方 starter 有不同配牌，可按官方入口恢复和校验。",
       "card": "me01/36",
       "file": "source/project/agent_decks/real_mega_abomasnow_ex.csv",
       "source": "https://www.kaggle.com/datasets/kiyotah/mega-abomasnow-ex-deck",
@@ -661,7 +744,78 @@
       "status": "框架适配器",
       "summary": "参考 adapter 划分 Board 状态、进化线路与可见信息决策。",
       "agent": "source/ptcg-team-framework/src/ptcg_team_framework/adapters/mega_lopunny.py",
-      "card_reference": "https://www.pokemon.com/us/news/mega-lopunny-ex-and-more-from-the-pokemon-tcg-mega-evolution-phantasmal-flames-expansion"
+      "card_reference": "https://www.pokemon.com/us/news/mega-lopunny-ex-and-more-from-the-pokemon-tcg-mega-evolution-phantasmal-flames-expansion",
+      "file": "docs/downloads/decks/mega-lopunny.csv",
+      "composition": [
+        {
+          "id": 11,
+          "count": 4
+        },
+        {
+          "id": 66,
+          "count": 4
+        },
+        {
+          "id": 305,
+          "count": 4
+        },
+        {
+          "id": 848,
+          "count": 4
+        },
+        {
+          "id": 1086,
+          "count": 4
+        },
+        {
+          "id": 1121,
+          "count": 4
+        },
+        {
+          "id": 1122,
+          "count": 4
+        },
+        {
+          "id": 1152,
+          "count": 4
+        },
+        {
+          "id": 1174,
+          "count": 4
+        },
+        {
+          "id": 1182,
+          "count": 4
+        },
+        {
+          "id": 1225,
+          "count": 4
+        },
+        {
+          "id": 1227,
+          "count": 4
+        },
+        {
+          "id": 1229,
+          "count": 4
+        },
+        {
+          "id": 14,
+          "count": 3
+        },
+        {
+          "id": 849,
+          "count": 3
+        },
+        {
+          "id": 13,
+          "count": 1
+        },
+        {
+          "id": 174,
+          "count": 1
+        }
+      ]
     },
     {
       "id": "raging-bolt",
@@ -672,7 +826,106 @@
       "status": "框架适配器",
       "summary": "参考 adapter 用于能量加速和可变伤害，随团队框架安装。",
       "card": "sv05/123",
-      "agent": "source/ptcg-team-framework/src/ptcg_team_framework/adapters/raging_bolt.py"
+      "agent": "source/ptcg-team-framework/src/ptcg_team_framework/adapters/raging_bolt.py",
+      "file": "docs/downloads/decks/raging-bolt.csv",
+      "composition": [
+        {
+          "id": 2,
+          "count": 4
+        },
+        {
+          "id": 4,
+          "count": 4
+        },
+        {
+          "id": 63,
+          "count": 4
+        },
+        {
+          "id": 1119,
+          "count": 4
+        },
+        {
+          "id": 1121,
+          "count": 4
+        },
+        {
+          "id": 1198,
+          "count": 4
+        },
+        {
+          "id": 1227,
+          "count": 4
+        },
+        {
+          "id": 1,
+          "count": 3
+        },
+        {
+          "id": 6,
+          "count": 3
+        },
+        {
+          "id": 96,
+          "count": 3
+        },
+        {
+          "id": 1094,
+          "count": 3
+        },
+        {
+          "id": 1116,
+          "count": 3
+        },
+        {
+          "id": 1118,
+          "count": 2
+        },
+        {
+          "id": 1123,
+          "count": 2
+        },
+        {
+          "id": 1127,
+          "count": 2
+        },
+        {
+          "id": 1182,
+          "count": 2
+        },
+        {
+          "id": 1250,
+          "count": 2
+        },
+        {
+          "id": 44,
+          "count": 1
+        },
+        {
+          "id": 99,
+          "count": 1
+        },
+        {
+          "id": 140,
+          "count": 1
+        },
+        {
+          "id": 171,
+          "count": 1
+        },
+        {
+          "id": 184,
+          "count": 1
+        },
+        {
+          "id": 1088,
+          "count": 1
+        },
+        {
+          "id": 1097,
+          "count": 1
+        }
+      ]
     }
   ]
 }
