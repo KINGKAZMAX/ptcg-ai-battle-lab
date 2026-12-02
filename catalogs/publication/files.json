@@ -167,8 +167,8 @@
     },
     {
       "path": "docs/data/competition-updates.json",
-      "bytes": 33822,
-      "sha256": "b22270fc36156c687eb75544487236bd713be8cc694662821de858302303badd"
+      "bytes": 33764,
+      "sha256": "f33b3eecada90f51568ee16d91256d8c83f4646d54162e274398b2bbb105c0bd"
     },
     {
       "path": "docs/data/deck-atlas.json",
