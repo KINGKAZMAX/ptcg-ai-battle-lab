@@ -1,0 +1,1173 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-12-02",
+  "title": "Curated key-card print-to-simulator crosswalk",
+  "scope_note": "Selected identity facts for 11 project deck archetypes, not a complete official database, artwork, rules text, deck export or proof that other printings are interchangeable.",
+  "status_definitions": {
+    "exact_print_verified": "Local official expansion/collector matches primary official print metadata and its linked edition; title-check availability is separate.",
+    "same_card_print_reference": "Reference to a different print; never exact.",
+    "name_match_only": "Only the name is supported; print/gameplay identity not established.",
+    "unresolved": "Insufficient source evidence; do not infer a mapping."
+  },
+  "local_source": {
+    "kind": "official competition EN_Card_Data.csv + installed cg API",
+    "csv_sha256": "a0ea63cf7adcb65d35436ce0eb390de6e2e35654a7c67c065a45f4abaa00f373",
+    "selected_card_count": 38,
+    "full_csv_published": false
+  },
+  "evidence_method": "Public official Asia deckbuilder card metadata read in memory; retain only selected card identity facts. These recipes evidence print identity, not tournament provenance or recommended complete decks.",
+  "items": [
+    {
+      "id": "CARD-190",
+      "deck_ids": [
+        "archaludon"
+      ],
+      "primary_deck_id": "archaludon",
+      "role": "main_attacker",
+      "simulator_card_id": 190,
+      "simulator_name": "Archaludon ex",
+      "official_card_name": "Archaludon ex",
+      "expansion": "Surging Sparks",
+      "collector_number": "130/191",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/16695/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "SSP",
+      "simulator_collection_number": "130",
+      "official_expansion_code": "SV08",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/HHWgDq-cBGgQK-eVRifw/",
+      "public_variant_ids": [
+        "archaludon"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "67892499a1d89bcee9cb4c564b7e6b64636d607e9d7ea3f072575acf17bffbd4"
+      }
+    },
+    {
+      "id": "CARD-169",
+      "deck_ids": [
+        "archaludon"
+      ],
+      "primary_deck_id": "archaludon",
+      "role": "evolution_base",
+      "simulator_card_id": 169,
+      "simulator_name": "Duraludon",
+      "official_card_name": "Duraludon",
+      "expansion": "Stellar Crown",
+      "collector_number": "106/142",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/14082/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "SCR",
+      "simulator_collection_number": "106",
+      "official_expansion_code": "SV07",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/HHWgDq-cBGgQK-eVRifw/",
+      "public_variant_ids": [
+        "archaludon"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "fc6c3bc915e9b63832a7ac2f96a984833560bdd83e373932f10d0fd9d25229a8"
+      }
+    },
+    {
+      "id": "CARD-666",
+      "deck_ids": [
+        "archaludon"
+      ],
+      "primary_deck_id": "archaludon",
+      "role": "partner",
+      "simulator_card_id": 666,
+      "simulator_name": "Cinderace",
+      "official_card_name": "Cinderace",
+      "expansion": "Mega Evolution",
+      "collector_number": "028/132",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/21620/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "MEG",
+      "simulator_collection_number": "28",
+      "official_expansion_code": "ME01",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/RiMjwu-Hsflur-kJsGeC/",
+      "public_variant_ids": [
+        "archaludon"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "42d46e375323da6dafa142ac9b58ea39d08817c69baccebdc794ccd57c08f24e"
+      }
+    },
+    {
+      "id": "CARD-57",
+      "deck_ids": [
+        "archaludon"
+      ],
+      "primary_deck_id": "archaludon",
+      "role": "partner",
+      "simulator_card_id": 57,
+      "simulator_name": "Relicanth",
+      "official_card_name": "Relicanth",
+      "expansion": "Temporal Forces",
+      "collector_number": "084/162",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/12174/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "TEF",
+      "simulator_collection_number": "84",
+      "official_expansion_code": "SV05",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/HHWgDq-cBGgQK-eVRifw/",
+      "public_variant_ids": [
+        "archaludon"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "1e2aca1e6e6f9cfd7198d03444342b042de963d2eabe7bedb58e0f1bccac278f"
+      }
+    },
+    {
+      "id": "CARD-119",
+      "deck_ids": [
+        "dragapult"
+      ],
+      "primary_deck_id": "dragapult",
+      "role": "evolution_base",
+      "simulator_card_id": 119,
+      "simulator_name": "Dreepy",
+      "official_card_name": "Dreepy",
+      "expansion": "Twilight Masquerade",
+      "collector_number": "128/167",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/12611/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "TWM",
+      "simulator_collection_number": "128",
+      "official_expansion_code": "SV06",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/OMxYOO-zndZvJ-whMEGR/",
+      "public_variant_ids": [
+        "dragapult",
+        "dragapult-framework"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "9068f42a1bf2523a9e48d293bd1fbf642bce1a37de42b7f92dfccf2b9c70548a"
+      }
+    },
+    {
+      "id": "CARD-120",
+      "deck_ids": [
+        "dragapult"
+      ],
+      "primary_deck_id": "dragapult",
+      "role": "evolution",
+      "simulator_card_id": 120,
+      "simulator_name": "Drakloak",
+      "official_card_name": "Drakloak",
+      "expansion": "Twilight Masquerade",
+      "collector_number": "129/167",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/12612/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "TWM",
+      "simulator_collection_number": "129",
+      "official_expansion_code": "SV06",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/OMxYOO-zndZvJ-whMEGR/",
+      "public_variant_ids": [
+        "dragapult",
+        "dragapult-framework"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "f7d3d4a136020e41464d38fa0b466c86e0da4ed6613a0be4aedd8811037a76d7"
+      }
+    },
+    {
+      "id": "CARD-121",
+      "deck_ids": [
+        "dragapult"
+      ],
+      "primary_deck_id": "dragapult",
+      "role": "main_attacker",
+      "simulator_card_id": 121,
+      "simulator_name": "Dragapult ex",
+      "official_card_name": "Dragapult ex",
+      "expansion": "Twilight Masquerade",
+      "collector_number": "130/167",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/12613/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "TWM",
+      "simulator_collection_number": "130",
+      "official_expansion_code": "SV06",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/OMxYOO-zndZvJ-whMEGR/",
+      "public_variant_ids": [
+        "dragapult",
+        "dragapult-framework"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "3df0a751a7ecab43b9bd353232b53c24d9b9cf16f3b686e686a5b91ce83192d3"
+      }
+    },
+    {
+      "id": "CARD-741",
+      "deck_ids": [
+        "alakazam"
+      ],
+      "primary_deck_id": "alakazam",
+      "role": "evolution_base",
+      "simulator_card_id": 741,
+      "simulator_name": "Abra",
+      "official_card_name": "Abra",
+      "expansion": "Mega Evolution",
+      "collector_number": "054/132",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/21646/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "MEG",
+      "simulator_collection_number": "54",
+      "official_expansion_code": "ME01",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/RXfoHd-QVlGqY-FoUwvW/",
+      "public_variant_ids": [
+        "alakazam"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "787b0abb81dd9b41078f2562f40d6390ce7815b9fabe7c50a2dce96a8c63ddad"
+      }
+    },
+    {
+      "id": "CARD-742",
+      "deck_ids": [
+        "alakazam"
+      ],
+      "primary_deck_id": "alakazam",
+      "role": "evolution",
+      "simulator_card_id": 742,
+      "simulator_name": "Kadabra",
+      "official_card_name": "Kadabra",
+      "expansion": "Mega Evolution",
+      "collector_number": "055/132",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/21647/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "MEG",
+      "simulator_collection_number": "55",
+      "official_expansion_code": "ME01",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/RXfoHd-QVlGqY-FoUwvW/",
+      "public_variant_ids": [
+        "alakazam"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "a66b6eb52e1cc3cc553e640f4c5246b501ce47f97c9ce0875e40d6560d8cdd04"
+      }
+    },
+    {
+      "id": "CARD-743",
+      "deck_ids": [
+        "alakazam"
+      ],
+      "primary_deck_id": "alakazam",
+      "role": "main_attacker",
+      "simulator_card_id": 743,
+      "simulator_name": "Alakazam",
+      "official_card_name": "Alakazam",
+      "expansion": "Mega Evolution",
+      "collector_number": "056/132",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/21648/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "MEG",
+      "simulator_collection_number": "56",
+      "official_expansion_code": "ME01",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/RXfoHd-QVlGqY-FoUwvW/",
+      "public_variant_ids": [
+        "alakazam"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "5a026c07fc8de28d104789be5484a6847bc0f32a49055f91d61c737e93bfe7c1"
+      }
+    },
+    {
+      "id": "CARD-265",
+      "deck_ids": [
+        "iono"
+      ],
+      "primary_deck_id": "iono",
+      "role": "partner",
+      "simulator_card_id": 265,
+      "simulator_name": "Iono’s Voltorb",
+      "official_card_name": "Iono’s Voltorb",
+      "expansion": "Journey Together",
+      "collector_number": "047/159",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/17894/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "JTG",
+      "simulator_collection_number": "47",
+      "official_expansion_code": "SV09",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/Ippxoy-fhbDeJ-PlNySV/",
+      "public_variant_ids": [],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "c8df0fe0343d5346c3c5c137059b74d25db4403dcf2fa5592157ab69e5fbee38"
+      }
+    },
+    {
+      "id": "CARD-268",
+      "deck_ids": [
+        "iono"
+      ],
+      "primary_deck_id": "iono",
+      "role": "evolution_base",
+      "simulator_card_id": 268,
+      "simulator_name": "Iono’s Tadbulb",
+      "official_card_name": "Iono’s Tadbulb",
+      "expansion": "Journey Together",
+      "collector_number": "052/159",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/17899/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "JTG",
+      "simulator_collection_number": "52",
+      "official_expansion_code": "SV09",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/Ippxoy-fhbDeJ-PlNySV/",
+      "public_variant_ids": [],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "81bb3a2c2a19a7a6af606bd2bfab667aa549dc7c0db550377eb48b5781fc22c4"
+      }
+    },
+    {
+      "id": "CARD-269",
+      "deck_ids": [
+        "iono"
+      ],
+      "primary_deck_id": "iono",
+      "role": "main_attacker",
+      "simulator_card_id": 269,
+      "simulator_name": "Iono’s Bellibolt ex",
+      "official_card_name": "Iono’s Bellibolt ex",
+      "expansion": "Journey Together",
+      "collector_number": "053/159",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/17900/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "JTG",
+      "simulator_collection_number": "53",
+      "official_expansion_code": "SV09",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/Ippxoy-fhbDeJ-PlNySV/",
+      "public_variant_ids": [],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "a7d9199ee24189fda516db90d29ffde07c3b870b2b016eb74289d92f8f70d5fb"
+      }
+    },
+    {
+      "id": "CARD-677",
+      "deck_ids": [
+        "lucario"
+      ],
+      "primary_deck_id": "lucario",
+      "role": "evolution_base",
+      "simulator_card_id": 677,
+      "simulator_name": "Riolu",
+      "official_card_name": "Riolu",
+      "expansion": "Mega Evolution",
+      "collector_number": "076/132",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/21668/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "MEG",
+      "simulator_collection_number": "76",
+      "official_expansion_code": "ME01",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/ZHZCGs-lTwvAe-AFiSny/",
+      "public_variant_ids": [
+        "lucario"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "7535a1b792105e1790b149b48edde9f03f50cd2e77b5999d6959df5368efde0d"
+      }
+    },
+    {
+      "id": "CARD-678",
+      "deck_ids": [
+        "lucario"
+      ],
+      "primary_deck_id": "lucario",
+      "role": "main_attacker",
+      "simulator_card_id": 678,
+      "simulator_name": "Mega Lucario ex",
+      "official_card_name": "Mega Lucario ex",
+      "expansion": "Mega Evolution",
+      "collector_number": "077/132",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/21669/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "MEG",
+      "simulator_collection_number": "77",
+      "official_expansion_code": "ME01",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/ZHZCGs-lTwvAe-AFiSny/",
+      "public_variant_ids": [
+        "lucario"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "5f8c6fec4043e4aa4015ec456983099f62b46fefa71e114aae9ac53b258eeeda"
+      }
+    },
+    {
+      "id": "CARD-344",
+      "deck_ids": [
+        "crustle"
+      ],
+      "primary_deck_id": "crustle",
+      "role": "evolution_base",
+      "simulator_card_id": 344,
+      "simulator_name": "Dwebble",
+      "official_card_name": "Dwebble",
+      "expansion": "Destined Rivals",
+      "collector_number": "011/182",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/19560/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "DRI",
+      "simulator_collection_number": "11",
+      "official_expansion_code": "SV10",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/zepMwO-NbIChj-wKupqx/",
+      "public_variant_ids": [
+        "crustle"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "1d66db7de3deff432a339c676532d2bb7c58d9573876d812bf2efb05996170c7"
+      }
+    },
+    {
+      "id": "CARD-345",
+      "deck_ids": [
+        "crustle"
+      ],
+      "primary_deck_id": "crustle",
+      "role": "main_attacker",
+      "simulator_card_id": 345,
+      "simulator_name": "Crustle",
+      "official_card_name": "Crustle",
+      "expansion": "Destined Rivals",
+      "collector_number": "012/182",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/19561/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "DRI",
+      "simulator_collection_number": "12",
+      "official_expansion_code": "SV10",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/zepMwO-NbIChj-wKupqx/",
+      "public_variant_ids": [
+        "crustle"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "267548f5f5a24eaa8bfc65499632e2a463ab85b5e69166cfb4388458521d860c"
+      }
+    },
+    {
+      "id": "CARD-414",
+      "deck_ids": [
+        "crustle"
+      ],
+      "primary_deck_id": "crustle",
+      "role": "partner",
+      "simulator_card_id": 414,
+      "simulator_name": "Team Rocket's Articuno",
+      "official_card_name": "Team Rocket’s Articuno",
+      "expansion": "Destined Rivals",
+      "collector_number": "051/182",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/19600/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "DRI",
+      "simulator_collection_number": "51",
+      "official_expansion_code": "SV10",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/RoLLQi-jcrFzL-dmgWOU/",
+      "public_variant_ids": [
+        "crustle"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "ef2d84922bae10e8b1176ae5abd08373ac5eef268e63f9af31041f9f248b826a"
+      }
+    },
+    {
+      "id": "CARD-646",
+      "deck_ids": [
+        "grimmsnarl"
+      ],
+      "primary_deck_id": "grimmsnarl",
+      "role": "evolution_base",
+      "simulator_card_id": 646,
+      "simulator_name": "Marnie's Impidimp",
+      "official_card_name": "Marnie’s Impidimp",
+      "expansion": "Destined Rivals",
+      "collector_number": "134/182",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/18070/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "DRI",
+      "simulator_collection_number": "134",
+      "official_expansion_code": "SV10",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/UZfWXe-UkCBLt-WjHPpq/",
+      "public_variant_ids": [
+        "grimmsnarl"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "f5e4759445f50286072b95fac5ebc71d321a24e11377aeb6a842aaadd1d8542c"
+      }
+    },
+    {
+      "id": "CARD-647",
+      "deck_ids": [
+        "grimmsnarl"
+      ],
+      "primary_deck_id": "grimmsnarl",
+      "role": "evolution",
+      "simulator_card_id": 647,
+      "simulator_name": "Marnie's Morgrem",
+      "official_card_name": "Marnie’s Morgrem",
+      "expansion": "Destined Rivals",
+      "collector_number": "135/182",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/18071/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "DRI",
+      "simulator_collection_number": "135",
+      "official_expansion_code": "SV10",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/UZfWXe-UkCBLt-WjHPpq/",
+      "public_variant_ids": [
+        "grimmsnarl"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "77da0cefbe4d5032e4096d12517aa2c85cc59a03b3654c76cabe80c8df449fde"
+      }
+    },
+    {
+      "id": "CARD-648",
+      "deck_ids": [
+        "grimmsnarl"
+      ],
+      "primary_deck_id": "grimmsnarl",
+      "role": "main_attacker",
+      "simulator_card_id": 648,
+      "simulator_name": "Marnie's Grimmsnarl ex",
+      "official_card_name": "Marnie’s Grimmsnarl ex",
+      "expansion": "Destined Rivals",
+      "collector_number": "136/182",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/18072/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "DRI",
+      "simulator_collection_number": "136",
+      "official_expansion_code": "SV10",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/UZfWXe-UkCBLt-WjHPpq/",
+      "public_variant_ids": [
+        "grimmsnarl"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "399060bb9a3908db053e27f3349f7bb31f469c911e544ba307ed60342bb4018e"
+      }
+    },
+    {
+      "id": "CARD-112",
+      "deck_ids": [
+        "crustle",
+        "dragapult",
+        "grimmsnarl"
+      ],
+      "primary_deck_id": "grimmsnarl",
+      "role": "partner",
+      "simulator_card_id": 112,
+      "simulator_name": "Munkidori",
+      "official_card_name": "Munkidori",
+      "expansion": "Twilight Masquerade",
+      "collector_number": "095/167",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/12578/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "TWM",
+      "simulator_collection_number": "95",
+      "official_expansion_code": "SV06",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/UZfWXe-UkCBLt-WjHPpq/",
+      "public_variant_ids": [
+        "crustle",
+        "dragapult",
+        "dragapult-framework",
+        "grimmsnarl"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "18df859552d8edc0874e86bd8b58c49de2a51762fd02eb05ed05c3ca2476b970"
+      }
+    },
+    {
+      "id": "CARD-1030",
+      "deck_ids": [
+        "starmie"
+      ],
+      "primary_deck_id": "starmie",
+      "role": "evolution_base",
+      "simulator_card_id": 1030,
+      "simulator_name": "Staryu",
+      "official_card_name": "Staryu",
+      "expansion": "Perfect Order",
+      "collector_number": "020/088",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/24990/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "POR",
+      "simulator_collection_number": "20",
+      "official_expansion_code": "ME03",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/ebMFzP-tAgXsb-FMItej/",
+      "public_variant_ids": [
+        "starmie"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "c697631199533800c5a4b1a13ab44902f45722d52e6aedc8d8bbf27315fd8863"
+      }
+    },
+    {
+      "id": "CARD-1031",
+      "deck_ids": [
+        "starmie"
+      ],
+      "primary_deck_id": "starmie",
+      "role": "main_attacker",
+      "simulator_card_id": 1031,
+      "simulator_name": "Mega Starmie ex",
+      "official_card_name": "Mega Starmie ex",
+      "expansion": "Perfect Order",
+      "collector_number": "021/088",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/24991/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "POR",
+      "simulator_collection_number": "21",
+      "official_expansion_code": "ME03",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/ebMFzP-tAgXsb-FMItej/",
+      "public_variant_ids": [
+        "starmie"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "0013d1b3406b04aa018b9532068686ea21ca867afec68dbd75c57c6739d76a55"
+      }
+    },
+    {
+      "id": "CARD-860",
+      "deck_ids": [
+        "grimmsnarl",
+        "starmie"
+      ],
+      "primary_deck_id": "starmie",
+      "role": "evolution_base",
+      "simulator_card_id": 860,
+      "simulator_name": "Snorunt",
+      "official_card_name": "Snorunt",
+      "expansion": "Ascended Heroes",
+      "collector_number": "046/217",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/24627/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "ASC",
+      "simulator_collection_number": "46",
+      "official_expansion_code": "ME2.5",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/ebMFzP-tAgXsb-FMItej/",
+      "public_variant_ids": [
+        "grimmsnarl",
+        "starmie"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "a210acd015a743bb2a7aca100388f25fe30bb5d84517623462d89edbee8c61cc"
+      }
+    },
+    {
+      "id": "CARD-861",
+      "deck_ids": [
+        "starmie"
+      ],
+      "primary_deck_id": "starmie",
+      "role": "partner",
+      "simulator_card_id": 861,
+      "simulator_name": "Mega Froslass ex",
+      "official_card_name": "Mega Froslass ex",
+      "expansion": "Ascended Heroes",
+      "collector_number": "047/217",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/24628/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "ASC",
+      "simulator_collection_number": "47",
+      "official_expansion_code": "ME2.5",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/ebMFzP-tAgXsb-FMItej/",
+      "public_variant_ids": [
+        "starmie"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "c95bcf42582292baf2c715faf03f55c8bb75749f4ffe95990fbe96b6956ff4e3"
+      }
+    },
+    {
+      "id": "CARD-721",
+      "deck_ids": [
+        "abomasnow"
+      ],
+      "primary_deck_id": "abomasnow",
+      "role": "partner",
+      "simulator_card_id": 721,
+      "simulator_name": "Kyogre",
+      "official_card_name": "Kyogre",
+      "expansion": "Mega Evolution",
+      "collector_number": "034/132",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/21626/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "MEG",
+      "simulator_collection_number": "34",
+      "official_expansion_code": "ME01",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/RiMjwu-Hsflur-kJsGeC/",
+      "public_variant_ids": [
+        "abomasnow"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "b6343d4241a6cbdfeb5de88f274428094890f8784b31397e476a7c4f6f38ef1a"
+      }
+    },
+    {
+      "id": "CARD-722",
+      "deck_ids": [
+        "abomasnow"
+      ],
+      "primary_deck_id": "abomasnow",
+      "role": "evolution_base",
+      "simulator_card_id": 722,
+      "simulator_name": "Snover",
+      "official_card_name": "Snover",
+      "expansion": "Mega Evolution",
+      "collector_number": "035/132",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/21627/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "MEG",
+      "simulator_collection_number": "35",
+      "official_expansion_code": "ME01",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/RiMjwu-Hsflur-kJsGeC/",
+      "public_variant_ids": [
+        "abomasnow"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "54051fd2d4b642fe09646869da120c8286a7108a063bc4ac124e6302a08fa2ba"
+      }
+    },
+    {
+      "id": "CARD-723",
+      "deck_ids": [
+        "abomasnow"
+      ],
+      "primary_deck_id": "abomasnow",
+      "role": "main_attacker",
+      "simulator_card_id": 723,
+      "simulator_name": "Mega Abomasnow ex",
+      "official_card_name": "Mega Abomasnow ex",
+      "expansion": "Mega Evolution",
+      "collector_number": "036/132",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/21628/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "MEG",
+      "simulator_collection_number": "36",
+      "official_expansion_code": "ME01",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/RiMjwu-Hsflur-kJsGeC/",
+      "public_variant_ids": [
+        "abomasnow"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "fe3888ce14a285398adfddacbe248d6c790377e4f0b85f0f753b4e7796d72add"
+      }
+    },
+    {
+      "id": "CARD-848",
+      "deck_ids": [
+        "mega-lopunny"
+      ],
+      "primary_deck_id": "mega-lopunny",
+      "role": "evolution_base",
+      "simulator_card_id": 848,
+      "simulator_name": "Buneary",
+      "official_card_name": "Buneary",
+      "expansion": "Phantasmal Flames",
+      "collector_number": "083/094",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/22193/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "PFL",
+      "simulator_collection_number": "83",
+      "official_expansion_code": "ME02",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/IkeJtv-sMrjpk-NIzhmK/",
+      "public_variant_ids": [
+        "mega-lopunny"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "458ac49befd3ec146ca751f3d50dadbf895523ddb772f2b12225a37d46a1e212"
+      }
+    },
+    {
+      "id": "CARD-849",
+      "deck_ids": [
+        "mega-lopunny"
+      ],
+      "primary_deck_id": "mega-lopunny",
+      "role": "main_attacker",
+      "simulator_card_id": 849,
+      "simulator_name": "Mega Lopunny ex",
+      "official_card_name": "Mega Lopunny ex",
+      "expansion": "Phantasmal Flames",
+      "collector_number": "084/094",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/22194/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "PFL",
+      "simulator_collection_number": "84",
+      "official_expansion_code": "ME02",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/IkeJtv-sMrjpk-NIzhmK/",
+      "public_variant_ids": [
+        "mega-lopunny"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "400cba5e14eb15f8ccd45910d20b1baed23e51f7335deaf66583a766fa821dd2"
+      }
+    },
+    {
+      "id": "CARD-305",
+      "deck_ids": [
+        "alakazam",
+        "dragapult",
+        "mega-lopunny"
+      ],
+      "primary_deck_id": "mega-lopunny",
+      "role": "evolution_base",
+      "simulator_card_id": 305,
+      "simulator_name": "Dunsparce",
+      "official_card_name": "Dunsparce",
+      "expansion": "Journey Together",
+      "collector_number": "120/159",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/17967/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "JTG",
+      "simulator_collection_number": "120",
+      "official_expansion_code": "SV09",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/ebMFzP-tAgXsb-FMItej/",
+      "public_variant_ids": [
+        "alakazam",
+        "dragapult-framework",
+        "mega-lopunny"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "cf0a2371eb4531ee5633515aae4688e22e054054df541e82f0e593ef74961aff"
+      }
+    },
+    {
+      "id": "CARD-66",
+      "deck_ids": [
+        "alakazam",
+        "dragapult",
+        "mega-lopunny"
+      ],
+      "primary_deck_id": "mega-lopunny",
+      "role": "partner",
+      "simulator_card_id": 66,
+      "simulator_name": "Dudunsparce",
+      "official_card_name": "Dudunsparce",
+      "expansion": "Temporal Forces",
+      "collector_number": "129/162",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/12219/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "TEF",
+      "simulator_collection_number": "129",
+      "official_expansion_code": "SV05",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/ebMFzP-tAgXsb-FMItej/",
+      "public_variant_ids": [
+        "alakazam",
+        "dragapult-framework",
+        "mega-lopunny"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "b5cf21e1b9b45d0b0f17dd2799a21d717a38cf3d813a92593bfabe0b2f142a9f"
+      }
+    },
+    {
+      "id": "CARD-63",
+      "deck_ids": [
+        "raging-bolt"
+      ],
+      "primary_deck_id": "raging-bolt",
+      "role": "main_attacker",
+      "simulator_card_id": 63,
+      "simulator_name": "Raging Bolt ex",
+      "official_card_name": "Raging Bolt ex",
+      "expansion": "Temporal Forces",
+      "collector_number": "123/162",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/12213/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "TEF",
+      "simulator_collection_number": "123",
+      "official_expansion_code": "SV05",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/MgIWJC-KwCKmz-aOLNKT/",
+      "public_variant_ids": [
+        "raging-bolt"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "4fdcf4d00df680a624a442f5908b46651cf0857c5113eaaa9e99104d4d70fb80"
+      }
+    },
+    {
+      "id": "CARD-96",
+      "deck_ids": [
+        "raging-bolt"
+      ],
+      "primary_deck_id": "raging-bolt",
+      "role": "partner",
+      "simulator_card_id": 96,
+      "simulator_name": "Teal Mask Ogerpon ex",
+      "official_card_name": "Teal Mask Ogerpon ex",
+      "expansion": "Twilight Masquerade",
+      "collector_number": "025/167",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/12508/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "TWM",
+      "simulator_collection_number": "25",
+      "official_expansion_code": "SV06",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/MgIWJC-KwCKmz-aOLNKT/",
+      "public_variant_ids": [
+        "raging-bolt"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "62ab5c78460044e9957a084ac4fb9d7c334fefe04164683627b84b9ee2a463f8"
+      }
+    },
+    {
+      "id": "CARD-99",
+      "deck_ids": [
+        "raging-bolt"
+      ],
+      "primary_deck_id": "raging-bolt",
+      "role": "partner",
+      "simulator_card_id": 99,
+      "simulator_name": "Hearthflame Mask Ogerpon ex",
+      "official_card_name": "Hearthflame Mask Ogerpon ex",
+      "expansion": "Twilight Masquerade",
+      "collector_number": "040/167",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/12523/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "TWM",
+      "simulator_collection_number": "40",
+      "official_expansion_code": "SV06",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/RxPyFf-qNSFbM-qrdsFi/",
+      "public_variant_ids": [
+        "raging-bolt"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "cbe95d724a2717d5c41252637b04c9d62f9947b5f6d9d70d4f0fd6b78df64247"
+      }
+    },
+    {
+      "id": "CARD-171",
+      "deck_ids": [
+        "raging-bolt"
+      ],
+      "primary_deck_id": "raging-bolt",
+      "role": "non_ex_partner",
+      "simulator_card_id": 171,
+      "simulator_name": "Raging Bolt",
+      "official_card_name": "Raging Bolt",
+      "expansion": "Stellar Crown",
+      "collector_number": "111/142",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/14087/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "SCR",
+      "simulator_collection_number": "111",
+      "official_expansion_code": "SV07",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/MgIWJC-KwCKmz-aOLNKT/",
+      "public_variant_ids": [
+        "raging-bolt"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "054bf8b3589557698d7f06fdf4ab2e074d0aabeb6c92010336dd4a8fa58a6476"
+      }
+    },
+    {
+      "id": "CARD-184",
+      "deck_ids": [
+        "raging-bolt"
+      ],
+      "primary_deck_id": "raging-bolt",
+      "role": "partner",
+      "simulator_card_id": 184,
+      "simulator_name": "Latias ex",
+      "official_card_name": "Latias ex",
+      "expansion": "Surging Sparks",
+      "collector_number": "076/191",
+      "language": "en",
+      "official_url": "https://asia.pokemon-card.com/sg/card-search/detail/16641/",
+      "source_region": "Asia Singapore (English)",
+      "verification_status": "exact_print_verified",
+      "evidence_note": "Local official CSV expansion/collector and installed cg ID/name agree. Official Asia deckbuilder print metadata supplies the same tuple and its direct edition URL. Detail-page availability is recorded separately; no art, rules text or recipe counts copied.",
+      "checked_date": "2026-12-02",
+      "simulator_expansion_code": "SSP",
+      "simulator_collection_number": "76",
+      "official_expansion_code": "SV08",
+      "print_evidence_url": "https://asia.pokemon-card.com/sg/deck-build/recipe/MgIWJC-KwCKmz-aOLNKT/",
+      "public_variant_ids": [
+        "raging-bolt"
+      ],
+      "detail_page_check": {
+        "status": "fetched_title_match",
+        "html_sha256": "3bf98a7dcbc0135d519e9f5df77f75dfd8543e0b5019c3679bcb1893272d0402"
+      }
+    }
+  ]
+}

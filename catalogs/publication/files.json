@@ -42,8 +42,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9145,
-      "sha256": "15d59626a4bd56cfc0fe1f8a6f6f515384cab4f293c684d7f1cd0c50a9b881ca"
+      "bytes": 9867,
+      "sha256": "8cd45dc9443cd9b56151370652c51e154b702d908e7015c0cd1f2b08c2633075"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -152,13 +152,13 @@
     },
     {
       "path": "docs/assets/lab.css",
-      "bytes": 24740,
-      "sha256": "fcd7f60f9b08eb533c183faa5770126d61550836896884c9236308deb97dc538"
+      "bytes": 30694,
+      "sha256": "0431f98c1cb3789f0da10676330ad1284012d8e918eb8907bf219ca60d9d5873"
     },
     {
       "path": "docs/assets/lab.js",
-      "bytes": 24223,
-      "sha256": "99a4f42ffcbb9dab722a5a04f375af2d32418b042c30b518e496305d3046890f"
+      "bytes": 36420,
+      "sha256": "55afb0a933cd96d6668213723cb24db9db2d8540d70a2b1c4f60cc7de9a0fc55"
     },
     {
       "path": "docs/data/agent-workflows.json",
@@ -167,13 +167,23 @@
     },
     {
       "path": "docs/data/competition-updates.json",
-      "bytes": 33764,
-      "sha256": "c4a940e55bee2c1302b883389045dba2fd85aa6d532170e1204b667a14343050"
+      "bytes": 33822,
+      "sha256": "b22270fc36156c687eb75544487236bd713be8cc694662821de858302303badd"
     },
     {
       "path": "docs/data/deck-atlas.json",
       "bytes": 18902,
       "sha256": "9a5e049bf0de5c2f31915f60b614608fd69e87d116147e96375b5fc25341f39c"
+    },
+    {
+      "path": "docs/data/deck-card-index.csv",
+      "bytes": 21586,
+      "sha256": "5649f1e8dbb37609d78f307336903718b390a56de99f874d01700c9285395ca8"
+    },
+    {
+      "path": "docs/data/deck-card-index.json",
+      "bytes": 52210,
+      "sha256": "c1de3674157d37d8fbd12aa088ed24abbb0afcb7fdab8da069b5b38290231ca1"
     },
     {
       "path": "docs/data/deck-covers.json",
@@ -191,19 +201,39 @@
       "sha256": "55101425661c964bda82211f330bf97d90907b9b560bfba5c70d9b2e99e6ffba"
     },
     {
+      "path": "docs/data/expansion-coverage.csv",
+      "bytes": 13419,
+      "sha256": "33d10d1b53f613ed09a6e01c9346e594d3f47cfb387c197ccff0200c4a85b814"
+    },
+    {
+      "path": "docs/data/expansion-coverage.json",
+      "bytes": 8355,
+      "sha256": "08b9a857ad8ba6bbcafb9158ed7d07078c67b935b4dfb9fca907856956c4d9fe"
+    },
+    {
+      "path": "docs/data/laic-2027-tcg-masters-top10.csv",
+      "bytes": 1641,
+      "sha256": "75d6f0c2d667b64fbe037e036d891b310553bd61503bba92a360fe3c27b8790d"
+    },
+    {
       "path": "docs/data/official-cover.json",
       "bytes": 518,
       "sha256": "6106b4c8a5d44f9dd90800f96faba5ae01898f7425758502a7f9b533c128130a"
     },
     {
       "path": "docs/data/official-databases.json",
-      "bytes": 7056,
-      "sha256": "4a92894020139210dcc23187d0f768048f93de18e5ed86afdae1457e9f39ed3e"
+      "bytes": 8505,
+      "sha256": "22cf00f2e56cccb5f88146075c62ebd6fff5495bacb5e6f809eceff611ff6cff"
     },
     {
       "path": "docs/data/worlds-2026-masters.json",
       "bytes": 1050,
       "sha256": "48eb0c25a1527bec1b7b925a74421009ab026e6891339365b8102d5b7d7cd56c"
+    },
+    {
+      "path": "docs/data/worlds-masters-history.json",
+      "bytes": 22124,
+      "sha256": "9f5e64818b5e021b59603826e8a8361dd9a013c07fb7d610b0fcfb81f3e77358"
     },
     {
       "path": "docs/downloads/decks/abomasnow.csv",
@@ -362,8 +392,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 7515,
-      "sha256": "4c479f2372adb55dcabfc607e5691db4e8e747fa56038a9bd54df865f7daa6bd"
+      "bytes": 8863,
+      "sha256": "b0035d1ec0b678caa2a644843605e157531718421588a0b9a4929a68477bd888"
     },
     {
       "path": "docs/library/01-agent-setup.md",
@@ -402,8 +432,8 @@
     },
     {
       "path": "docs/official/01-cards/README.md",
-      "bytes": 934,
-      "sha256": "bde68d416ec80baa590dd14c63f3431f4a5a085a21dba8e977c7a2cca4ac023d"
+      "bytes": 1464,
+      "sha256": "1c96a8fdfdc6bd4bb0ad2cfbcc2e66bb0baa1c8a9fc7a1785eebeff275e417b6"
     },
     {
       "path": "docs/official/02-decks/README.md",
@@ -417,8 +447,8 @@
     },
     {
       "path": "docs/official/04-organized-play/README.md",
-      "bytes": 1068,
-      "sha256": "ac476eeec9138748c21c7acdb19c63e87e5c0a552b0f9e353eacb38ed23add08"
+      "bytes": 1804,
+      "sha256": "dc888e1537840f6f88745a1100884d42ac639a15ede9fe0a400f4293fce940af"
     },
     {
       "path": "docs/official/05-rules/README.md",
@@ -433,7 +463,7 @@
     {
       "path": "docs/official/README.md",
       "bytes": 729,
-      "sha256": "537fa1a0842628ca4b4259689f3f15015abfcd87663ebaa40bb62137fad05140"
+      "sha256": "c59245ffc526aca1660cdb5d62870df096fda5202bca4dc1aab5fd57d3f7bb63"
     },
     {
       "path": "docs/research/COMPETITION_UPDATES.md",
@@ -446,9 +476,19 @@
       "sha256": "0af73a0009e44551337743c8e612c61ffafd5e31714c5b8a6381398bd117e7f4"
     },
     {
+      "path": "docs/research/DECK_CARD_INDEX.md",
+      "bytes": 5497,
+      "sha256": "3f6d70824daff054a140cddcf56b7f4a6788e6f3c8d82711f2ea7b554b673aa5"
+    },
+    {
       "path": "docs/research/DECK_COVERS.md",
       "bytes": 3653,
       "sha256": "7ffe38a52ff3fb4853ef8626e5fa409f0869fc94f0a121c11f51ee69c5cc07cc"
+    },
+    {
+      "path": "docs/research/EXPANSION_COVERAGE.md",
+      "bytes": 1676,
+      "sha256": "27bb88ab4c193f50b3fef7ed3153dbd1bbcc29d403e6d485123ff5d4bf528246"
     },
     {
       "path": "docs/research/PILOTS_AND_DECKS.md",
@@ -464,6 +504,11 @@
       "path": "docs/research/TOP10.md",
       "bytes": 5380,
       "sha256": "37af4463930ec700dac4ce7f71df12375b6e95d112c29032653f7c5a2fe2bd84"
+    },
+    {
+      "path": "docs/research/WORLDS_HISTORY.md",
+      "bytes": 3323,
+      "sha256": "ad1d24f8c04c61e1ac770e874343eab7ce4242781eabf84c39c2bca87d3a4308"
     },
     {
       "path": "requirements-official.txt",
@@ -1201,14 +1246,19 @@
       "sha256": "9aa6dbfeb60f3034d810ac5e6c3ad5e4d4c89305878107955a8825dd8f89b3a5"
     },
     {
+      "path": "tools/build_expansion_coverage.py",
+      "bytes": 6596,
+      "sha256": "557f6c8419b98e4d8331227627827c551ec1e33595a5b827f54acd84b347c683"
+    },
+    {
       "path": "tools/check_public_tree.py",
       "bytes": 3498,
       "sha256": "f31c5d302fc1a22e7458b9ef70a098805bacda90cc1186abd25ecc291c2598df"
     },
     {
       "path": "tools/check_site_data.py",
-      "bytes": 4929,
-      "sha256": "f205bbea2820a2d768af531f6600a7b6ed370098d371da46f83f93f555ebe2b8"
+      "bytes": 7649,
+      "sha256": "552be688b854e7fcbec93597043c3f3d17c9ffa7031a01dd7eaad5ec8cf1820c"
     },
     {
       "path": "tools/decks.py",

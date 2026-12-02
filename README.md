@@ -46,10 +46,14 @@ python tools/decks.py verify --manifest data/local/decks/manifest.json
 
 ## 资料按用途查找
 
+想在本地分析，可[一次下载 12 月 2 日的数据快照](https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/releases/tag/data-2026-12-02)。包含关键卡印刷编号、扩展包构成、世锦赛大师组和拉丁美洲国际赛前十，压缩包内附来源提交与各文件的 SHA-256。
+
 | 用途 | 可以取得的资料 |
 | --- | --- |
 | 查一张卡、查规则 | [官方数据库六类目录](docs/official/README.md) · [Pokémon 卡牌搜索使用说明](https://support.pokemon.com/hc/en-us/articles/360001025274-How-do-I-use-the-Trading-Card-Game-database) |
-| 对照近期赛事 | [每日同步的官方赛历](https://kingkazmax.github.io/ptcg-ai-battle-lab/#matches) · [2026 世锦赛 Masters 八强](docs/data/worlds-2026-masters.json) |
+| 对照模拟器与实体卡 | [核心卡 ID、扩展包和收藏编号](docs/research/DECK_CARD_INDEX.md) · [数据 CSV](docs/data/deck-card-index.csv) |
+| 分析牌表构成 | [11 份牌表的扩展包分布与发售日](docs/research/EXPANSION_COVERAGE.md) · [数据 CSV](docs/data/expansion-coverage.csv) |
+| 对照实体赛事 | [每日同步的官方赛历](https://kingkazmax.github.io/ptcg-ai-battle-lab/#matches) · [各届世锦赛 Masters](docs/research/WORLDS_HISTORY.md) · [圣保罗 2027 赛季拉丁美洲国际赛 Masters 前十与战绩](docs/data/laic-2027-tcg-masters-top10.csv) |
 | 查 AI 比赛策略 | [Simulation 前十与公开方案](docs/research/TOP10.md) · [榜单快照 CSV](catalogs/sources/top10_simulation_2026-11-30.csv) |
 | 配置 Agent | [安装和配置](docs/library/01-agent-setup.md) · [Prompt 原文](docs/library/02-project-prompts.md) · [分工与工作流](docs/library/03-fleet-and-skills.md) · [研究 Skill](skills/ptcg-battle-research/SKILL.md) |
 | 复查历史实验 | [时间线](docs/history/TIMELINE.md) · [模型与卡组](docs/history/MODELS_DECKS.md) · [按卡组整理的十张研究图](docs/evidence/GALLERY.md) |

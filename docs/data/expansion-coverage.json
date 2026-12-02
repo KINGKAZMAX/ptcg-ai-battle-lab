@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-12-02",
+  "date_source": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3",
+  "scope": "English release schedule, North America. Public research deck variants only.",
+  "catalog_source": "Official local EN_Card_Data.csv; joined by integer Card ID; one expansion per ID.",
+  "source_sha256": {
+    "card_catalog": "a0ea63cf7adcb65d35436ce0eb390de6e2e35654a7c67c065a45f4abaa00f373",
+    "deck_manifest": "1cce874c41dfdc048147a9fe17d0a4e3789852f595ffce72a5dcc027ae8c1b5f"
+  },
+  "items": [
+    {
+      "code": "SVI",
+      "name": "Scarlet & Violet",
+      "release_date_na": "2023-03-31",
+      "source_url": "https://press.pokemon.com/en/products/Pokemon-TCG-Scarlet-Violet",
+      "unique_card_ids": 9,
+      "card_copies": 65,
+      "by_variant": {
+        "alakazam": 3,
+        "archaludon": 8,
+        "crustle": 1,
+        "dragapult": 7,
+        "dragapult-framework": 8,
+        "grimmsnarl": 4,
+        "lucario": 2,
+        "mega-lopunny": 8,
+        "raging-bolt": 15,
+        "starmie": 9
+      }
+    },
+    {
+      "code": "PAL",
+      "name": "Paldea Evolved",
+      "release_date_na": "2023-06-09",
+      "source_url": "https://press.pokemon.com/en/products/Pokemon-TCG-Scarlet-VioletPaldea-Evolved",
+      "unique_card_ids": 1,
+      "card_copies": 25,
+      "by_variant": {
+        "alakazam": 2,
+        "archaludon": 4,
+        "dragapult": 3,
+        "dragapult-framework": 3,
+        "grimmsnarl": 2,
+        "lucario": 3,
+        "mega-lopunny": 4,
+        "raging-bolt": 2,
+        "starmie": 2
+      }
+    },
+    {
+      "code": "TEF",
+      "name": "Temporal Forces",
+      "release_date_na": "2024-03-22",
+      "source_url": "https://press.pokemon.com/en/products/Pokemon-TCG-Scarlet-VioletTemporal-Forces",
+      "unique_card_ids": 12,
+      "card_copies": 63,
+      "by_variant": {
+        "abomasnow": 1,
+        "alakazam": 6,
+        "archaludon": 10,
+        "crustle": 5,
+        "dragapult": 5,
+        "dragapult-framework": 5,
+        "grimmsnarl": 4,
+        "lucario": 1,
+        "mega-lopunny": 12,
+        "raging-bolt": 5,
+        "starmie": 9
+      }
+    },
+    {
+      "code": "TWM",
+      "name": "Twilight Masquerade",
+      "release_date_na": "2024-05-24",
+      "source_url": "https://press.pokemon.com/en/products/Pokemon-TCG-Scarlet-VioletTwilight-Masquerade",
+      "unique_card_ids": 17,
+      "card_copies": 62,
+      "by_variant": {
+        "alakazam": 6,
+        "crustle": 6,
+        "dragapult": 14,
+        "dragapult-framework": 14,
+        "grimmsnarl": 9,
+        "lucario": 4,
+        "raging-bolt": 8,
+        "starmie": 1
+      }
+    },
+    {
+      "code": "SFA",
+      "name": "Shrouded Fable",
+      "release_date_na": "2024-08-02",
+      "source_url": "https://press.pokemon.com/en/products/Pokemon-TCG-Scarlet-VioletShrouded-Fable",
+      "unique_card_ids": 3,
+      "card_copies": 19,
+      "by_variant": {
+        "alakazam": 3,
+        "archaludon": 3,
+        "dragapult": 3,
+        "dragapult-framework": 4,
+        "grimmsnarl": 3,
+        "raging-bolt": 2,
+        "starmie": 1
+      }
+    },
+    {
+      "code": "SCR",
+      "name": "Stellar Crown",
+      "release_date_na": "2024-09-13",
+      "source_url": "https://press.pokemon.com/en/products/Pokemon-TCG-Scarlet-VioletStellar-Crown",
+      "unique_card_ids": 5,
+      "card_copies": 21,
+      "by_variant": {
+        "archaludon": 4,
+        "crustle": 4,
+        "dragapult": 3,
+        "dragapult-framework": 2,
+        "mega-lopunny": 1,
+        "raging-bolt": 7
+      }
+    },
+    {
+      "code": "SSP",
+      "name": "Surging Sparks",
+      "release_date_na": "2024-11-08",
+      "source_url": "https://press.pokemon.com/en/products/Pokemon-TCG-Scarlet-VioletSurging-Sparks",
+      "unique_card_ids": 7,
+      "card_copies": 18,
+      "by_variant": {
+        "abomasnow": 2,
+        "alakazam": 1,
+        "archaludon": 4,
+        "lucario": 5,
+        "mega-lopunny": 1,
+        "raging-bolt": 3,
+        "starmie": 2
+      }
+    },
+    {
+      "code": "PRE",
+      "name": "Prismatic Evolutions",
+      "release_date_na": "2025-01-17",
+      "source_url": "https://press.pokemon.com/en/products/Pokemon-TCG-Scarlet-VioletPrismatic-Evolutions",
+      "unique_card_ids": 2,
+      "card_copies": 3,
+      "by_variant": {
+        "dragapult": 1,
+        "dragapult-framework": 1,
+        "starmie": 1
+      }
+    },
+    {
+      "code": "JTG",
+      "name": "Journey Together",
+      "release_date_na": "2025-03-28",
+      "source_url": "https://press.pokemon.com/en/products/Pokemon-TCG-Scarlet-Violet-Journey-Together",
+      "unique_card_ids": 7,
+      "card_copies": 21,
+      "by_variant": {
+        "alakazam": 3,
+        "crustle": 4,
+        "dragapult": 6,
+        "dragapult-framework": 1,
+        "mega-lopunny": 7
+      }
+    },
+    {
+      "code": "DRI",
+      "name": "Destined Rivals",
+      "release_date_na": "2025-05-30",
+      "source_url": "https://press.pokemon.com/en/products/Pokemon-TCG-Scarlet-VioletDestined-Rivals",
+      "unique_card_ids": 11,
+      "card_copies": 31,
+      "by_variant": {
+        "alakazam": 2,
+        "crustle": 10,
+        "dragapult": 1,
+        "grimmsnarl": 18
+      }
+    },
+    {
+      "code": "BLK",
+      "name": "Black Bolt",
+      "release_date_na": "2025-07-18",
+      "source_url": "https://press.pokemon.com/en/products/Pokemon-TCG-Scarlet-VioletBlack-Bolt-and-Scarlet-VioletWhite-Flare",
+      "unique_card_ids": 2,
+      "card_copies": 8,
+      "by_variant": {
+        "crustle": 4,
+        "mega-lopunny": 4
+      }
+    },
+    {
+      "code": "WHT",
+      "name": "White Flare",
+      "release_date_na": "2025-07-18",
+      "source_url": "https://press.pokemon.com/en/products/Pokemon-TCG-Scarlet-VioletBlack-Bolt-and-Scarlet-VioletWhite-Flare",
+      "unique_card_ids": 2,
+      "card_copies": 11,
+      "by_variant": {
+        "alakazam": 4,
+        "mega-lopunny": 4,
+        "starmie": 3
+      }
+    },
+    {
+      "code": "MEG",
+      "name": "Mega Evolution",
+      "release_date_na": "2025-09-26",
+      "source_url": "https://press.pokemon.com/en/products/Pokemon-TCG-Mega-Evolution-49281",
+      "unique_card_ids": 19,
+      "card_copies": 105,
+      "by_variant": {
+        "abomasnow": 18,
+        "alakazam": 11,
+        "archaludon": 8,
+        "crustle": 4,
+        "dragapult": 4,
+        "dragapult-framework": 6,
+        "grimmsnarl": 4,
+        "lucario": 29,
+        "mega-lopunny": 8,
+        "raging-bolt": 4,
+        "starmie": 9
+      }
+    },
+    {
+      "code": "PFL",
+      "name": "Phantasmal Flames",
+      "release_date_na": "2025-11-14",
+      "source_url": "https://press.pokemon.com/en/products/Pokemon-TCG-Mega-EvolutionPhantasmal-Flames",
+      "unique_card_ids": 5,
+      "card_copies": 23,
+      "by_variant": {
+        "alakazam": 8,
+        "archaludon": 3,
+        "crustle": 4,
+        "dragapult": 1,
+        "mega-lopunny": 7
+      }
+    },
+    {
+      "code": "ASC",
+      "name": "Ascended Heroes",
+      "release_date_na": "2026-01-30",
+      "source_url": "https://press.pokemon.com/en/products/Pokemon-TCG-Mega-EvolutionAscended-Heroes",
+      "unique_card_ids": 5,
+      "card_copies": 18,
+      "by_variant": {
+        "abomasnow": 4,
+        "alakazam": 1,
+        "crustle": 4,
+        "grimmsnarl": 2,
+        "starmie": 7
+      }
+    },
+    {
+      "code": "POR",
+      "name": "Perfect Order",
+      "release_date_na": "2026-03-27",
+      "source_url": "https://press.pokemon.com/en/products/Pokkemon-TCG-Mega-EvolutionPerfect-Order",
+      "unique_card_ids": 7,
+      "card_copies": 45,
+      "by_variant": {
+        "alakazam": 8,
+        "archaludon": 4,
+        "crustle": 6,
+        "dragapult": 4,
+        "dragapult-framework": 6,
+        "grimmsnarl": 4,
+        "lucario": 2,
+        "mega-lopunny": 4,
+        "starmie": 7
+      }
+    },
+    {
+      "code": "SVE",
+      "name": "Scarlet & Violet Energies",
+      "release_date_na": null,
+      "source_url": null,
+      "unique_card_ids": 8,
+      "card_copies": 122,
+      "by_variant": {
+        "abomasnow": 35,
+        "alakazam": 2,
+        "archaludon": 12,
+        "crustle": 8,
+        "dragapult": 8,
+        "dragapult-framework": 10,
+        "grimmsnarl": 10,
+        "lucario": 14,
+        "raging-bolt": 14,
+        "starmie": 9
+      }
+    }
+  ]
+}

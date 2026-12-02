@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_date": "2026-12-01",
+  "checked_date": "2026-12-02",
   "categories": [
     {"id":"cards","label":"卡牌与产品","dir":"01-cards"},
     {"id":"decks","label":"牌组与策略","dir":"02-decks"},
@@ -33,6 +33,10 @@
     {"id":"DB-21","category":"rules","title":"Simulation 比赛规则","lang":"EN","summary":"官方比赛数据使用、提交和适用条款。","url":"https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/rules","access":"官方适用条款"},
     {"id":"DB-22","category":"assets","title":"Pokémon TCG Mega Evolution 官方媒体库","lang":"EN","summary":"官方媒体站的扩展包、产品图片和卡图来源。","url":"https://press.pokemon.com/en/Pokemon-TCG-Mega-Evolution-49281","access":"限资讯及编辑用途"},
     {"id":"DB-23","category":"assets","title":"官方素材使用条件","lang":"EN","summary":"媒体素材仅限条款允许的资讯和编辑用途。","url":"https://press.pokemon.com/en/Assets-Use-Terms","access":"官方媒体条款"},
-    {"id":"DB-24","category":"assets","title":"Pokémon 官方扩展包站","lang":"EN","summary":"实体集换式卡牌的官方扩展包、产品和发售展示。","url":"https://tcg.pokemon.com/en-us/","access":"官方页面"}
+    {"id":"DB-24","category":"assets","title":"Pokémon 官方扩展包站","lang":"EN","summary":"实体集换式卡牌的官方扩展包、产品和发售展示。","url":"https://tcg.pokemon.com/en-us/","access":"官方页面"},
+    {"id":"DB-25","category":"cards","title":"英文扩展包发售日与牌表构成","lang":"EN","summary":"按扩展包或牌表版本统计 660 个卡位，发售日期来自官方北美产品日历。","url":"https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3","access":"可下载 JSON / CSV","local":"docs/research/EXPANSION_COVERAGE.md"},
+    {"id":"DB-26","category":"cards","title":"训练用卡牌 ID 与实体印刷编号","lang":"EN","summary":"对照 38 张关键卡的模拟器 ID、扩展包、收藏编号及官方出处。","url":"https://asia.pokemon-card.com/sg/card-search/","access":"可下载 JSON / CSV","local":"docs/research/DECK_CARD_INDEX.md"},
+    {"id":"DB-27","category":"organized-play","title":"历届世锦赛 Masters 名次与卡组","lang":"EN","summary":"按年份查官方 Masters 最终名次，已核验的卡组有独立出处。","url":"https://worlds.2024.pokemon.com/en-us/news/world-championships-winners/","access":"官方结果及历史索引","local":"docs/research/WORLDS_HISTORY.md"},
+    {"id":"DB-28","category":"organized-play","title":"2027 拉丁美洲国际锦标赛 · TCG Masters 前十","lang":"PT","summary":"圣保罗，2026-11-20 至 11-22，收录最终排名与胜负平场数。","url":"https://championships.pokemon.com/pt-br/events/internationals/2027/sao-paulo?pillar=tcg","access":"公开成绩 CSV","local":"docs/data/laic-2027-tcg-masters-top10.csv"}
   ]
 }

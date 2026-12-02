@@ -11,7 +11,8 @@ const byId = id => document.getElementById(id);
 const repoURL = path => REPO + '/blob/main/' + path;
 const seq = value => String(value).padStart(2, '0');
 const localLabels = {...extraDecks};
-const collections = {decks:[], covers:{}, downloads:{items:[]}, workflow:[], gallery:[]};
+const collections = {decks:[], covers:{}, downloads:{items:[]}, workflow:[], gallery:[], worlds:[], cardIndex:[]};
+const cardVerificationLabels = {exact_print_verified:'同印刷已核验', same_card_print_reference:'同卡印刷参考', name_match_only:'仅名称匹配', unresolved:'尚未核实'};
 const dialog = byId('detail');
 let modalRoute = '';
 
@@ -221,6 +222,31 @@ function openDeck(deck) {
     cards.append(node('h3', '牌表构成 · ' + count + ' 张'), node('p', '编号使用比赛模拟器的 cardId。不同研究变体以下载文件为准。', 'detail-note'), list);
     content.push(cards);
   }
+  const mappedCards = collections.cardIndex.filter(item => (item.deck_ids || []).includes(deck.id));
+  if (mappedCards.length) {
+    const crosswalk = node('section', undefined, 'detail-section');
+    crosswalk.append(node('h3', '官方卡牌与模拟器对照'),
+      node('p', '这是该卡组已整理的部分核心卡索引。核验状态逐卡显示，实际印刷与模拟器配置须分别确认。', 'detail-note'),
+      cardIndexTable(mappedCards));
+    const links = node('div', undefined, 'detail-links');
+    links.append(downloadLink('完整索引 JSON', 'data/deck-card-index.json'), downloadLink('完整索引 CSV', 'data/deck-card-index.csv'));
+    crosswalk.append(links);
+    content.push(crosswalk);
+  }
+  const worldsRows = collections.worlds.flatMap(event => event.top8.filter(item => worldsDeckIds(item).includes(deck.id)).map(item => ({event, item})));
+  if (worldsRows.length) {
+    const worlds = node('section', undefined, 'detail-section');
+    worlds.append(node('h3', '同原型的官方世锦赛记录'), node('p', '仅按官方明确记载的卡组原型关联；比赛牌表与本地研究变体需要分别查看。', 'detail-note'));
+    const list = node('ul', undefined, 'deck-worlds-links');
+    for (const {event, item} of worldsRows) {
+      const row = node('li');
+      row.append(node('span', event.year + ' · ' + (item.placement_label || '#' + item.placement) + ' · ' + item.deck_archetype), ' ',
+        link('官方原型来源', item.deck_source_url || item.source_url || event.source_url));
+      list.append(row);
+    }
+    worlds.append(list);
+    content.push(worlds);
+  }
   const related = node('section', undefined, 'detail-section');
   related.append(node('h3', '相关工作流与研究图'));
   const relatedGroup = node('div', undefined, 'detail-links');
@@ -349,10 +375,169 @@ function buildEvents(data) {
   render('all');
 }
 
-function buildWorlds(data) {
-  const list = node('ul');
-  for (const item of data.items) list.append(node('li', item.stage + ' · ' + item.deck + ' · ' + item.player));
-  byId('worlds-list').append(list, link('官网完整结果和牌表', data.source_url));
+function worldsDeckIds(item) {
+  const id = Object.hasOwn(item, 'research_deck_id') ? item.research_deck_id : item.deck_id;
+  return id && collections.decks.some(deck => deck.id === id) ? [id] : [];
+}
+
+function renderWorldsEvent(event) {
+  const card = node('article', undefined, 'worlds-event');
+  card.dataset.year = event.year;
+  const header = node('div', undefined, 'worlds-event-heading');
+  const title = node('div');
+  title.append(node('span', event.year, 'worlds-year'), node('h4', event.title || event.event || 'Pokémon World Championships · Masters'));
+  const facts = [event.location, [event.start_date, event.end_date].filter(Boolean).join(' 至 ')].filter(Boolean).join(' · ');
+  if (facts) title.append(node('p', facts, 'detail-note'));
+  header.append(title, link('官方赛事来源', event.source_url, 'textlink'));
+  const verified = event.top8.filter(item => item.deck_archetype).length;
+  card.append(header, node('p', event.top8.length + ' 条名次记录 · ' + verified + ' 条已核实卡组原型' + (event.has_full_decklist ? ' · 官方页有完整牌表' : ' · 此历史索引不含完整 60 张牌表'), 'detail-note'));
+  const list = node('ul', undefined, 'worlds-standings');
+  for (const item of event.top8) {
+    const row = node('li');
+    const place = node('span', event.from_legacy_snapshot ? item.placement_label : '#' + item.placement, 'worlds-place');
+    if (item.placement_label) place.title = item.placement_label;
+    row.append(place);
+    const text = node('div', undefined, 'worlds-row-copy');
+    text.append(node('strong', item.deck_archetype || '卡组原型尚未核实'));
+    const finish = {champion:'冠军', runner_up:'亚军', finalist:'亚军', semifinalist:'四强', quarterfinalist:'八强'}[item.finish_stage];
+    if (item.public_display_name || finish) text.append(node('span', [item.public_display_name, finish].filter(Boolean).join(' · '), 'worlds-player'));
+    const links = node('div', undefined, 'worlds-row-links');
+    links.append(link('名次来源', item.source_url || event.source_url));
+    if (item.deck_source_url) links.append(link('原型来源', item.deck_source_url));
+    for (const id of worldsDeckIds(item)) links.append(routeLink('同原型研究卡组', '#deck/' + id));
+    text.append(links);
+    row.append(text);
+    list.append(row);
+  }
+  card.append(list);
+  return card;
+}
+
+async function loadWorldsArchive() {
+  const results = await Promise.allSettled([getJSON('worlds-masters-history'), getJSON('worlds-2026-masters')]);
+  const events = results[0].status === 'fulfilled' ? (results[0].value.events || []).filter(event => event.top8?.length).map(event => ({...event, top8:event.top8})) : [];
+  if (results[1].status === 'fulfilled' && !events.some(event => Number(event.year) === 2026)) {
+    const legacy = results[1].value;
+    events.push({year:2026, event:legacy.event, source_url:legacy.source_url, has_full_decklist:true, from_legacy_snapshot:true,
+      top8:legacy.items.map(item => ({placement:item.place, placement_label:item.stage, public_display_name:item.player, deck_archetype:item.deck, deck_id:item.deck_id, source_url:legacy.source_url, deck_source_url:legacy.source_url}))});
+  }
+  collections.worlds = events.sort((a, b) => Number(b.year) - Number(a.year));
+  const years = [...new Set(events.map(event => String(event.year)))];
+  if (!years.length) {
+    byId('worlds-coverage').textContent = '世锦赛档案暂不可读取，可使用官方赛事来源。';
+    loadError('worlds-masters-history', 'worlds-list');
+    return;
+  }
+  const missing = [2023, 2024, 2025, 2026].filter(year => !years.includes(String(year)));
+  byId('worlds-coverage').textContent = '已收录 ' + years.join('、') + ' 年的可核验资料。' + (missing.length ? '尚未收录 ' + missing.join('、') + ' 年完整档案。' : '本索引只覆盖上述年份。') + ' 未核实原型保留为空。';
+  const render = selected => show('worlds-list', collections.worlds.filter(event => selected === 'all' || String(event.year) === selected), renderWorldsEvent);
+  filters('worlds-year-filters', years.map(year => [year, year + ' 年']), render);
+  render('all');
+}
+
+function cardIndexTable(items) {
+  const region = node('div', undefined, 'crosswalk-table-wrap');
+  region.tabIndex = 0;
+  region.setAttribute('role', 'region');
+  region.setAttribute('aria-label', '逐卡官方映射，可横向滚动查看所有字段');
+  const table = node('table', undefined, 'crosswalk-table');
+  const caption = node('caption', '已整理的核心卡对照；不代表官方数据库全量或某套牌表的全部卡牌。');
+  const head = node('thead');
+  const headings = node('tr');
+  for (const label of ['卡牌名称', '模拟器 ID', '印刷资料', '核验状态与依据', '官方卡页']) {
+    const cell = node('th', label);
+    cell.scope = 'col';
+    headings.append(cell);
+  }
+  head.append(headings);
+  const body = node('tbody');
+  for (const item of items) {
+    const row = node('tr');
+    const name = node('td');
+    name.append(node('strong', item.official_card_name || item.simulator_name || '待确认卡名'));
+    if (item.simulator_name && item.simulator_name !== item.official_card_name) name.append(node('small', item.simulator_name));
+    const status = node('td');
+    const badge = node('span', cardVerificationLabels[item.verification_status] || '尚未核实', 'verification-badge');
+    badge.dataset.status = item.verification_status;
+    status.append(badge);
+    if (item.evidence_note) status.append(node('small', item.evidence_note));
+    const source = node('td');
+    source.append(item.official_url ? link('官方卡页', item.official_url) : node('span', '等待核验'));
+    if (item.print_evidence_url) source.append(node('br'), link('印刷核对来源', item.print_evidence_url));
+    row.append(name, node('td', item.simulator_card_id ?? '—'), node('td', [item.expansion, item.collector_number, item.language].filter(value => value !== undefined && value !== null && value !== '').join(' · ') || '待核实'), status, source);
+    body.append(row);
+  }
+  table.append(caption, head, body);
+  region.append(table);
+  return region;
+}
+
+function buildCardIndex(data) {
+  collections.cardIndex = data.items || [];
+  const exact = collections.cardIndex.filter(item => item.verification_status === 'exact_print_verified').length;
+  byId('crosswalk-summary').textContent = collections.cardIndex.length + ' 条核心卡索引，其中 ' + exact + ' 条同印刷已核验。其余匹配状态逐卡保留，不能仅凭同名替代印刷核对。';
+  byId('crosswalk-downloads').replaceChildren(downloadLink('JSON 索引', 'data/deck-card-index.json'), downloadLink('CSV 索引', 'data/deck-card-index.csv'));
+  const controls = byId('crosswalk-controls');
+  controls.replaceChildren();
+  const searchLabel = node('label', undefined, 'crosswalk-search');
+  searchLabel.append(node('span', '卡牌名称 / 模拟器 ID'));
+  const input = node('input');
+  input.type = 'search';
+  input.placeholder = '如 Archaludon、190 或 SSP';
+  input.id = 'crosswalk-search';
+  searchLabel.append(input);
+  const deckLabel = node('label', undefined, 'select-control');
+  deckLabel.append(node('span', '卡组'));
+  const deckSelect = node('select');
+  deckSelect.id = 'crosswalk-deck';
+  const allDecks = node('option', '全部卡组'); allDecks.value = 'all'; deckSelect.append(allDecks);
+  for (const deck of collections.decks.filter(deck => collections.cardIndex.some(item => (item.deck_ids || []).includes(deck.id)))) {
+    const option = node('option', '#' + seq(deck.order) + ' ' + deck.zh); option.value = deck.id; deckSelect.append(option);
+  }
+  deckLabel.append(deckSelect);
+  const statusLabel = node('label', undefined, 'select-control');
+  statusLabel.append(node('span', '核验状态'));
+  const statusSelect = node('select');
+  statusSelect.id = 'crosswalk-status';
+  const allStatus = node('option', '全部核验状态'); allStatus.value = 'all'; statusSelect.append(allStatus);
+  for (const [value, text] of Object.entries(cardVerificationLabels)) {
+    if (collections.cardIndex.some(item => item.verification_status === value)) { const option = node('option', text); option.value = value; statusSelect.append(option); }
+  }
+  statusLabel.append(statusSelect);
+  controls.append(searchLabel, deckLabel, statusLabel);
+  let showAll = false;
+  const render = () => {
+    const query = input.value.trim().toLocaleLowerCase().replace(/^(?:id|card):\s*/, '');
+    const simulatorIdQuery = /^\d+$/.test(query);
+    const rows = collections.cardIndex.filter(item => (deckSelect.value === 'all' || (item.deck_ids || []).includes(deckSelect.value)) &&
+      (statusSelect.value === 'all' || item.verification_status === statusSelect.value) &&
+      (simulatorIdQuery ? String(item.simulator_card_id) === query : [item.simulator_card_id, item.simulator_name, item.official_card_name, item.expansion, item.collector_number, item.simulator_expansion_code, item.official_expansion_code].join(' ').toLocaleLowerCase().includes(query)));
+    const visible = showAll ? rows : rows.slice(0, 8);
+    byId('crosswalk-results').textContent = rows.length + ' / ' + collections.cardIndex.length + ' 条映射' + (visible.length < rows.length ? ' · 先显示前 8 条' : '');
+    const result = byId('crosswalk-list');
+    result.replaceChildren(visible.length ? cardIndexTable(visible) : node('p', '没有符合此筛选的已整理卡牌。', 'empty'));
+    if (rows.length > 8) {
+      const expand = node('button', showAll ? '收起至前 8 条' : '展开全部匹配卡牌（' + rows.length + ' 条）', 'chip crosswalk-expand');
+      expand.id = 'crosswalk-toggle';
+      expand.type = 'button';
+      expand.setAttribute('aria-controls', 'crosswalk-list');
+      expand.setAttribute('aria-expanded', String(showAll));
+      expand.addEventListener('click', () => { showAll = !showAll; render(); document.getElementById('crosswalk-toggle').focus(); });
+      result.append(expand);
+    }
+  };
+  const changed = () => { showAll = false; render(); };
+  input.addEventListener('input', changed); deckSelect.addEventListener('change', changed); statusSelect.addEventListener('change', changed);
+  render();
+}
+
+async function loadCardIndex() {
+  try { buildCardIndex(await getJSON('deck-card-index')); }
+  catch (error) {
+    console.warn('Unable to load deck-card-index', error);
+    byId('crosswalk-summary').textContent = '逐卡映射暂不可读取，请查看索引原文件或官方卡牌数据库。';
+    loadError('deck-card-index', 'crosswalk-list');
+  }
 }
 
 function groupFilters(id, rows, deckIds, render) {
@@ -484,7 +669,8 @@ async function start() {
     load('official-cover', buildOfficialCover, 'official-cover'),
     load('official-databases', buildData, 'data-grid'),
     load('competition-updates', buildEvents, 'event-list'),
-    load('worlds-2026-masters', buildWorlds, 'worlds-list'),
+    atlas.then(() => loadWorldsArchive()),
+    atlas.then(() => loadCardIndex()),
     atlas.then(() => load('agent-workflows', buildWorkflow, 'workflow-list')),
     atlas.then(() => load('evidence-gallery', buildGallery, 'gallery-grid'))
   ]);

@@ -1,6 +1,7 @@
 """Check the public site's local sources and stable browsing keys."""
 
 import collections
+import csv
 import hashlib
 import json
 from pathlib import Path
@@ -63,6 +64,58 @@ def check_downloads(decks):
         assert collections.Counter(cards) == {row['id']: row['count'] for row in entry['composition']}, key
 
 
+def csv_rows(filename):
+    with (DOCS / 'data' / filename).open(encoding='utf-8-sig', newline='') as source:
+        return list(csv.DictReader(source))
+
+
+def check_research_tables(decks):
+    report = load('expansion-coverage')
+    expansion = report['items']
+    assert report['source_sha256']['deck_manifest'] == hashlib.sha256(
+        (DOCS / 'downloads/decks/manifest.json').read_bytes()).hexdigest()
+    unique(expansion, 'code')
+    public = {row['id'] for row in load('deck-downloads')['items'] if row['access'] == 'public_bundle'}
+    coverage = {}
+    totals = collections.Counter()
+    for group in expansion:
+        counts = group['by_variant']
+        assert 0 < group['unique_card_ids'] <= group['card_copies'] == sum(counts.values())
+        assert all(key in public and count > 0 for key, count in counts.items())
+        totals.update(counts)
+        coverage.update({(group['code'], key): count for key, count in counts.items()})
+    assert totals == {key: 60 for key in public}
+    rows = csv_rows('expansion-coverage.csv')
+    assert len(rows) == len(coverage)
+    assert coverage == {(r['code'], r['variant_id']): int(r['card_copies']) for r in rows}
+
+    cards = load('deck-card-index')['items']
+    unique(cards, 'id')
+    assert {deck_id for card in cards for deck_id in card['deck_ids']} == {deck['id'] for deck in decks}
+    exported = csv_rows('deck-card-index.csv')
+    assert len(exported) == len(cards)
+    by_id = {row['id']: row for row in exported}
+    assert set(by_id) == {row['id'] for row in cards}
+    for card in cards:
+        assert int(card['simulator_card_id']) > 0 and card['official_url'].startswith('https://'), card['id']
+        for field in ('simulator_card_id', 'expansion', 'collector_number', 'official_url', 'verification_status'):
+            assert by_id[card['id']][field] == str(card[field]), card['id']
+
+    history = load('worlds-masters-history')
+    source_urls = {source['url'] for source in history['sources']}
+    for event in history['events']:
+        assert event['division'] == 'Masters' and event['start_date'] <= event['end_date']
+        assert [row['placement'] for row in event['top8']] == list(range(1, 9))
+        for row in event['top8']:
+            assert row['public_display_name'] and row['source_url'] in source_urls
+            if row['deck_archetype']:
+                assert row['deck_source_url'] in source_urls
+    laic = csv_rows('laic-2027-tcg-masters-top10.csv')
+    assert [int(row['place']) for row in laic] == list(range(1, 11))
+    assert all(row['division'] == 'TCG Masters' and
+               all(int(row[field]) >= 0 for field in ('wins', 'losses', 'ties')) for row in laic)
+
+
 def main():
     decks = load('deck-atlas')['items']
     gallery = load('evidence-gallery')['items']
@@ -77,6 +130,7 @@ def main():
         assert sorted(row['order'] for row in rows) == list(range(1, len(rows) + 1))
     check_deck_covers(decks)
     check_downloads(decks)
+    check_research_tables(decks)
     for deck in decks:
         for key in ('file', 'agent'):
             if key in deck:

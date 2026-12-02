@@ -6,8 +6,8 @@
   <meta name="description" content="按编号浏览 11 套 PTCG 卡组：官方角色与卡牌图、60 张牌表、Agent 源码、本地训练方法及真实研究证据。">
   <meta name="theme-color" content="#2455a4">
   <title>PTCG Battle Lab · 卡组图鉴</title>
-  <link rel="stylesheet" href="assets/lab.css?v=4">
-  <script src="assets/lab.js?v=3" defer></script>
+  <link rel="stylesheet" href="assets/lab.css?v=5">
+  <script src="assets/lab.js?v=5" defer></script>
 </head>
 <body>
   <a class="skip" href="#decks">跳至卡组图鉴</a>
@@ -34,11 +34,14 @@
       <section id="data" class="section" aria-labelledby="data-title">
         <div class="section-heading"><div><p class="eyebrow">OFFICIAL DATA</p><h2 id="data-title">官方数据库 <span id="source-count" class="count">–</span></h2><p>卡牌、牌表、比赛数据、规则与素材的官方入口。</p></div><a class="textlink" href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/tree/main/docs/official">查看分类目录</a></div>
         <div id="data-filters" class="filters" role="group" aria-label="数据库分类"></div><div id="data-grid" class="resource-grid"></div>
+        <div class="data-index-links"><strong>可下载的研究索引</strong><a href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/docs/research/EXPANSION_COVERAGE.md">按扩展包查牌表</a><a href="data/expansion-coverage.json" download>扩展包覆盖 JSON</a><a href="data/worlds-masters-history.json" download>世锦赛历史 JSON</a><a href="#crosswalk">官方卡牌与模拟器映射</a></div>
+        <section id="crosswalk" class="crosswalk-panel" aria-labelledby="crosswalk-title"><div class="subsection-heading"><div><h3 id="crosswalk-title">官方牌表与模拟器卡牌映射</h3><p id="crosswalk-summary" class="detail-note">正在读取逐卡核验索引…</p></div><div id="crosswalk-downloads" class="detail-links"></div></div><div id="crosswalk-controls" class="crosswalk-controls"></div><div id="crosswalk-results" class="result-count" role="status"></div><div id="crosswalk-list"></div></section>
       </section>
       <section id="matches" class="section" aria-labelledby="matches-title">
         <div class="section-heading"><div><p class="eyebrow">COMPETITIVE PLAY</p><h2 id="matches-title">比赛与世界赛</h2><p>官方赛程、世锦赛牌表与 Kaggle AI 赛道。</p></div><a class="textlink" href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/docs/research/TOP10.md">Simulation Top 10</a></div>
         <div class="feed-heading"><div id="match-filters" class="filters" role="group" aria-label="赛事分类"></div><p id="feed-status" class="feed-status" role="status">正在读取官方来源的同步记录…</p></div>
-        <div id="event-list" class="event-list"></div><details class="workflow worlds"><summary>2026 世锦赛 TCG Masters 八强卡组</summary><div id="worlds-list"></div></details>
+        <div id="event-list" class="event-list"></div>
+        <section id="worlds" class="worlds-archive" aria-labelledby="worlds-title"><div class="subsection-heading"><div><h3 id="worlds-title">历年世锦赛 · TCG Masters</h3><p id="worlds-coverage" class="detail-note">正在核对已收录年份与官方原型…</p></div><a class="textlink" href="data/worlds-masters-history.json" download>下载历史索引 JSON</a></div><div id="worlds-year-filters" class="filters" role="group" aria-label="按世锦赛年份筛选"></div><div id="worlds-list" class="worlds-list"></div></section>
       </section>
       <section id="workflows" class="section" aria-labelledby="workflows-title">
         <div class="section-heading"><div><p class="eyebrow">AGENT PLAYBOOK</p><h2 id="workflows-title">Skill、Prompt 与 Agent</h2><p>本地角色配置、真实提示词与可复用的训练流程。</p></div><a class="textlink" href="https://github.com/KINGKAZMAX/ptcg-ai-battle-lab/blob/main/docs/library/05-deck-training.md">训练复现指南</a></div>

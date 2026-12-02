@@ -33,3 +33,11 @@ JA · 官方在线查询
 简中 · 官方产品目录
 
 - [官方来源](https://www.pokemon.cn/products_category/products)
+
+## DB-25 · 扩展包发售日与研究牌表构成
+
+按版本查看实体扩展包在公开研究牌表中的张数。北美官方产品日历提供发售日期。[使用示例与重建命令](../../research/EXPANSION_COVERAGE.md) · [统计 CSV](../../data/expansion-coverage.csv)
+
+## DB-26 · 模拟器卡牌 ID 与实体印刷编号
+
+从研究用数字 ID 查到关键卡的扩展包、收藏编号和卡牌出处。[字段与核对方法](../../research/DECK_CARD_INDEX.md) · [卡牌 JSON](../../data/deck-card-index.json)
