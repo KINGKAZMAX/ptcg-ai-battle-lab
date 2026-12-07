@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T08:51:31Z",
-  "verified_at": "2026-12-06T08:51:31Z",
+  "generated_at": "2026-12-07T09:49:18Z",
+  "verified_at": "2026-12-07T09:49:18Z",
   "reviewed_date": "2026-12-01",
   "timezone": "Asia/Hong_Kong",
   "status": "partial",
@@ -85,7 +85,7 @@
       ],
       "location": "San Francisco, California",
       "format": "TCG Standard — regulation mark H or higher",
-      "checked_at": "2026-12-06T08:51:31Z",
+      "checked_at": "2026-12-07T09:49:18Z",
       "sync_status": "ok",
       "verification_mode": "reviewed_primary_sources_2026-12-01"
     },
@@ -104,7 +104,7 @@
       "source_ids": [
         "season-2027"
       ],
-      "checked_at": "2026-12-06T08:51:31Z",
+      "checked_at": "2026-12-07T09:49:18Z",
       "sync_status": "ok",
       "verification_mode": "reviewed_primary_sources_2026-12-01"
     },
@@ -123,33 +123,9 @@
       "source_ids": [
         "official-calendar"
       ],
-      "checked_at": "2026-12-06T08:51:31Z",
+      "checked_at": "2026-12-07T09:49:18Z",
       "sync_status": "ok",
       "verification_mode": "reviewed_primary_sources_2026-12-01"
-    },
-    {
-      "id": "calendar-c8be8b6b9b6c",
-      "category": "regional_calendar",
-      "title": "2027 Las Vegas Pokémon Regional Championships",
-      "title_zh": "2027 Las Vegas Pokémon Regional Championships",
-      "url": "https://championships.pokemon.com/en-us/events/regionals/2027/las-vegas",
-      "status": "reference",
-      "summary_zh": "官方赛历条目；日期、报名、赛制以详情页为准。",
-      "summary_en": "Official calendar listing. Check event details for dates, registration and format.",
-      "date_display": "Dec. 4–6",
-      "season": "2027",
-      "location": "Las Vegas, NV",
-      "region": "northamerica",
-      "event_type": "regional",
-      "start_date": null,
-      "submission_deadline": null,
-      "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
-      "sync_status": "ok",
-      "source_ids": [
-        "official-calendar"
-      ],
-      "date_note": "Season year is not necessarily calendar year; display range is retained without guessing an ISO date."
     },
     {
       "id": "calendar-df48092c52f3",
@@ -168,7 +144,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -192,7 +168,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -216,7 +192,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -240,7 +216,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -264,7 +240,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -288,7 +264,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -312,7 +288,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -336,7 +312,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -360,7 +336,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -384,7 +360,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -408,7 +384,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -432,7 +408,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -456,7 +432,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -480,7 +456,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -504,7 +480,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -528,7 +504,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -552,7 +528,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -576,7 +552,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -600,7 +576,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -624,7 +600,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -648,7 +624,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -672,7 +648,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -696,7 +672,7 @@
       "start_date": null,
       "submission_deadline": null,
       "end_date": null,
-      "checked_at": "2026-12-06T08:51:30Z",
+      "checked_at": "2026-12-07T09:49:17Z",
       "sync_status": "ok",
       "source_ids": [
         "official-calendar"
@@ -708,7 +684,7 @@
     {
       "id": "ai-simulation",
       "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle",
-      "last_attempt_at": "2026-12-06T08:51:30Z",
+      "last_attempt_at": "2026-12-07T09:49:17Z",
       "http_status": 200,
       "status": "metadata_only",
       "error": "Public app shell; reviewed facts retained, timeline not refreshed.",
@@ -719,7 +695,7 @@
     {
       "id": "ai-strategy",
       "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy",
-      "last_attempt_at": "2026-12-06T08:51:30Z",
+      "last_attempt_at": "2026-12-07T09:49:17Z",
       "http_status": 200,
       "status": "metadata_only",
       "error": "Public app shell; reviewed facts retained, timeline not refreshed.",
@@ -730,7 +706,7 @@
     {
       "id": "ai-playground",
       "url": "https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground",
-      "last_attempt_at": "2026-12-06T08:51:30Z",
+      "last_attempt_at": "2026-12-07T09:49:17Z",
       "http_status": 200,
       "status": "metadata_only",
       "error": "Public app shell; reviewed facts retained, timeline not refreshed.",
@@ -741,35 +717,35 @@
     {
       "id": "worlds-tcg-2026",
       "url": "https://www.pokemon.com/uk/play-pokemon/worlds/2026/tcg-masters",
-      "last_attempt_at": "2026-12-06T08:51:30Z",
+      "last_attempt_at": "2026-12-07T09:49:17Z",
       "http_status": 200,
       "content_sha256": "66964b6350aacb8d139f767cb7e782d700fed7590d2fb470321116891570d756",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T08:51:30Z",
+      "last_success_at": "2026-12-07T09:49:17Z",
       "last_changed_at": "2026-12-01T09:59:08Z"
     },
     {
       "id": "season-2027",
       "url": "https://championships.pokemon.com/en-us/about/2027-season-changes",
-      "last_attempt_at": "2026-12-06T08:51:30Z",
+      "last_attempt_at": "2026-12-07T09:49:17Z",
       "http_status": 200,
       "content_sha256": "35575aab3a31e0e06cf3f291ae2e7d3af334697f43f0fe8e37435cdce7123fa6",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T08:51:30Z",
+      "last_success_at": "2026-12-07T09:49:17Z",
       "last_changed_at": "2026-12-01T09:59:08Z"
     },
     {
       "id": "official-calendar",
       "url": "https://championships.pokemon.com/api/events.json?locale=en-us",
-      "last_attempt_at": "2026-12-06T08:51:30Z",
+      "last_attempt_at": "2026-12-07T09:49:17Z",
       "http_status": 200,
-      "content_sha256": "92824fc76a40958bd4eafafac6a04569e4a25a642df02079c8e2caca74c06e54",
+      "content_sha256": "d235cbdc107897b85094faa24dc54ae5ed5555be2d939a6383d9a2cf33175ce5",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T08:51:30Z",
-      "last_changed_at": "2026-12-01T09:59:08Z"
+      "last_success_at": "2026-12-07T09:49:17Z",
+      "last_changed_at": "2026-12-07T09:49:18Z"
     }
   ],
   "rights_note": "Links and compact factual event metadata only. No official card database, card images, deck recipes, engine, replay corpus or article body is mirrored."
